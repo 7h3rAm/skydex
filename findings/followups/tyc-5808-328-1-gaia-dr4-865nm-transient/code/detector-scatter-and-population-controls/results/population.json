@@ -1,0 +1,56 @@
+{
+  "new_files": 35,
+  "raw_visits": 1527786,
+  "other_visits": 109749,
+  "other_stars": 4852,
+  "frames": {
+    "stellar": {
+      "frame": "stellar",
+      "offset_nm": 0.0,
+      "visits": 97036,
+      "stars": 4782,
+      "positive_3": 141,
+      "positive_4": 5,
+      "negative_4": 3,
+      "positive_5": 0,
+      "repeat_3": 2,
+      "repeat_4": 0,
+      "max": 4.414731502532959,
+      "controls_ge": 13,
+      "controls_median_per_100k": 4.0864493035293314,
+      "target_per_100k": 5.15272682303475
+    },
+    "barycentric": {
+      "frame": "barycentric",
+      "offset_nm": 0.0,
+      "visits": 97253,
+      "stars": 4788,
+      "positive_3": 145,
+      "positive_4": 6,
+      "negative_4": 2,
+      "positive_5": 1,
+      "repeat_3": 2,
+      "repeat_4": 0,
+      "max": 5.407082557678223,
+      "controls_ge": 9,
+      "controls_median_per_100k": 3.2510917197879725,
+      "target_per_100k": 6.169475491758609
+    },
+    "spacecraft": {
+      "frame": "spacecraft",
+      "offset_nm": 0.0,
+      "visits": 96540,
+      "stars": 4795,
+      "positive_3": 138,
+      "positive_4": 5,
+      "negative_4": 4,
+      "positive_5": 1,
+      "repeat_3": 0,
+      "repeat_4": 0,
+      "max": 6.217243671417236,
+      "controls_ge": 13,
+      "controls_median_per_100k": 3.465885648446312,
+      "target_per_100k": 5.179200331468821
+    }
+  }
+}
