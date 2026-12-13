@@ -1,0 +1,50 @@
+# version=2022
+# observatory
+! mpcCode X05
+! name Vera C. Rubin Observatory
+# submitter
+! name J. Wolk
+! institution Macrogrants
+# observers
+! name Vera C. Rubin Observatory
+# measurers
+! name J. Wolk
+! name W. DePue
+! name L. Farritor
+# telescope
+! design Modified Paul-Baker
+! aperture 8.4
+! detector CCD
+! name Simonyi Survey Telescope - LSSTCam
+# software
+! astrometry LSST Science Pipelines
+! photometry LSST Science Pipelines
+! objectDetection Macrogrants DP2 linkers (starpower / starfish)
+# fundingSource Macrogrants
+# comment
+! line Rubin DP2 DiaSources and Sources, values as published, no error floors; no alert rows
+! line DP2 TNO candidate JWS059 (S059), 11 obs on 9 nights (2025-06-21 to 2025-07-23)
+! line Checked by rubin-sarc-check v0.15.1 (commit 3fd3c0f65941c01f50c01e80ebbf3077b870283e) on
+! line 2026-12-13T16:42:19Z --error-floor 0.01 --mag-floor 0.01 --min-tracklet-sep 1.2
+! line --min-tracklet-duration 0.0 --known-objects local --rubin-verify --for-review (MPC catalogue
+! line downloaded 2026-12-13)
+! line this file: TNO linkages (a >= 30 au, or unbound at >= 30 au)
+! line X-ADES-SIG:v1
+! line X-ADES-SIG:1:key:ecf457be5be86c98237c3fd039b467e41219ce212b462856443d03e63fecf02e
+! line X-ADES-SIG:1:alg:ed25519
+! line X-ADES-SIG:1:a:time:2026-12-13T16:44:16Z
+! line X-ADES-SIG:1:a:claims:sarc-rules-passed detections-in-db rubin-sarc-check-0.15.1
+! line X-ADES-SIG:1:001:7Hbkus9bfJuc83HQsR/wLjCzKOZopU59CAnTf4SCebY5m3SUYni8sqgeP7VI4JIfCXO1BF92Pqoa
+! line X-ADES-SIG:1:002:Va8cxa11Aw==
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|obsSubID
+JWS059|CCD|X05|2025-06-21T04:53:24.229Z|296.10200702|-21.80710852|0.0960|0.0877|0.0722|Gaia3|22.514|0.1389|Lz|LSST2502|LSST-DP2-S-745420552837014172
+JWS059|CCD|X05|2025-07-02T03:50:14.983Z|295.90579190|-21.83164603|0.1854|0.2143|0.1922|Gaia3|23.697|0.1592|Lr|LSST2502|LSST-DP2-DS-745468939533287445
+JWS059|CCD|X05|2025-07-03T02:30:12.878Z|295.88830561|-21.83391709|0.3495|0.3671|0.1782|Gaia3|22.933|0.1981|Li|LSST2502|LSST-DP2-DS-745473313151648125
+JWS059|CCD|X05|2025-07-04T06:48:09.982Z|295.86619048|-21.83657244|0.1042|0.0867|0.1186|Gaia3|23.304|0.1439|Lr|LSST2502|LSST-DP2-DS-745477748897611836
+JWS059|CCD|X05|2025-07-09T01:01:16.428Z|295.77651035|-21.84764574|0.1083|0.1210|-0.0516|Gaia3|22.130|0.1867|Lz|LSST2502|LSST-DP2-DS-745499687741030607
+JWS059|CCD|X05|2025-07-14T01:55:13.027Z|295.68005620|-21.85954504|0.1282|0.1429|0.1805|Gaia3|22.627|0.1841|Lr|LSST2502|LSST-DP2-DS-745521692549841163
+JWS059|CCD|X05|2025-07-18T01:00:18.523Z|295.60419465|-21.86893687|0.1737|0.2727|0.2400|Gaia3|23.161|0.1356|Lr|LSST2502|LSST-DP2-DS-745539269592350891
+JWS059|CCD|X05|2025-07-18T08:47:56.092Z|295.59781218|-21.86966506|0.1255|0.1271|-0.0255|Gaia3|23.209|0.1633|Lr|LSST2502|LSST-DP2-DS-745539342388166984
+JWS059|CCD|X05|2025-07-20T09:12:09.216Z|295.55916276|-21.87420219|0.2383|0.2826|-0.0291|Gaia3|23.167|0.1817|Lr|LSST2502|LSST-DP2-DS-745548141083754539
+JWS059|CCD|X05|2025-07-23T01:18:11.593Z|295.50809354|-21.88046822|0.0812|0.0792|0.0928|Gaia3|23.482|0.1329|Lr|LSST2502|LSST-DP2-DS-745561252906401966
+JWS059|CCD|X05|2025-07-23T01:54:25.466Z|295.50764312|-21.88051614|0.0635|0.0644|-0.0627|Gaia3|22.743|0.0932|Li|LSST2502|LSST-DP2-DS-745561259348853036
