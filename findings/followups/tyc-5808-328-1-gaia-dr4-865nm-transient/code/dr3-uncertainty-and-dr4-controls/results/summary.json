@@ -1,0 +1,139 @@
+{
+  "source_id": "6840450861648293504",
+  "transits": 42,
+  "CCDs": 116,
+  "highest_total_scatter_nm": [
+    865.675,
+    865.7,
+    858.725,
+    865.875,
+    869.15
+  ],
+  "methods": {
+    "linear": {
+      "bins": 5,
+      "total": 7.555208024016183,
+      "between": 2.2175216387618715,
+      "residual": 5.337686385254312,
+      "median_reference": 4.041533940170175,
+      "ratio": 1.3207080440921797,
+      "reference_count": 79,
+      "reference_max": 4.625418899909123,
+      "reference_as_high": 0,
+      "scale": 1.0113240477899323,
+      "continuum": {
+        "median": 4.162305166979898,
+        "ratio": 1.282387083868541,
+        "excess": 1.1753812182744134,
+        "maximum": 4.625418899909123,
+        "windows": 51,
+        "median_artificial_excess": 0.06741704746659982,
+        "maximum_artificial_excess": 0.0884179344725986
+      }
+    },
+    "cubic": {
+      "bins": 5,
+      "total": 7.555208024016183,
+      "between": 2.51726962971863,
+      "residual": 5.037938394297553,
+      "median_reference": 3.802405939603002,
+      "ratio": 1.3249343900466213,
+      "reference_count": 79,
+      "reference_max": 4.344681573421488,
+      "reference_as_high": 0,
+      "scale": 1.0115049065182862,
+      "continuum": {
+        "median": 3.8977738539236637,
+        "ratio": 1.292516852722523,
+        "excess": 1.1401645403738896,
+        "maximum": 4.344681573421488,
+        "windows": 51,
+        "median_artificial_excess": 0.010998249628638934,
+        "maximum_artificial_excess": 0.017380274737096357
+      }
+    },
+    "nearest": {
+      "bins": 5,
+      "total": 7.555208024016183,
+      "between": 2.984474797178007,
+      "residual": 4.570733226838177,
+      "median_reference": 3.4012783835418428,
+      "ratio": 1.3438280291772382,
+      "reference_count": 79,
+      "reference_max": 4.009506721881996,
+      "reference_as_high": 0,
+      "scale": 1.010813608564596,
+      "continuum": {
+        "median": 3.4888691941219614,
+        "ratio": 1.3100901674786025,
+        "excess": 1.081864032716216,
+        "maximum": 4.009506721881996,
+        "windows": 51,
+        "median_artificial_excess": -0.001738522895308403,
+        "maximum_artificial_excess": 0.1025476990091394
+      }
+    }
+  },
+  "width_check": [
+    {
+      "bins": 3,
+      "total": 5.116510267084317,
+      "between": 1.6257040873478765,
+      "residual": 3.4908061797364405,
+      "median_reference": 2.3748780029014487,
+      "ratio": 1.4698886323725404,
+      "reference_count": 109,
+      "reference_max": 2.8843186525381523,
+      "reference_as_high": 0,
+      "scale": 1.0113240477899323
+    },
+    {
+      "bins": 7,
+      "total": 9.73610121850599,
+      "between": 2.633764859314657,
+      "residual": 7.102336359191332,
+      "median_reference": 5.714188180965013,
+      "ratio": 1.24293007760061,
+      "reference_count": 68,
+      "reference_max": 6.2652325963871025,
+      "reference_as_high": 0,
+      "scale": 1.0113240477899323
+    }
+  ],
+  "same_scan": [
+    {
+      "event": "61549020668122675",
+      "score": 4.896298961050872,
+      "control_visits": 157,
+      "control_sources": 157,
+      "same_row": 44,
+      "control_median": 0.16190490789228099,
+      "control_max": 2.616395286507255,
+      "at_least_as_high": 0
+    },
+    {
+      "event": "64137114522928796",
+      "score": 5.273388804108364,
+      "control_visits": 93,
+      "control_sources": 93,
+      "same_row": 21,
+      "control_median": 0.1118461016781922,
+      "control_max": 2.609542557842676,
+      "at_least_as_high": 0
+    }
+  ],
+  "distinct_scan_controls": 236,
+  "other_stars": {
+    "stars": 41,
+    "continuum_count": 18,
+    "continuum_ge_target": 2,
+    "full_center": 18,
+    "same_center_median": 1.049122920625309,
+    "same_center_max": 1.3477667180745887,
+    "same_center_ge_target": 2,
+    "windows": 18202,
+    "windows_ge_target": 143
+  },
+  "median_abs_flux_mismatch": 0.00269162066457751,
+  "feature_abs_flux_mismatch_max": 0.005913564620348866
+}

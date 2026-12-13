@@ -1,0 +1,45 @@
+{
+  "target": {
+    "source_id": "6840450861648293504",
+    "ccds": 42,
+    "median_error": 0.015041646,
+    "window_ratio": 1.5670441105832285,
+    "largest_ratio": 1.587767352352558,
+    "largest_center_nm": 865.7,
+    "largest_single_ratio": 1.724260562972962
+  },
+  "dr3_transits_ccds_deblended": [
+    15,
+    42,
+    7
+  ],
+  "dr4_same_dates_transits_ccds_deblended": [
+    15,
+    41,
+    9
+  ],
+  "highest_error_bins_nm": [
+    865.67,
+    865.68,
+    865.69,
+    865.71,
+    865.66,
+    865.7,
+    869.15,
+    858.73,
+    865.72,
+    866.93
+  ],
+  "other_stars": {
+    "stars": 1220,
+    "as_high_same_window": 0,
+    "as_high_any_window": 19,
+    "highest_same_window": 1.3065640787315251
+  },
+  "matched_stars": {
+    "stars": 271,
+    "as_high_same_window": 0,
+    "as_high_any_window": 3,
+    "highest_same_window": 1.1774057934191027
+  }
+}
