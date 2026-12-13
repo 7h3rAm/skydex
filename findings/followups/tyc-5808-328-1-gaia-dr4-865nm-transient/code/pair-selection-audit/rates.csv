@@ -1,0 +1,17 @@
+selection,pool,pairs,eligible_combinations,lower_pct,upper_pct
+"Core 4 pm, score 7.661, original pair counts",5558,94,1042,0.632270,0.632277
+"Core 4 pm, score 7.661",5558,246,1042,1.646176,1.646252
+"Fitted 7.411 pm, score 7.611, original pair counts",5558,94,1970,1.192017,1.192050
+"Fitted 7.411 pm, score 7.611",5558,246,1970,3.089173,3.089684
+Same raw peak bin also required,5558,246,1261,1.988676,1.988810
+Measured five-bin core and score,5558,246,2690,4.193760,4.195059
+Only events from stars with two peaks,492,246,22,4.387773,4.389292
+Only events from stars with one peak,5066,246,1607,3.034115,3.034599
+Rank within 12.5 pm,5558,246,4167,6.418665,6.423491
+Rank within 25 pm,5558,246,5508,8.391076,8.402222
+Rank within 50 pm,5558,246,6858,10.330998,10.352511
+Fixed by SNR band,5558,246,769,3.121904,3.122004
+Fixed with fixed time cut,5558,21,1970,0.267548,0.267550
+Rank within 50 pm by SNR band,5558,246,2679,10.325826,10.330007
+Rank within 50 pm with fixed time cut,5558,21,6858,0.928447,0.928460
+Rank including time within 50 pm,5558,246,varies,4.727040,4.728885
