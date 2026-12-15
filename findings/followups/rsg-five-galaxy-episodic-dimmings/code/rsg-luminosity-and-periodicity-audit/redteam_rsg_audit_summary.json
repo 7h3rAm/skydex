@@ -1,0 +1,323 @@
+{
+  "audit": "rsg-five-galaxy-episodic-dimmings red-team luminosity and periodicity audit",
+  "date": "2026-12-15",
+  "verdicts": {
+    "[W60] A80": "CONFIRMED_ROCK_SOLID_EPISODIC_DIMMING_RSG",
+    "SV* HV 1004": "CONFIRMED_RSG_CAVEATED_HISTORICAL_SRC_AMPLITUDE",
+    "SP77 44-13": "MODE_SWITCH_RETRACTED_2016_DIMMING_DIP_RETAINED",
+    "2MASS J00404780+4109363": "RETRACTED_AS_GREAT_DIMMING_PERIODIC_SR_M_PULSATOR"
+  },
+  "flagship_rsgs": {
+    "[W60] A80": {
+      "source_id": "4657672890443718400",
+      "galaxy": "LMC",
+      "ra_deg": 85.031742,
+      "dec_deg": -69.334721,
+      "spectral_type": "M3Iab",
+      "tmass_J": 9.481,
+      "tmass_H": 8.61,
+      "tmass_Ks": 8.286,
+      "J_minus_Ks": 1.195,
+      "M_Ks_no_ext": -10.191,
+      "M_Ks_fg_ext": -10.231,
+      "M_Ks_tot_JK_ext": -10.322,
+      "logL_Lsun_BCK2p6_to_2p8_fg": [
+        4.87,
+        4.95
+      ],
+      "logL_Lsun_BCK2p6_to_2p8_tot": [
+        4.9,
+        4.98
+      ],
+      "gaia_dr4_n_raw": 72,
+      "gaia_dr4_n_5d_visits": 55,
+      "gaia_dr4_g_min": 12.205,
+      "gaia_dr4_g_med": 12.425,
+      "gaia_dr4_g_max": 13.435,
+      "gaia_dr4_dip_depth_robust": 0.983,
+      "gaia_dr4_t_min_mjd": 57218.2,
+      "gaia_dr4_ls_50_1500d": {
+        "best_period_d": 471.3,
+        "max_power": 0.198,
+        "baluev_fap": 0.2824
+      }
+    },
+    "SP77 44-13": {
+      "source_id": "4660541447545604096",
+      "galaxy": "LMC",
+      "ra_deg": 80.704827,
+      "dec_deg": -66.13011,
+      "spectral_type": "M1",
+      "tmass_J": 9.245,
+      "tmass_H": 8.376,
+      "tmass_Ks": 8.116,
+      "J_minus_Ks": 1.129,
+      "M_Ks_no_ext": -10.361,
+      "M_Ks_fg_ext": -10.401,
+      "M_Ks_tot_JK_ext": -10.447,
+      "logL_Lsun_BCK2p6_to_2p8_fg": [
+        4.94,
+        5.02
+      ],
+      "logL_Lsun_BCK2p6_to_2p8_tot": [
+        4.95,
+        5.03
+      ],
+      "gaia_dr4_n_raw": 184,
+      "gaia_dr4_n_5d_visits": 57,
+      "gaia_dr4_g_min": 11.452,
+      "gaia_dr4_g_med": 11.69,
+      "gaia_dr4_g_max": 12.407,
+      "gaia_dr4_dip_depth_robust": 0.765,
+      "gaia_dr4_t_min_mjd": 57531.95,
+      "gaia_dr4_ls_50_1500d": {
+        "best_period_d": 1500.0,
+        "max_power": 0.425,
+        "baluev_fap": 6.4e-05
+      }
+    },
+    "SV* HV 1004": {
+      "source_id": "4660249767740730624",
+      "galaxy": "LMC",
+      "ra_deg": 84.106134,
+      "dec_deg": -66.927355,
+      "spectral_type": "M3I",
+      "tmass_J": 8.638,
+      "tmass_H": 7.888,
+      "tmass_Ks": 7.496,
+      "J_minus_Ks": 1.142,
+      "M_Ks_no_ext": -10.981,
+      "M_Ks_fg_ext": -11.021,
+      "M_Ks_tot_JK_ext": -11.076,
+      "logL_Lsun_BCK2p6_to_2p8_fg": [
+        5.18,
+        5.26
+      ],
+      "logL_Lsun_BCK2p6_to_2p8_tot": [
+        5.21,
+        5.29
+      ],
+      "gaia_dr4_n_raw": 170,
+      "gaia_dr4_n_5d_visits": 54,
+      "gaia_dr4_g_min": 11.51,
+      "gaia_dr4_g_med": 11.887,
+      "gaia_dr4_g_max": 12.662,
+      "gaia_dr4_dip_depth_robust": 0.867,
+      "gaia_dr4_t_min_mjd": 58726.58,
+      "gaia_dr4_ls_50_1500d": {
+        "best_period_d": 1189.5,
+        "max_power": 0.43,
+        "baluev_fap": 0.000118
+      }
+    },
+    "2MASS J00404780+4109363": {
+      "source_id": "381180546544688256",
+      "galaxy": "M31",
+      "ra_deg": 10.199189,
+      "dec_deg": 41.160088,
+      "spectral_type": "M3I",
+      "tmass_J": 14.765,
+      "tmass_H": 13.886,
+      "tmass_Ks": 13.47,
+      "J_minus_Ks": 1.295,
+      "M_Ks_no_ext": -10.93,
+      "M_Ks_fg_ext": -11.01,
+      "M_Ks_tot_JK_ext": -11.128,
+      "logL_Lsun_BCK2p6_to_2p8_fg": [
+        5.18,
+        5.26
+      ],
+      "logL_Lsun_BCK2p6_to_2p8_tot": [
+        5.23,
+        5.31
+      ],
+      "gaia_dr4_n_raw": 72,
+      "gaia_dr4_n_5d_visits": 39,
+      "gaia_dr4_g_min": 17.785,
+      "gaia_dr4_g_med": 18.228,
+      "gaia_dr4_g_max": 19.161,
+      "gaia_dr4_dip_depth_robust": 1.9,
+      "gaia_dr4_t_min_mjd": 58284.97,
+      "gaia_dr4_ls_50_1500d": {
+        "best_period_d": 758.0,
+        "max_power": 0.769,
+        "baluev_fap": 0.0
+      }
+    }
+  },
+  "sp77_44_13_mode_switch_forensics": {
+    "pre_dip_5d": {
+      "n_visits": 18,
+      "span_d": 560.1,
+      "best_period_d": 800.0,
+      "best_power": 0.49,
+      "baluev_fap": 0.22541,
+      "power_at_395p7d": 0.483,
+      "window_at_395p7d": 0.445,
+      "power_at_196p1d": 0.159,
+      "window_peak_period_d": 413.7,
+      "window_peak_power": 0.458,
+      "r2_196d": 0.159,
+      "rms_196d": 0.1267,
+      "r2_396d": 0.483,
+      "rms_396d": 0.0994,
+      "r2_2harmonic_396_plus_198d": 0.672,
+      "rms_2harmonic_396_plus_198d": 0.0792
+    },
+    "post_dip_gt_80d_5d": {
+      "n_visits": 34,
+      "span_d": 1189.1,
+      "best_period_d": 196.1,
+      "best_power": 0.433,
+      "baluev_fap": 0.01311,
+      "power_at_395p7d": 0.173,
+      "window_at_395p7d": 0.015,
+      "power_at_196p1d": 0.433,
+      "window_peak_period_d": 62.7,
+      "window_peak_power": 0.55,
+      "r2_196d": 0.433,
+      "rms_196d": 0.0753,
+      "r2_396d": 0.174,
+      "rms_396d": 0.0909,
+      "r2_2harmonic_396_plus_198d": 0.592,
+      "rms_2harmonic_396_plus_198d": 0.0639
+    },
+    "post_dip_gt_200d_5d": {
+      "n_visits": 31,
+      "span_d": 1064.5,
+      "best_period_d": 203.6,
+      "best_power": 0.492,
+      "baluev_fap": 0.0064,
+      "power_at_395p7d": 0.332,
+      "window_at_395p7d": 0.001,
+      "power_at_196p1d": 0.446,
+      "window_peak_period_d": 62.7,
+      "window_peak_power": 0.548,
+      "r2_196d": 0.446,
+      "rms_196d": 0.0625,
+      "r2_396d": 0.332,
+      "rms_396d": 0.0686,
+      "r2_2harmonic_396_plus_198d": 0.818,
+      "rms_2harmonic_396_plus_198d": 0.0358
+    },
+    "external_catalogs": {
+      "ASAS3_II_264": {
+        "id": "ASAS 052249-6607.8",
+        "GCVS": "LMC V2267",
+        "period_d": 236.0,
+        "Vmax": 12.2,
+        "Vamp": 0.39,
+        "class": "MISC"
+      },
+      "ASASSN_II_366": {
+        "id": "ASASSN-V J052249.17-660748.9",
+        "type": "L",
+        "Vmag": 12.63,
+        "Amp": 1.12,
+        "prob": 0.995
+      },
+      "MACHO_Fraser08": {
+        "id": "MACHO 62.6878.2065",
+        "Per0_d": 1443.0,
+        "Per1_d": 40.55
+      },
+      "gaia_dr4_nearest_neighbor_10as": {
+        "sep_arcsec": 3.2,
+        "G_mag": 20.45,
+        "delta_G": 8.79,
+        "flux_ratio": 0.0003
+      }
+    }
+  },
+  "w60_a80_external_and_neighbor_audit": {
+    "gaia_dr4_nearest_neighbor": {
+      "source_id": "4657672890422976128",
+      "sep_arcsec": 2.74,
+      "G_mag": 17.692,
+      "delta_G": 5.198,
+      "flux_ratio_pct": 0.83,
+      "vsx_type": "E (P=0.299d)"
+    },
+    "ASASSN_II_366": {
+      "id": "ASASSN-V J054007.54-692005.3",
+      "type": "L",
+      "Vmag": 13.73,
+      "Amp": 1.49,
+      "prob": 1.0
+    },
+    "VSX_B_vsx": {
+      "id": "ASAS J054008-6920.1",
+      "type": "LPV",
+      "period_d": 552.0,
+      "Ic_amp": 0.24,
+      "gaia_ls_power_at_552d": 0.072
+    },
+    "Neugent12_RSG": {
+      "logTe": 3.555,
+      "logL": 4.889
+    },
+    "gaia_dr4_isolated_dip": {
+      "dip_depth_mag": 1.01,
+      "median_G": 12.425,
+      "faintest_G": 13.435,
+      "t_min_mjd": 57218.2,
+      "post_dip_flat_baseline_yr": 4.1
+    }
+  },
+  "hv_1004_external_audit": {
+    "VSX_B_vsx": {
+      "id": "LMC V3534",
+      "type": "SRC",
+      "Vmax": 12.555,
+      "Vamp": 1.261,
+      "period_d": 555.0
+    },
+    "ASAS3_II_264": {
+      "id": "ASAS 053625-6655.6",
+      "Vmax": 12.55,
+      "Vamp": 1.26,
+      "period_d": 776.93
+    },
+    "ASASSN_II_366": {
+      "id": "ASASSN-V J053625.45-665538.7",
+      "type": "SR",
+      "Vmag": 13.4,
+      "Amp": 0.48,
+      "period_d": 263.7
+    }
+  },
+  "m31_j00404780_periodicity_audit": {
+    "VSX_B_vsx": {
+      "id": "Gaia DR3 381180546544688256",
+      "type": "SR|M",
+      "G_min_bright": 17.74,
+      "G_max_faint": 19.08,
+      "period_d": 721.3
+    },
+    "gaia_dr4_lpv_model_period_d": 774.8,
+    "gaia_dr4_ls_best_period_d": 758.0,
+    "gaia_dr4_ls_power": 0.769,
+    "gaia_dr4_ls_fap": 0.0,
+    "gaia_dr4_repeating_minima_mjd": [
+      57608.9,
+      58294.3
+    ],
+    "gaia_dr4_repeating_minima_G": [
+      19.088,
+      19.161
+    ],
+    "ztf_zr_ls_100_1500d": {
+      "n_20d_visits": 102,
+      "span_d": 2694.7,
+      "best_period_d": 688.1,
+      "max_power": 0.386,
+      "baluev_fap": 0.0
+    },
+    "Gordon16_M31_RSG": {
+      "LGGS": "J004047.82+410936.4",
+      "SpT": "M3 I",
+      "logL": 5.257,
+      "logT": 3.542
+    }
+  }
+}

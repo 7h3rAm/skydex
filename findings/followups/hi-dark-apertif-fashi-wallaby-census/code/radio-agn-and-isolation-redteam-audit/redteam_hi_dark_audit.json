@@ -1,0 +1,2067 @@
+{
+  "audit": "hi-dark-apertif-fashi-wallaby-census radio AGN and isolation red-team audit",
+  "date": "2026-12-15",
+  "verdicts": {
+    "FASHI J142003.09+523043.2": "CLEARED_RADIO_QUIET_ISOLATION_AND_EUCLID_FOOTPRINT_CORRECTED",
+    "FASHI J095256.90-044647.7": "DOWNGRADED_EXTENDED_RADIO_GALAXY_COMPLEX_PMN_J0952_0451"
+  },
+  "key_corrections": {
+    "J142003+523043": {
+      "radio_lt_5am_nvss_first_vlass": 0,
+      "lotss_dr2_nearest_150mhz": {
+        "source": "ILTJ142009.68+522933.8",
+        "sep_arcmin": 1.53,
+        "S144_mJy": 4.22,
+        "est_S1400_mJy_alpha_m0p75": 0.8
+      },
+      "true_spectroscopic_isolation_kpc": 399.1,
+      "nearest_spec_galaxy": {
+        "name": "DEEP2 12028670",
+        "sep_arcmin": 20.85,
+        "r_proj_kpc": 399.1,
+        "cz_kms": 4310.7,
+        "dv_kms": -54.8
+      },
+      "claimed_isolation_kpc_in_parent": 1990.0,
+      "euclid_dr1_coverage": false,
+      "nearest_euclid_vis_arcmin": 18.19,
+      "nearest_euclid_nisp_arcmin": 17.02,
+      "euclid_mer_count_3am": 0,
+      "deepest_confirmed_optical": "Subaru HSC DR2 Wide (~29 mag/arcsec^2)"
+    },
+    "J095256-044647": {
+      "fashi_rms_mJy": 2.35,
+      "rms_ratio_vs_J142003": 3.05,
+      "radio_complex": "PMN J0952-0451 extended radio galaxy complex 2.76'-5.39' S-SW",
+      "nvss_1p4ghz_sum_mJy": 112.9,
+      "racs_mid_1p368ghz_sum_mJy": 145.0,
+      "tgss_150mhz_sum_mJy": 409.4,
+      "first_closest_component": {
+        "name": "FIRST J095254.0-044927",
+        "sep_arcmin": 2.76,
+        "Fint_mJy": 4.87
+      },
+      "nvss_brightest_component": {
+        "name": "NVSS 095253-045002",
+        "sep_arcmin": 3.37,
+        "S1p4_mJy": 66.9
+      }
+    }
+  },
+  "fashi_catalog_exact": {
+    "J142003+523043": {
+      "exact_row": {
+        "ID_FASHI": 20230063227,
+        "Name": "J142003.09+523043.2",
+        "ra": 215.0129,
+        "dec": 52.512,
+        "ra-dec_err": 0.0038,
+        "cz": 4365.49,
+        "cz_err": 2.42,
+        "cz_min": 4299.54,
+        "cz_max": 4392.57,
+        "v_radio": 4302.83,
+        "v_radio_err": 2.42,
+        "freq": 1400.0191,
+        "freq_err": 0.0115,
+        "z": 0.01456,
+        "z_err": 8e-06,
+        "ell_maj": 3.8,
+        "ell_min": 3.8,
+        "ell_pa": 0,
+        "W_50": 23.02,
+        "W_50_err": 4.84,
+        "W_20": 56.72,
+        "W_20_err": 7.25,
+        "F_peak": 3.81,
+        "F_peak_err": 0.77,
+        "S_bf": 120.7,
+        "S_bf_err": 16.58,
+        "S_sum": 109.9,
+        "S_sum_err": 16.58,
+        "rms": 0.77,
+        "SNR": 12.89,
+        "distance": 65.75,
+        "distance_err": 3.29,
+        "log10Mass": 8.08,
+        "log10Mass_err": 0.07
+      },
+      "fashi_neighbors_1p5deg": []
+    },
+    "J095256-044647": {
+      "exact_row": {
+        "ID_FASHI": 20230001305,
+        "Name": "J095256.90-044647.7",
+        "ra": 148.2371,
+        "dec": -4.7799,
+        "ra-dec_err": 0.003,
+        "cz": 4857.8,
+        "cz_err": 2.44,
+        "cz_min": 4777.53,
+        "cz_max": 4964.24,
+        "v_radio": 4780.34,
+        "v_radio_err": 2.44,
+        "freq": 1397.7567,
+        "freq_err": 0.0115,
+        "z": 0.0162,
+        "z_err": 8e-06,
+        "ell_maj": 4.6,
+        "ell_min": 3.7,
+        "ell_pa": 136,
+        "W_50": 52.48,
+        "W_50_err": 4.87,
+        "W_20": 104.61,
+        "W_20_err": 7.31,
+        "F_peak": 10.58,
+        "F_peak_err": 2.35,
+        "S_bf": 685.5,
+        "S_bf_err": 75.97,
+        "S_sum": 697.0,
+        "S_sum_err": 75.97,
+        "rms": 2.35,
+        "SNR": 15.91,
+        "distance": 70.46,
+        "distance_err": 3.52,
+        "log10Mass": 8.9,
+        "log10Mass_err": 0.06
+      },
+      "fashi_neighbors_1p5deg": []
+    }
+  },
+  "initial_audit_results": {
+    "J142003+523043": {
+      "meta": {
+        "name": "FASHI J142003.09+523043.2",
+        "short": "J142003+523043",
+        "ra": 215.0129,
+        "dec": 52.512,
+        "cz": 4365.5,
+        "dist_mpc": 65.8,
+        "w50": 23.0,
+        "snr": 12.9,
+        "log_mhi": 8.08
+      },
+      "radio_continuum": {
+        "lotss_dr2_count_10am": 26,
+        "lotss_dr2_lt3am": [
+          {
+            "source_name": "ILTJ142009.68+522933.8",
+            "sep_arcmin": 1.53,
+            "total_flux": 4.215891,
+            "peak_flux": 2.619804
+          }
+        ],
+        "lotss_dr2_gt20mJy_10am": [
+          {
+            "source_name": "ILTJ142029.10+522554.2",
+            "sep_arcmin": 6.234,
+            "total_flux": 50.290615,
+            "peak_flux": 17.177653
+          },
+          {
+            "source_name": "ILTJ142050.09+523203.3",
+            "sep_arcmin": 7.272,
+            "total_flux": 142.906054,
+            "peak_flux": 44.798982
+          },
+          {
+            "source_name": "ILTJ142008.65+524020.7",
+            "sep_arcmin": 9.663,
+            "total_flux": 58.458645,
+            "peak_flux": 21.044039
+          },
+          {
+            "source_name": "ILTJ142015.37+524025.6",
+            "sep_arcmin": 9.884,
+            "total_flux": 167.088402,
+            "peak_flux": 51.635156
+          },
+          {
+            "source_name": "ILTJ142015.18+524027.4",
+            "sep_arcmin": 9.909,
+            "total_flux": 39.865175,
+            "peak_flux": 1.357491
+          }
+        ],
+        "lotss_dr2_brightest_10am": [
+          {
+            "source_name": "ILTJ142015.37+524025.6",
+            "sep_arcmin": 9.884,
+            "total_flux": 167.088402,
+            "peak_flux": 51.635156
+          },
+          {
+            "source_name": "ILTJ142050.09+523203.3",
+            "sep_arcmin": 7.272,
+            "total_flux": 142.906054,
+            "peak_flux": 44.798982
+          },
+          {
+            "source_name": "ILTJ142008.65+524020.7",
+            "sep_arcmin": 9.663,
+            "total_flux": 58.458645,
+            "peak_flux": 21.044039
+          },
+          {
+            "source_name": "ILTJ142029.10+522554.2",
+            "sep_arcmin": 6.234,
+            "total_flux": 50.290615,
+            "peak_flux": 17.177653
+          },
+          {
+            "source_name": "ILTJ142015.18+524027.4",
+            "sep_arcmin": 9.909,
+            "total_flux": 39.865175,
+            "peak_flux": 1.357491
+          }
+        ],
+        "NVSS": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "FIRST": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "VLASS_QL1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_low_DR1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_low_comp": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_mid": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "TGSS_ADR1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "WENSS": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "CASDA_RACS_DR1_error": "Non-CSV TAP response: <?xml version=\"1.0\"?>\r\n<VOTABLE version=\"1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:stc=\"http://www.ivoa.net/xml/STC/v1.30\" >\r\n<RESOURCE name=\"CASDA TAP Result\" type='results'>\r\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Unable to inter",
+        "CASDA_RACS_MID": []
+      },
+      "space_imaging": {
+        "MAST_3am_space": [
+          {
+            "collection": "GALEX",
+            "n_obs": 43,
+            "min_sep_arcmin": 1.723635,
+            "instruments": [
+              "GALEX"
+            ],
+            "filters": [
+              "FUV",
+              "NUV"
+            ],
+            "projects": [
+              "DIS",
+              "GII",
+              "MSS"
+            ],
+            "max_exptime_s": 257409.7,
+            "closest_3": [
+              {
+                "obs_id": "2534581147714725175",
+                "instrument_name": "GALEX",
+                "filters": "NUV",
+                "t_exptime": 1479.0,
+                "sep_arcmin": 1.724,
+                "target_name": "GROTH_00_spec",
+                "proposal_id": null
+              },
+              {
+                "obs_id": "2534581147714725175",
+                "instrument_name": "GALEX",
+                "filters": "FUV",
+                "t_exptime": 1479.0,
+                "sep_arcmin": 1.724,
+                "target_name": "GROTH_00_spec",
+                "proposal_id": null
+              },
+              {
+                "obs_id": "2534581147714722960",
+                "instrument_name": "GALEX",
+                "filters": "FUV",
+                "t_exptime": 1479.0,
+                "sep_arcmin": 2.283,
+                "target_name": "GROTH_00_spec",
+                "proposal_id": null
+              }
+            ]
+          },
+          {
+            "collection": "HLSP",
+            "n_obs": 4,
+            "min_sep_arcmin": 113.419141,
+            "instruments": [
+              "Photometer"
+            ],
+            "filters": [
+              "TESS"
+            ],
+            "projects": [
+              "TESS"
+            ],
+            "max_exptime_s": 475.2,
+            "closest_3": [
+              {
+                "obs_id": "hlsp_tica_s0049-cam3-ccd2",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 475.2,
+                "sep_arcmin": 113.419,
+                "target_name": "TICA FFI",
+                "proposal_id": "N/A"
+              },
+              {
+                "obs_id": "hlsp_tica_s0050-cam3-ccd1",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 475.2,
+                "sep_arcmin": 195.76,
+                "target_name": "TICA FFI",
+                "proposal_id": "N/A"
+              },
+              {
+                "obs_id": "hlsp_tica_s0077-cam2-ccd3",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 158.4,
+                "sep_arcmin": 280.377,
+                "target_name": "TICA FFI",
+                "proposal_id": "N/A"
+              }
+            ]
+          },
+          {
+            "collection": "HST",
+            "n_obs": 14,
+            "min_sep_arcmin": 2.003012,
+            "instruments": [
+              "STIS/CCD",
+              "WFC3/IR",
+              "WFC3/UVIS"
+            ],
+            "filters": [
+              "F105W",
+              "F160W",
+              "F625W",
+              "MIRVIS",
+              "detection"
+            ],
+            "projects": [
+              "HAP",
+              "HST"
+            ],
+            "max_exptime_s": 2091.38544,
+            "closest_3": [
+              {
+                "obs_id": "ofp82im6q",
+                "instrument_name": "STIS/CCD",
+                "filters": "MIRVIS",
+                "t_exptime": 60.0,
+                "sep_arcmin": 2.003,
+                "target_name": "DARK",
+                "proposal_id": "18154"
+              },
+              {
+                "obs_id": "ofp82im7q",
+                "instrument_name": "STIS/CCD",
+                "filters": "MIRVIS",
+                "t_exptime": 60.0,
+                "sep_arcmin": 2.003,
+                "target_name": "DARK",
+                "proposal_id": "18154"
+              },
+              {
+                "obs_id": "ifev14030",
+                "instrument_name": "WFC3/UVIS",
+                "filters": "F625W",
+                "t_exptime": 1928.0,
+                "sep_arcmin": 3.247,
+                "target_name": "315",
+                "proposal_id": "17708"
+              }
+            ]
+          }
+        ],
+        "MAST_all_collections": {
+          "GALEX": 43,
+          "SDSS": 19,
+          "HST": 14,
+          "TESS": 7,
+          "PS1": 5,
+          "HLSP": 4
+        },
+        "Euclid_obscore": [
+          {
+            "dataproduct_type": "image",
+            "obs_id": 5399,
+            "instrument_name": "NISP",
+            "s_ra": 214.547182,
+            "s_dec": 52.501105,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 17.021
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2190,
+            "instrument_name": "NISP",
+            "s_ra": 214.533085,
+            "s_dec": 52.515131,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 17.521
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2186,
+            "instrument_name": "VIS",
+            "s_ra": 214.525255,
+            "s_dec": 52.574808,
+            "t_exptime": 560.52,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 18.189
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2178,
+            "instrument_name": "NISP",
+            "s_ra": 214.512579,
+            "s_dec": 52.535607,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 18.319
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2189,
+            "instrument_name": "NISP",
+            "s_ra": 214.515228,
+            "s_dec": 52.555197,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 18.348
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 5399,
+            "instrument_name": "VIS",
+            "s_ra": 214.494749,
+            "s_dec": 52.486318,
+            "t_exptime": 89.52,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 18.989
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2182,
+            "instrument_name": "NISP",
+            "s_ra": 214.480253,
+            "s_dec": 52.540089,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 19.517
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2193,
+            "instrument_name": "NISP",
+            "s_ra": 214.459892,
+            "s_dec": 52.472484,
+            "t_exptime": 87.2448,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 20.341
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2193,
+            "instrument_name": "VIS",
+            "s_ra": 214.459892,
+            "s_dec": 52.472484,
+            "t_exptime": 560.52,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 20.341
+          },
+          {
+            "dataproduct_type": "image",
+            "obs_id": 2182,
+            "instrument_name": "VIS",
+            "s_ra": 214.450189,
+            "s_dec": 52.515266,
+            "t_exptime": 89.52,
+            "em_min": null,
+            "em_max": null,
+            "sep_arcmin": 20.548
+          }
+        ],
+        "Euclid_q1.mer_catalogue_3am_count": 0,
+        "Euclid_dr1.mer_catalogue_note": "400 Client Error:  for url: https://eas.esac.esa.int/tap-server/tap/sync"
+      },
+      "tidal_companions": {
+        "NED_error": "400 Client Error: Bad Request for url: https://ned.ipac.caltech.edu/tap/sync",
+        "SDSS_DR18_1p5deg_count": 0,
+        "SDSS_DR18_lt500kpc_count": 0,
+        "SDSS_DR18_closest_15": [],
+        "DESI_DR1_error": "Non-CSV TAP response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\r\n  <RESOURCE type=\"results\">\r\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection",
+        "SIMBAD_error": "404 Client Error: Not Found for url: https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+        "HyperLeda_error": "403 Client Error: Forbidden for url: https://atlas.obs-hp.fr/hyperleda/"
+      }
+    },
+    "J095256-044647": {
+      "meta": {
+        "name": "FASHI J095256.90-044647.7",
+        "short": "J095256-044647",
+        "ra": 148.2371,
+        "dec": -4.7799,
+        "cz": 4857.8,
+        "dist_mpc": 70.5,
+        "w50": 52.5,
+        "snr": 15.9,
+        "log_mhi": 8.9
+      },
+      "radio_continuum": {
+        "lotss_dr2_count_10am": 0,
+        "NVSS": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "FIRST": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "VLASS_QL1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_low_DR1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_low_comp": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "RACS_mid": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "TGSS_ADR1": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "WENSS": {
+          "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/votable"
+        },
+        "CASDA_RACS_DR1_error": "Non-CSV TAP response: <?xml version=\"1.0\"?>\r\n<VOTABLE version=\"1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:stc=\"http://www.ivoa.net/xml/STC/v1.30\" >\r\n<RESOURCE name=\"CASDA TAP Result\" type='results'>\r\n<INFO name=\"QUERY_STATUS\" value=\"ERROR\">Unable to inter",
+        "CASDA_RACS_MID": [
+          {
+            "id": 1310474,
+            "sep_arcmin": 1.982,
+            "total_flux": 3.22367,
+            "peak_flux": 2.973941
+          },
+          {
+            "id": 1310472,
+            "sep_arcmin": 2.661,
+            "total_flux": 4.428915,
+            "peak_flux": 1.119504
+          },
+          {
+            "id": 1310465,
+            "sep_arcmin": 3.334,
+            "total_flux": 76.803081,
+            "peak_flux": 15.147765
+          },
+          {
+            "id": 1261168,
+            "sep_arcmin": 3.752,
+            "total_flux": 1.682117,
+            "peak_flux": 0.946154
+          },
+          {
+            "id": 1310470,
+            "sep_arcmin": 4.049,
+            "total_flux": 0.888331,
+            "peak_flux": 1.051053
+          },
+          {
+            "id": 1310466,
+            "sep_arcmin": 5.074,
+            "total_flux": 68.214986,
+            "peak_flux": 3.673339
+          },
+          {
+            "id": 1310487,
+            "sep_arcmin": 6.659,
+            "total_flux": 5.412448,
+            "peak_flux": 2.466356
+          },
+          {
+            "id": 1310507,
+            "sep_arcmin": 6.815,
+            "total_flux": 1.006061,
+            "peak_flux": 1.069882
+          },
+          {
+            "id": 1310519,
+            "sep_arcmin": 7.736,
+            "total_flux": 0.81247,
+            "peak_flux": 0.926189
+          },
+          {
+            "id": 1310400,
+            "sep_arcmin": 9.367,
+            "total_flux": 1.081154,
+            "peak_flux": 1.167062
+          },
+          {
+            "id": 1310481,
+            "sep_arcmin": 9.405,
+            "total_flux": 7.456842,
+            "peak_flux": 3.391945
+          },
+          {
+            "id": 1310535,
+            "sep_arcmin": 9.509,
+            "total_flux": 1.267274,
+            "peak_flux": 1.441358
+          },
+          {
+            "id": 1310406,
+            "sep_arcmin": 9.614,
+            "total_flux": 5.125619,
+            "peak_flux": 2.413002
+          }
+        ]
+      },
+      "space_imaging": {
+        "MAST_3am_space": [
+          {
+            "collection": "GALEX",
+            "n_obs": 4,
+            "min_sep_arcmin": 21.093316,
+            "instruments": [
+              "GALEX"
+            ],
+            "filters": [
+              "FUV",
+              "NUV"
+            ],
+            "projects": [
+              "AIS"
+            ],
+            "max_exptime_s": 112.0,
+            "closest_3": [
+              {
+                "obs_id": "6381998886382206976",
+                "instrument_name": "GALEX",
+                "filters": "NUV",
+                "t_exptime": 112.0,
+                "sep_arcmin": 21.093,
+                "target_name": "AIS_315_1_50",
+                "proposal_id": null
+              },
+              {
+                "obs_id": "6381998886382206976",
+                "instrument_name": "GALEX",
+                "filters": "FUV",
+                "t_exptime": 112.0,
+                "sep_arcmin": 21.093,
+                "target_name": "AIS_315_1_50",
+                "proposal_id": null
+              },
+              {
+                "obs_id": "6381998887455948800",
+                "instrument_name": "GALEX",
+                "filters": "FUV",
+                "t_exptime": 111.0,
+                "sep_arcmin": 39.707,
+                "target_name": "AIS_315_1_51",
+                "proposal_id": null
+              }
+            ]
+          },
+          {
+            "collection": "HLSP",
+            "n_obs": 59,
+            "min_sep_arcmin": 1.794967,
+            "instruments": [
+              "Photometer"
+            ],
+            "filters": [
+              "TESS"
+            ],
+            "projects": [
+              "TESS"
+            ],
+            "max_exptime_s": 1800.0,
+            "closest_3": [
+              {
+                "obs_id": "hlsp_qlp_tess_ffi_s0008-0000000078177959_tess_v01_llc",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 1800.0,
+                "sep_arcmin": 1.795,
+                "target_name": "78177959",
+                "proposal_id": "N/A"
+              },
+              {
+                "obs_id": "hlsp_tglc_tess_ffi_gaiaid-3822653457606337152-s0008-cam1-ccd3_tess_v1_llc",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 1800.0,
+                "sep_arcmin": 1.795,
+                "target_name": "78177959",
+                "proposal_id": "N/A"
+              },
+              {
+                "obs_id": "hlsp_t16_tess_ffi_s0008-cam1-ccd3-03822653457606337152_tess_v01",
+                "instrument_name": "Photometer",
+                "filters": "TESS",
+                "t_exptime": 1800.0,
+                "sep_arcmin": 1.795,
+                "target_name": "78177959",
+                "proposal_id": "N/A"
+              }
+            ]
+          }
+        ],
+        "MAST_all_collections": {
+          "HLSP": 59,
+          "PS1": 10,
+          "TESS": 4,
+          "GALEX": 4
+        },
+        "Euclid_obscore": [],
+        "Euclid_q1.mer_catalogue_3am_count": 0,
+        "Euclid_dr1.mer_catalogue_note": "400 Client Error:  for url: https://eas.esac.esa.int/tap-server/tap/sync"
+      },
+      "tidal_companions": {
+        "NED_error": "400 Client Error: Bad Request for url: https://ned.ipac.caltech.edu/tap/sync",
+        "SDSS_DR18_1p5deg_count": 0,
+        "SDSS_DR18_closest_15": [],
+        "DESI_DR1_error": "Non-CSV TAP response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\r\n  <RESOURCE type=\"results\">\r\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection",
+        "SIMBAD_error": "404 Client Error: Not Found for url: https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+        "HyperLeda_error": "403 Client Error: Forbidden for url: https://atlas.obs-hp.fr/hyperleda/"
+      }
+    }
+  },
+  "exact_radio_space_tidal_audit": {
+    "J142003+523043": {
+      "radio_vizier": {
+        "NVSS_1.4GHz": {
+          "count_10am": 4,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 7.249,
+              "flux_mJy": 20.9,
+              "ra": 215.207917,
+              "dec": 52.53475,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142049+523205",
+              "S1.4": "20.9",
+              "e_S1.4": "1.0",
+              "MajAxis": "19.8"
+            },
+            {
+              "sep_arcmin": 9.841,
+              "flux_mJy": 28.7,
+              "ra": 215.0595,
+              "dec": 52.673556,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142014+524024",
+              "S1.4": "28.7",
+              "e_S1.4": "1.5",
+              "MajAxis": "64.2"
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 9.841,
+              "flux_mJy": 28.7,
+              "ra": 215.0595,
+              "dec": 52.673556,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142014+524024",
+              "S1.4": "28.7",
+              "e_S1.4": "1.5",
+              "MajAxis": "64.2"
+            },
+            {
+              "sep_arcmin": 7.249,
+              "flux_mJy": 20.9,
+              "ra": 215.207917,
+              "dec": 52.53475,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142049+523205",
+              "S1.4": "20.9",
+              "e_S1.4": "1.0",
+              "MajAxis": "19.8"
+            },
+            {
+              "sep_arcmin": 6.098,
+              "flux_mJy": 4.0,
+              "ra": 215.119042,
+              "dec": 52.433583,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142028+522600",
+              "S1.4": "4.0",
+              "e_S1.4": "0.5",
+              "MajAxis": "65.7"
+            },
+            {
+              "sep_arcmin": 8.849,
+              "flux_mJy": 2.8,
+              "ra": 215.247917,
+              "dec": 52.548222,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "142059+523253",
+              "S1.4": "2.8",
+              "e_S1.4": "0.5",
+              "MajAxis": "100.0"
+            }
+          ]
+        },
+        "FIRST_1.4GHz": {
+          "count_10am": 9,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": [],
+          "brightest_5": [
+            {
+              "sep_arcmin": 9.809,
+              "flux_mJy": 15.99,
+              "ra": 215.060229,
+              "dec": 52.672944,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J142014.4+524022",
+              "Fpeak": "12.70",
+              "Fint": "15.99"
+            },
+            {
+              "sep_arcmin": 7.249,
+              "flux_mJy": 14.55,
+              "ra": 215.207817,
+              "dec": 52.535094,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J142049.8+523206",
+              "Fpeak": "8.92",
+              "Fint": "14.55"
+            },
+            {
+              "sep_arcmin": 7.287,
+              "flux_mJy": 6.99,
+              "ra": 215.209621,
+              "dec": 52.532589,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J142050.3+523157",
+              "Fpeak": "3.77",
+              "Fint": "6.99"
+            },
+            {
+              "sep_arcmin": 9.674,
+              "flux_mJy": 6.39,
+              "ra": 215.034742,
+              "dec": 52.672681,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J142008.3+524021",
+              "Fpeak": "4.30",
+              "Fint": "6.39"
+            },
+            {
+              "sep_arcmin": 6.21,
+              "flux_mJy": 3.96,
+              "ra": 215.121225,
+              "dec": 52.432269,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J142029.0+522556",
+              "Fpeak": "1.86",
+              "Fint": "3.96"
+            }
+          ]
+        },
+        "VLASS_3GHz_Ep1": {
+          "count_10am": 10,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": [],
+          "brightest_5": [
+            {
+              "sep_arcmin": 9.81,
+              "flux_mJy": 7.03,
+              "ra": 215.060466,
+              "dec": 52.672925,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J142014.51+524022.5",
+              "Fpeak": "4.051",
+              "Ftot": "7.034"
+            },
+            {
+              "sep_arcmin": 7.548,
+              "flux_mJy": 3.58,
+              "ra": 214.97032,
+              "dec": 52.388914,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J141952.87+522320.0",
+              "Fpeak": "0.441",
+              "Ftot": "3.580"
+            },
+            {
+              "sep_arcmin": 9.673,
+              "flux_mJy": 2.65,
+              "ra": 215.034287,
+              "dec": 52.672694,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J142008.22+524021.6",
+              "Fpeak": "1.295",
+              "Ftot": "2.655"
+            },
+            {
+              "sep_arcmin": 7.244,
+              "flux_mJy": 2.53,
+              "ra": 215.207525,
+              "dec": 52.535505,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J142049.80+523207.8",
+              "Fpeak": "1.349",
+              "Ftot": "2.527"
+            },
+            {
+              "sep_arcmin": 7.26,
+              "flux_mJy": 1.93,
+              "ra": 215.208308,
+              "dec": 52.534461,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J142049.99+523204.0",
+              "Fpeak": "1.638",
+              "Ftot": "1.926"
+            }
+          ]
+        },
+        "RACS_low_888MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        },
+        "RACS_mid_1368MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        },
+        "TGSS_150MHz": {
+          "count_10am": 2,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 7.29,
+              "flux_mJy": 129.6,
+              "ra": 215.20905,
+              "dec": 52.53481,
+              "fast_mainbeam_mJy": 0.0
+            },
+            {
+              "sep_arcmin": 9.863,
+              "flux_mJy": 162.7,
+              "ra": 215.061,
+              "dec": 52.67376,
+              "fast_mainbeam_mJy": 0.0
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 9.863,
+              "flux_mJy": 162.7,
+              "ra": 215.061,
+              "dec": 52.67376,
+              "fast_mainbeam_mJy": 0.0
+            },
+            {
+              "sep_arcmin": 7.29,
+              "flux_mJy": 129.6,
+              "ra": 215.20905,
+              "dec": 52.53481,
+              "fast_mainbeam_mJy": 0.0
+            }
+          ]
+        },
+        "WENSS_325MHz": {
+          "count_10am": 3,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 7.256,
+              "flux_mJy": 59.0,
+              "ra": 215.207667,
+              "dec": 52.536111,
+              "fast_mainbeam_mJy": 0.0,
+              "Name": "B1419.1+5245",
+              "MajAxis": "0"
+            },
+            {
+              "sep_arcmin": 9.882,
+              "flux_mJy": 100.0,
+              "ra": 215.05925,
+              "dec": 52.674278,
+              "fast_mainbeam_mJy": 0.0,
+              "Name": "B1418.5+5254",
+              "MajAxis": "83"
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 9.882,
+              "flux_mJy": 100.0,
+              "ra": 215.05925,
+              "dec": 52.674278,
+              "fast_mainbeam_mJy": 0.0,
+              "Name": "B1418.5+5254",
+              "MajAxis": "83"
+            },
+            {
+              "sep_arcmin": 7.256,
+              "flux_mJy": 59.0,
+              "ra": 215.207667,
+              "dec": 52.536111,
+              "fast_mainbeam_mJy": 0.0,
+              "Name": "B1419.1+5245",
+              "MajAxis": "0"
+            },
+            {
+              "sep_arcmin": 6.329,
+              "flux_mJy": 8.0,
+              "ra": 215.122292,
+              "dec": 52.430222,
+              "fast_mainbeam_mJy": 0.0,
+              "Name": "B1418.7+5239",
+              "MajAxis": "0"
+            }
+          ]
+        },
+        "GLEAM_200MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        }
+      },
+      "space_exact": {
+        "HST_JWST_HLA_3am": [
+          {
+            "collection": "HST",
+            "obs_id": "ofp82im6q",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 60.0,
+            "sep_arcmin": 2.003,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.95091414950824 52.52474242677066 214.96748533750488 52.534587016284185 214.97657898205202 52.52892126067728 214.96000779405534 52.51907667116376 214.95091414950824 52.52474242677066"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ofp82im7q",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 60.0,
+            "sep_arcmin": 2.003,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.95091414950824 52.52474242677066 214.96748533750488 52.534587016284185 214.97657898205202 52.52892126067728 214.96000779405534 52.51907667116376 214.95091414950824 52.52474242677066"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ifev14030",
+            "instrument": "WFC3/UVIS",
+            "filters": "F625W",
+            "t_exptime": 1928.0,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.9252585058061 52.55164440502118 214.96217171447188 52.55007222209899 214.9620209303873 52.52744575911717 214.92512673704402 52.52901789761056 214.9252585058061 52.55164440502118"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "hst_17708_14_wfc3_uvis_f625w_ifev14",
+            "instrument": "WFC3/UVIS",
+            "filters": "F625W",
+            "t_exptime": 1928.0,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.9620590785862 52.52749244715277 214.92515497051656 52.52911026310328 214.92523596974027 52.55170468123241 214.9623400787404 52.55011982536889 214.9620590785862 52.52749244715277"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "hst_17708_14_wfc3_uvis_total_ifev14",
+            "instrument": "WFC3/UVIS",
+            "filters": "detection",
+            "t_exptime": 1928.0,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.96198670971657 52.527470447272144 214.9251549520161 52.52915428532176 214.92523596974027 52.55170468123241 214.9623400787404 52.55011982536889 214.96198670971657 52.527470447272144"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "hst_17708_14_wfc3_ir_f105w_ifev14",
+            "instrument": "WFC3/IR",
+            "filters": "F105W",
+            "t_exptime": 1394.25696,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.9539521880736 52.533610687351974 214.92109688055652 52.534144930782844 214.92138342745878 52.55074622131602 214.92214473823245 52.55167257544434 214.95448589674916 52.55124498945813 214.95"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "hst_17708_14_wfc3_ir_total_ifev14",
+            "instrument": "WFC3/IR",
+            "filters": "detection",
+            "t_exptime": 2091.38544,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.9539521880736 52.533610687351974 214.92109688055652 52.534144930782844 214.92138341397114 52.55078184631381 214.92214473823245 52.55167257544434 214.95448589674916 52.55124498945813 214.95"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "hst_17708_14_wfc3_ir_f160w_ifev14",
+            "instrument": "WFC3/IR",
+            "filters": "F160W",
+            "t_exptime": 697.12848,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON 214.9539521880736 52.533610687351974 214.92109688055652 52.534144930782844 214.92138341397114 52.55078184631381 214.92214473823245 52.55167257544434 214.95442730797694 52.55124499758166 214.95"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ifev14010",
+            "instrument": "WFC3/IR",
+            "filters": "F160W",
+            "t_exptime": 700.0,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON -145.04544850000002 52.53414473 -145.04528677999997 52.55132212 -145.04653960265293 52.551329090127673 -145.04653723 52.55158179 -145.07816062 52.55175335 -145.07816433242149 52.55132512502043"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ifev14020",
+            "instrument": "WFC3/IR",
+            "filters": "F105W",
+            "t_exptime": 1400.0,
+            "sep_arcmin": 3.247,
+            "target_name": "315",
+            "proposal_id": "17708",
+            "s_region": "POLYGON -145.04544850000002 52.53414473 -145.04528677999997 52.55132212 -145.04653960265293 52.551329090127673 -145.04653723 52.55158179 -145.07816062 52.55175335 -145.07816433242144 52.55132512502043"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ofp82hlwq",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 1100.0,
+            "sep_arcmin": 3.267,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.92646872634563 52.5408891251332 214.94304051923297 52.550737133339055 214.9521406680225 52.54507325441845 214.93556887513517 52.53522524621259 214.92646872634563 52.5408891251332"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ofp82hlxq",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 60.0,
+            "sep_arcmin": 3.267,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.92646872634563 52.5408891251332 214.94304051923297 52.550737133339055 214.9521406680225 52.54507325441845 214.93556887513517 52.53522524621259 214.92646872634563 52.5408891251332"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ofp82hlyq",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 60.0,
+            "sep_arcmin": 3.267,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.92646872634563 52.5408891251332 214.94304051923297 52.550737133339055 214.9521406680225 52.54507325441845 214.93556887513517 52.53522524621259 214.92646872634563 52.5408891251332"
+          },
+          {
+            "collection": "HST",
+            "obs_id": "ofp82im5q",
+            "instrument": "STIS/CCD",
+            "filters": "MIRVIS",
+            "t_exptime": 1100.0,
+            "sep_arcmin": 3.267,
+            "target_name": "DARK",
+            "proposal_id": "18154",
+            "s_region": "POLYGON 214.92646872634563 52.5408891251332 214.94304051923297 52.550737133339055 214.9521406680225 52.54507325441845 214.93556887513517 52.53522524621259 214.92646872634563 52.5408891251332"
+          }
+        ],
+        "HST_JWST_HLA_inside_90as_beam_count": 0,
+        "Euclid_dr1.mer_catalogue_wide_survey": {
+          "count_3am": 0
+        },
+        "Euclid_dr1.mer_catalogue_wide_mode": {
+          "count_3am": 0
+        },
+        "Euclid_dr1.mer_catalogue_wide_survey_90as_agg": {
+          "n_tot": 0.0,
+          "max_sma": null,
+          "max_flux": null
+        },
+        "Euclid_dr1.mer_catalogue_wide_mode_90as_agg": {
+          "n_tot": 0.0,
+          "max_sma": null,
+          "max_flux": null
+        }
+      },
+      "tidal_1p5deg": {
+        "NED_1p5deg_count": 22,
+        "NED_lt500kpc_count": 6,
+        "NED_closest_15": [
+          {
+            "prefname": "CANDELS J141926.21+524545.7",
+            "prefphytype": "G",
+            "sep_arcmin": 16.05,
+            "r_proj_kpc": 307.2,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 1
+          },
+          {
+            "prefname": "SDSS J141950.20+524929.8",
+            "prefphytype": "*",
+            "sep_arcmin": 18.88,
+            "r_proj_kpc": 361.4,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 9
+          },
+          {
+            "prefname": "SDSS J141941.02+525108.5",
+            "prefphytype": "*",
+            "sep_arcmin": 20.69,
+            "r_proj_kpc": 396.0,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 8
+          },
+          {
+            "prefname": "DEEP2 12028670",
+            "prefphytype": "G",
+            "sep_arcmin": 20.85,
+            "r_proj_kpc": 399.1,
+            "cz_kms": 4310.7,
+            "dv_kms": -54.8,
+            "n_crosref": 12
+          },
+          {
+            "prefname": "SDSS J141925.07+525128.2",
+            "prefphytype": "*",
+            "sep_arcmin": 21.53,
+            "r_proj_kpc": 412.1,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 7
+          },
+          {
+            "prefname": "SDSS J141958.90+525518.0",
+            "prefphytype": "*",
+            "sep_arcmin": 24.57,
+            "r_proj_kpc": 470.3,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 8
+          },
+          {
+            "prefname": "CANDELS J142038.43+525734.1",
+            "prefphytype": "G",
+            "sep_arcmin": 27.38,
+            "r_proj_kpc": 524.1,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 1
+          },
+          {
+            "prefname": "RCS 06130304957",
+            "prefphytype": "G",
+            "sep_arcmin": 30.31,
+            "r_proj_kpc": 580.1,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 2
+          },
+          {
+            "prefname": "WISEA J142053.36+530014.9",
+            "prefphytype": "*",
+            "sep_arcmin": 30.49,
+            "r_proj_kpc": 583.6,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 9
+          },
+          {
+            "prefname": "SDSS J142003.71+530140.0",
+            "prefphytype": "*",
+            "sep_arcmin": 30.95,
+            "r_proj_kpc": 592.4,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 7
+          },
+          {
+            "prefname": "RCS 06130805035",
+            "prefphytype": "G",
+            "sep_arcmin": 34.38,
+            "r_proj_kpc": 658.0,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 3
+          },
+          {
+            "prefname": "RCS 06130805794",
+            "prefphytype": "G",
+            "sep_arcmin": 37.98,
+            "r_proj_kpc": 727.0,
+            "cz_kms": 4197.1,
+            "dv_kms": -168.4,
+            "n_crosref": 3
+          },
+          {
+            "prefname": "RCS 06020003002",
+            "prefphytype": "G",
+            "sep_arcmin": 38.96,
+            "r_proj_kpc": 745.7,
+            "cz_kms": 4197.1,
+            "dv_kms": -168.4,
+            "n_crosref": 2
+          },
+          {
+            "prefname": "RCS 06130701611",
+            "prefphytype": "G",
+            "sep_arcmin": 40.96,
+            "r_proj_kpc": 784.0,
+            "cz_kms": 4197.1,
+            "dv_kms": -168.4,
+            "n_crosref": 3
+          },
+          {
+            "prefname": "RCS 06130104061",
+            "prefphytype": "G",
+            "sep_arcmin": 42.42,
+            "r_proj_kpc": 811.9,
+            "cz_kms": 4496.9,
+            "dv_kms": 131.4,
+            "n_crosref": 2
+          }
+        ],
+        "SIMBAD_1p5deg_count": 9,
+        "SIMBAD_lt500kpc_count": 7,
+        "SIMBAD_closest_15": [
+          {
+            "main_id": "CANDELS EGS F160W J141926.2+524545.8",
+            "otype": "G",
+            "sep_arcmin": 16.05,
+            "r_proj_kpc": 307.2,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141853.2+524351.4",
+            "otype": "G",
+            "sep_arcmin": 16.89,
+            "r_proj_kpc": 323.3,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141913.4+524607.2",
+            "otype": "G",
+            "sep_arcmin": 17.14,
+            "r_proj_kpc": 328.1,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141838.7+524605.6",
+            "otype": "G",
+            "sep_arcmin": 20.01,
+            "r_proj_kpc": 383.0,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141925.1+525128.2",
+            "otype": "G",
+            "sep_arcmin": 21.54,
+            "r_proj_kpc": 412.3,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141948.0+525311.7",
+            "otype": "G",
+            "sep_arcmin": 22.59,
+            "r_proj_kpc": 432.4,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J141958.9+525518.0",
+            "otype": "G",
+            "sep_arcmin": 24.59,
+            "r_proj_kpc": 470.7,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "CANDELS EGS F160W J142018.8+530246.3",
+            "otype": "G",
+            "sep_arcmin": 32.14,
+            "r_proj_kpc": 615.2,
+            "cz_use": 4463.163956,
+            "dv_kms": 97.7
+          },
+          {
+            "main_id": "EGSIRAC J142129.83+531152.5",
+            "otype": "G",
+            "sep_arcmin": 43.19,
+            "r_proj_kpc": 826.7,
+            "cz_use": 4584.210367,
+            "dv_kms": 218.7
+          }
+        ],
+        "DESI_DR1_err": "Expecting value: line 1 column 1 (char 0)",
+        "HECATE_err": "Error tokenizing data. C error: Expected 1 fields in line 4, saw 2\n",
+        "VizieR_PGC_30am_count": 27
+      }
+    },
+    "J095256-044647": {
+      "radio_vizier": {
+        "NVSS_1.4GHz": {
+          "count_10am": 9,
+          "lt3am": [
+            {
+              "sep_arcmin": 2.282,
+              "flux_mJy": 5.5,
+              "ra": 148.22175,
+              "dec": -4.745083,
+              "fast_mainbeam_mJy": 0.988,
+              "NVSS": "095253-044442",
+              "S1.4": "5.5",
+              "e_S1.4": "0.5",
+              "MajAxis": "73.6"
+            }
+          ],
+          "lt5am": [
+            {
+              "sep_arcmin": 2.282,
+              "flux_mJy": 5.5,
+              "ra": 148.22175,
+              "dec": -4.745083,
+              "fast_mainbeam_mJy": 0.988,
+              "NVSS": "095253-044442",
+              "S1.4": "5.5",
+              "e_S1.4": "0.5",
+              "MajAxis": "73.6"
+            },
+            {
+              "sep_arcmin": 3.368,
+              "flux_mJy": 66.9,
+              "ra": 148.222083,
+              "dec": -4.834,
+              "fast_mainbeam_mJy": 1.59,
+              "NVSS": "095253-045002",
+              "S1.4": "66.9",
+              "e_S1.4": "2.7",
+              "MajAxis": "39.9"
+            },
+            {
+              "sep_arcmin": 4.227,
+              "flux_mJy": 3.4,
+              "ra": 148.232,
+              "dec": -4.850167,
+              "fast_mainbeam_mJy": 0.009,
+              "NVSS": "095255-045100",
+              "S1.4": "3.4",
+              "e_S1.4": "0.4",
+              "MajAxis": "48.8"
+            },
+            {
+              "sep_arcmin": 4.895,
+              "flux_mJy": 22.0,
+              "ra": 148.2115,
+              "dec": -4.857389,
+              "fast_mainbeam_mJy": 0.008,
+              "NVSS": "095250-045126",
+              "S1.4": "22.0",
+              "e_S1.4": "1.3",
+              "MajAxis": "57.6"
+            }
+          ],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 3.368,
+              "flux_mJy": 66.9,
+              "ra": 148.222083,
+              "dec": -4.834,
+              "fast_mainbeam_mJy": 1.59,
+              "NVSS": "095253-045002",
+              "S1.4": "66.9",
+              "e_S1.4": "2.7",
+              "MajAxis": "39.9"
+            },
+            {
+              "sep_arcmin": 4.895,
+              "flux_mJy": 22.0,
+              "ra": 148.2115,
+              "dec": -4.857389,
+              "fast_mainbeam_mJy": 0.008,
+              "NVSS": "095250-045126",
+              "S1.4": "22.0",
+              "e_S1.4": "1.3",
+              "MajAxis": "57.6"
+            },
+            {
+              "sep_arcmin": 5.385,
+              "flux_mJy": 24.0,
+              "ra": 148.230583,
+              "dec": -4.869417,
+              "fast_mainbeam_mJy": 0.002,
+              "NVSS": "095255-045209",
+              "S1.4": "24.0",
+              "e_S1.4": "1.4",
+              "MajAxis": "34.2"
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 3.368,
+              "flux_mJy": 66.9,
+              "ra": 148.222083,
+              "dec": -4.834,
+              "fast_mainbeam_mJy": 1.59,
+              "NVSS": "095253-045002",
+              "S1.4": "66.9",
+              "e_S1.4": "2.7",
+              "MajAxis": "39.9"
+            },
+            {
+              "sep_arcmin": 5.385,
+              "flux_mJy": 24.0,
+              "ra": 148.230583,
+              "dec": -4.869417,
+              "fast_mainbeam_mJy": 0.002,
+              "NVSS": "095255-045209",
+              "S1.4": "24.0",
+              "e_S1.4": "1.4",
+              "MajAxis": "34.2"
+            },
+            {
+              "sep_arcmin": 4.895,
+              "flux_mJy": 22.0,
+              "ra": 148.2115,
+              "dec": -4.857389,
+              "fast_mainbeam_mJy": 0.008,
+              "NVSS": "095250-045126",
+              "S1.4": "22.0",
+              "e_S1.4": "1.3",
+              "MajAxis": "57.6"
+            },
+            {
+              "sep_arcmin": 9.388,
+              "flux_mJy": 8.1,
+              "ra": 148.196333,
+              "dec": -4.931,
+              "fast_mainbeam_mJy": 0.0,
+              "NVSS": "095247-045551",
+              "S1.4": "8.1",
+              "e_S1.4": "0.5",
+              "MajAxis": "28.4"
+            },
+            {
+              "sep_arcmin": 2.282,
+              "flux_mJy": 5.5,
+              "ra": 148.22175,
+              "dec": -4.745083,
+              "fast_mainbeam_mJy": 0.988,
+              "NVSS": "095253-044442",
+              "S1.4": "5.5",
+              "e_S1.4": "0.5",
+              "MajAxis": "73.6"
+            }
+          ]
+        },
+        "FIRST_1.4GHz": {
+          "count_10am": 16,
+          "lt3am": [
+            {
+              "sep_arcmin": 1.966,
+              "flux_mJy": 2.47,
+              "ra": 148.221129,
+              "dec": -4.75125,
+              "fast_mainbeam_mJy": 0.69,
+              "FIRST": "J095253.0-044504",
+              "Fpeak": "1.93",
+              "Fint": "2.47"
+            },
+            {
+              "sep_arcmin": 2.756,
+              "flux_mJy": 4.87,
+              "ra": 148.225296,
+              "dec": -4.824311,
+              "fast_mainbeam_mJy": 0.398,
+              "FIRST": "J095254.0-044927",
+              "Fpeak": "1.17",
+              "Fint": "4.87"
+            }
+          ],
+          "lt5am": [
+            {
+              "sep_arcmin": 1.966,
+              "flux_mJy": 2.47,
+              "ra": 148.221129,
+              "dec": -4.75125,
+              "fast_mainbeam_mJy": 0.69,
+              "FIRST": "J095253.0-044504",
+              "Fpeak": "1.93",
+              "Fint": "2.47"
+            },
+            {
+              "sep_arcmin": 2.756,
+              "flux_mJy": 4.87,
+              "ra": 148.225296,
+              "dec": -4.824311,
+              "fast_mainbeam_mJy": 0.398,
+              "FIRST": "J095254.0-044927",
+              "Fpeak": "1.17",
+              "Fint": "4.87"
+            },
+            {
+              "sep_arcmin": 3.069,
+              "flux_mJy": 5.91,
+              "ra": 148.224887,
+              "dec": -4.829578,
+              "fast_mainbeam_mJy": 0.265,
+              "FIRST": "J095253.9-044946",
+              "Fpeak": "1.36",
+              "Fint": "5.91"
+            },
+            {
+              "sep_arcmin": 3.449,
+              "flux_mJy": 4.36,
+              "ra": 148.218904,
+              "dec": -4.834456,
+              "fast_mainbeam_mJy": 0.086,
+              "FIRST": "J095252.5-045004",
+              "Fpeak": "3.47",
+              "Fint": "4.36"
+            },
+            {
+              "sep_arcmin": 3.532,
+              "flux_mJy": 24.12,
+              "ra": 148.221225,
+              "dec": -4.836597,
+              "fast_mainbeam_mJy": 0.395,
+              "FIRST": "J095253.0-045011",
+              "Fpeak": "10.43",
+              "Fint": "24.12"
+            },
+            {
+              "sep_arcmin": 4.034,
+              "flux_mJy": 1.02,
+              "ra": 148.226988,
+              "dec": -4.713433,
+              "fast_mainbeam_mJy": 0.005,
+              "FIRST": "J095254.4-044248",
+              "Fpeak": "1.15",
+              "Fint": "1.02"
+            },
+            {
+              "sep_arcmin": 4.819,
+              "flux_mJy": 4.12,
+              "ra": 148.226854,
+              "dec": -4.859561,
+              "fast_mainbeam_mJy": 0.002,
+              "FIRST": "J095254.4-045134",
+              "Fpeak": "1.77",
+              "Fint": "4.12"
+            },
+            {
+              "sep_arcmin": 4.957,
+              "flux_mJy": 8.72,
+              "ra": 148.212525,
+              "dec": -4.858806,
+              "fast_mainbeam_mJy": 0.003,
+              "FIRST": "J095251.0-045131",
+              "Fpeak": "2.05",
+              "Fint": "8.72"
+            }
+          ],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 3.532,
+              "flux_mJy": 24.12,
+              "ra": 148.221225,
+              "dec": -4.836597,
+              "fast_mainbeam_mJy": 0.395,
+              "FIRST": "J095253.0-045011",
+              "Fpeak": "10.43",
+              "Fint": "24.12"
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 3.532,
+              "flux_mJy": 24.12,
+              "ra": 148.221225,
+              "dec": -4.836597,
+              "fast_mainbeam_mJy": 0.395,
+              "FIRST": "J095253.0-045011",
+              "Fpeak": "10.43",
+              "Fint": "24.12"
+            },
+            {
+              "sep_arcmin": 5.58,
+              "flux_mJy": 13.79,
+              "ra": 148.230925,
+              "dec": -4.872692,
+              "fast_mainbeam_mJy": 0.0,
+              "FIRST": "J095255.4-045221",
+              "Fpeak": "1.12",
+              "Fint": "13.79"
+            },
+            {
+              "sep_arcmin": 4.957,
+              "flux_mJy": 8.72,
+              "ra": 148.212525,
+              "dec": -4.858806,
+              "fast_mainbeam_mJy": 0.003,
+              "FIRST": "J095251.0-045131",
+              "Fpeak": "2.05",
+              "Fint": "8.72"
+            },
+            {
+              "sep_arcmin": 3.069,
+              "flux_mJy": 5.91,
+              "ra": 148.224887,
+              "dec": -4.829578,
+              "fast_mainbeam_mJy": 0.265,
+              "FIRST": "J095253.9-044946",
+              "Fpeak": "1.36",
+              "Fint": "5.91"
+            },
+            {
+              "sep_arcmin": 2.756,
+              "flux_mJy": 4.87,
+              "ra": 148.225296,
+              "dec": -4.824311,
+              "fast_mainbeam_mJy": 0.398,
+              "FIRST": "J095254.0-044927",
+              "Fpeak": "1.17",
+              "Fint": "4.87"
+            }
+          ]
+        },
+        "VLASS_3GHz_Ep1": {
+          "count_10am": 11,
+          "lt3am": [
+            {
+              "sep_arcmin": 1.983,
+              "flux_mJy": 1.63,
+              "ra": 148.220901,
+              "dec": -4.751052,
+              "fast_mainbeam_mJy": 0.445,
+              "CompName": "VLASS1QLCIR J095253.01-044503.7",
+              "Fpeak": "0.983",
+              "Ftot": "1.629"
+            }
+          ],
+          "lt5am": [
+            {
+              "sep_arcmin": 1.983,
+              "flux_mJy": 1.63,
+              "ra": 148.220901,
+              "dec": -4.751052,
+              "fast_mainbeam_mJy": 0.445,
+              "CompName": "VLASS1QLCIR J095253.01-044503.7",
+              "Fpeak": "0.983",
+              "Ftot": "1.629"
+            },
+            {
+              "sep_arcmin": 3.265,
+              "flux_mJy": 11.06,
+              "ra": 148.218502,
+              "dec": -4.831063,
+              "fast_mainbeam_mJy": 0.329,
+              "CompName": "VLASS1QLCIR J095252.44-044951.8",
+              "Fpeak": "0.736",
+              "Ftot": "11.061"
+            },
+            {
+              "sep_arcmin": 3.438,
+              "flux_mJy": 6.81,
+              "ra": 148.218912,
+              "dec": -4.834263,
+              "fast_mainbeam_mJy": 0.138,
+              "CompName": "VLASS1QLCIR J095252.53-045003.3",
+              "Fpeak": "1.871",
+              "Ftot": "6.811"
+            },
+            {
+              "sep_arcmin": 3.52,
+              "flux_mJy": 17.99,
+              "ra": 148.221373,
+              "dec": -4.83643,
+              "fast_mainbeam_mJy": 0.303,
+              "CompName": "VLASS1QLCIR J095253.12-045011.1",
+              "Fpeak": "2.693",
+              "Ftot": "17.987"
+            },
+            {
+              "sep_arcmin": 4.036,
+              "flux_mJy": 1.02,
+              "ra": 148.227228,
+              "dec": -4.71336,
+              "fast_mainbeam_mJy": 0.005,
+              "CompName": "VLASS1QLCIR J095254.53-044248.0",
+              "Fpeak": "1.044",
+              "Ftot": "1.016"
+            },
+            {
+              "sep_arcmin": 4.815,
+              "flux_mJy": 4.38,
+              "ra": 148.227072,
+              "dec": -4.859528,
+              "fast_mainbeam_mJy": 0.002,
+              "CompName": "VLASS1QLCIR J095254.49-045134.2",
+              "Fpeak": "0.706",
+              "Ftot": "4.385"
+            }
+          ],
+          "gt20mJy": [],
+          "brightest_5": [
+            {
+              "sep_arcmin": 3.52,
+              "flux_mJy": 17.99,
+              "ra": 148.221373,
+              "dec": -4.83643,
+              "fast_mainbeam_mJy": 0.303,
+              "CompName": "VLASS1QLCIR J095253.12-045011.1",
+              "Fpeak": "2.693",
+              "Ftot": "17.987"
+            },
+            {
+              "sep_arcmin": 3.265,
+              "flux_mJy": 11.06,
+              "ra": 148.218502,
+              "dec": -4.831063,
+              "fast_mainbeam_mJy": 0.329,
+              "CompName": "VLASS1QLCIR J095252.44-044951.8",
+              "Fpeak": "0.736",
+              "Ftot": "11.061"
+            },
+            {
+              "sep_arcmin": 3.438,
+              "flux_mJy": 6.81,
+              "ra": 148.218912,
+              "dec": -4.834263,
+              "fast_mainbeam_mJy": 0.138,
+              "CompName": "VLASS1QLCIR J095252.53-045003.3",
+              "Fpeak": "1.871",
+              "Ftot": "6.811"
+            },
+            {
+              "sep_arcmin": 4.815,
+              "flux_mJy": 4.38,
+              "ra": 148.227072,
+              "dec": -4.859528,
+              "fast_mainbeam_mJy": 0.002,
+              "CompName": "VLASS1QLCIR J095254.49-045134.2",
+              "Fpeak": "0.706",
+              "Ftot": "4.385"
+            },
+            {
+              "sep_arcmin": 9.445,
+              "flux_mJy": 3.38,
+              "ra": 148.195495,
+              "dec": -4.931753,
+              "fast_mainbeam_mJy": 0.0,
+              "CompName": "VLASS1QLCIR J095246.91-045554.3",
+              "Fpeak": "1.273",
+              "Ftot": "3.383"
+            }
+          ]
+        },
+        "RACS_low_888MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        },
+        "RACS_mid_1368MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        },
+        "TGSS_150MHz": {
+          "count_10am": 4,
+          "lt3am": [],
+          "lt5am": [
+            {
+              "sep_arcmin": 3.31,
+              "flux_mJy": 262.0,
+              "ra": 148.22229,
+              "dec": -4.83305,
+              "fast_mainbeam_mJy": 7.078
+            },
+            {
+              "sep_arcmin": 4.99,
+              "flux_mJy": 100.7,
+              "ra": 148.21056,
+              "dec": -4.85875,
+              "fast_mainbeam_mJy": 0.027
+            }
+          ],
+          "gt20mJy": [
+            {
+              "sep_arcmin": 3.31,
+              "flux_mJy": 262.0,
+              "ra": 148.22229,
+              "dec": -4.83305,
+              "fast_mainbeam_mJy": 7.078
+            },
+            {
+              "sep_arcmin": 4.99,
+              "flux_mJy": 100.7,
+              "ra": 148.21056,
+              "dec": -4.85875,
+              "fast_mainbeam_mJy": 0.027
+            },
+            {
+              "sep_arcmin": 5.532,
+              "flux_mJy": 46.7,
+              "ra": 148.23134,
+              "dec": -4.87193,
+              "fast_mainbeam_mJy": 0.002
+            },
+            {
+              "sep_arcmin": 9.438,
+              "flux_mJy": 56.4,
+              "ra": 148.1945,
+              "dec": -4.93137,
+              "fast_mainbeam_mJy": 0.0
+            }
+          ],
+          "brightest_5": [
+            {
+              "sep_arcmin": 3.31,
+              "flux_mJy": 262.0,
+              "ra": 148.22229,
+              "dec": -4.83305,
+              "fast_mainbeam_mJy": 7.078
+            },
+            {
+              "sep_arcmin": 4.99,
+              "flux_mJy": 100.7,
+              "ra": 148.21056,
+              "dec": -4.85875,
+              "fast_mainbeam_mJy": 0.027
+            },
+            {
+              "sep_arcmin": 9.438,
+              "flux_mJy": 56.4,
+              "ra": 148.1945,
+              "dec": -4.93137,
+              "fast_mainbeam_mJy": 0.0
+            },
+            {
+              "sep_arcmin": 5.532,
+              "flux_mJy": 46.7,
+              "ra": 148.23134,
+              "dec": -4.87193,
+              "fast_mainbeam_mJy": 0.002
+            }
+          ]
+        },
+        "WENSS_325MHz": {
+          "count_10am": 0,
+          "lt3am": [],
+          "lt5am": [],
+          "gt20mJy": []
+        },
+        "GLEAM_200MHz": {
+          "count_10am": 1,
+          "lt3am": [],
+          "lt5am": [
+            {
+              "sep_arcmin": 4.147,
+              "flux_mJy": null,
+              "ra": 148.222458,
+              "dec": -4.847468,
+              "fast_mainbeam_mJy": null
+            }
+          ],
+          "gt20mJy": [],
+          "brightest_5": [
+            {
+              "sep_arcmin": 4.147,
+              "flux_mJy": null,
+              "ra": 148.222458,
+              "dec": -4.847468,
+              "fast_mainbeam_mJy": null
+            }
+          ]
+        }
+      },
+      "space_exact": {
+        "HST_JWST_HLA_3am": [],
+        "HST_JWST_HLA_inside_90as_beam_count": 0,
+        "Euclid_dr1.mer_catalogue_wide_survey": {
+          "count_3am": 0
+        },
+        "Euclid_dr1.mer_catalogue_wide_mode": {
+          "count_3am": 0
+        },
+        "Euclid_dr1.mer_catalogue_wide_survey_90as_agg": {
+          "n_tot": 0.0,
+          "max_sma": null,
+          "max_flux": null
+        },
+        "Euclid_dr1.mer_catalogue_wide_mode_90as_agg": {
+          "n_tot": 0.0,
+          "max_sma": null,
+          "max_flux": null
+        }
+      },
+      "tidal_1p5deg": {
+        "NED_1p5deg_count": 0,
+        "NED_lt500kpc_count": 0,
+        "NED_closest_15": [],
+        "SIMBAD_1p5deg_count": 0,
+        "SIMBAD_lt500kpc_count": 0,
+        "SIMBAD_closest_15": [],
+        "DESI_DR1_err": "Expecting value: line 1 column 1 (char 0)",
+        "HECATE_err": "Error tokenizing data. C error: Expected 1 fields in line 4, saw 2\n",
+        "VizieR_PGC_30am_count": 46
+      }
+    }
+  }
+}
