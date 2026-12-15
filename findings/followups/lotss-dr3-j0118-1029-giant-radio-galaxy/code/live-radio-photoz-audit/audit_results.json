@@ -1,0 +1,42 @@
+{
+  "parent": "lotss-dr3-j0118-1029-giant-radio-galaxy",
+  "audit_id": "live-radio-photoz-audit",
+  "date": "2026-12-15",
+  "verdict": "STRONG_CANDIDATE_CONFIRMED_12ARCMIN_GRG_PROVISIONAL_5MPC",
+  "live_radio_verification": {
+    "lotss_dr3_20arcsec_vs_repo": {"max_abs_diff": 0.0, "pearson_r": 1.0, "rms_uJy": 138.82},
+    "lotss_dr3_9arcsec_native": {"rms_uJy": 102.96, "host_snr": 42.2, "sw_hotspot_snr": 486.2, "native_beam_arcsec": 9.0},
+    "first_1p4ghz": {"pearson_r_vs_repo": 1.0, "core_snr": 19.6, "core_mJy": 2.91, "sw_pk1_snr": 62.4, "sw_pk1_mJy": 8.97, "sw_pk2_mJy": 1.80, "doublet_sep_arcsec": 11.38, "doublet_pa_deg": 71.56},
+    "vlass_3ghz": {"pearson_r_vs_repo": 1.0, "core_snr": 32.7, "core_mJy": 4.75, "core_alpha_1p4_3": 0.64, "sw_snr": 21.0, "sw_mJy": 3.30, "sw_pk1_alpha_1p4_3": -1.31, "sw_pk2_alpha_1p4_3": -1.26},
+    "nvss_1p4ghz": {"core_snr": 8.2, "sw_snr": 42.3, "sw_alpha_144_1400": -0.80},
+    "tgss_150mhz": {"sw_snr": 21.1, "sw_mJy": 68.8, "core_snr": 2.9},
+    "racs_low_888mhz": {"core_snr": 6.4, "sw_snr": 33.6},
+    "racs_mid_1367mhz_new_7th_survey": {"core_snr": 23.0, "core_mJy": 3.48, "sw_snr": 70.7, "sw_mJy": 10.69, "smoothed_ne_plume_snr": 3.0, "smoothed_sw_backflow_snr": 2.7},
+    "three_night_sky_noise_r": [0.035, 0.059, 0.088]
+  },
+  "geometry_and_sw_killtests": {
+    "connected_core_ne_las_arcmin": 11.95,
+    "empty_sw_gap_arcmin": [2.6, 3.0],
+    "total_tip_to_tip_las_arcmin": 18.80,
+    "arm_length_ratio_peak": 1.33,
+    "pca_pa_deg": {"inner_sw_jet": 66.44, "ne_plume": 66.95, "host_to_sw": 68.43, "sw_backflow": 68.56, "first_doublet": 71.56},
+    "sw_hotspot_legacy_dr10_3sig_ul": {"g": 25.34, "r": 24.62, "i": 23.69, "z": 23.50},
+    "sw_hotspot_unwise_neo7_max_snr": {"W1_pk1": 0.70, "W1_pk2": -1.81, "W1_mid": 1.14, "W2_max": 1.40}
+  },
+  "host_photometry_and_z_tension": {
+    "host_dered_dr10": {"g": 19.859, "r": 18.539, "i": 18.069, "z": 17.834, "g_minus_r": 1.320, "W1_minus_W2_vega": 0.537},
+    "host_dered_sdss": {"u": 21.257, "g": 19.998, "r": 18.640, "i": 18.247, "z": 17.841, "g_minus_r": 1.358, "z_phot_sdss": 0.3067},
+    "zhou21_dr9_z_phot": {"z_med": 0.2802, "z_err": 0.0307},
+    "sdss_dr18_empirical_color_twins_exact_N30": {"z_med": 0.2242, "z_68ci": [0.198, 0.309], "lls_18p8_Mpc_med": 4.06, "lls_68ci_Mpc": [3.69, 5.12], "P_ge_4p5_Mpc": 0.367, "P_ge_5p0_Mpc": 0.267},
+    "sdss_dr18_empirical_color_twins_broad_N489": {"z_med": 0.2278, "z_68ci": [0.201, 0.268], "lls_18p8_Mpc_med": 4.11, "lls_68ci_Mpc": [3.73, 4.64], "P_ge_4p5_Mpc": 0.221, "P_ge_5p0_Mpc": 0.084},
+    "archival_specz_hits": 0
+  },
+  "statistical_and_bundle_audit": {
+    "eval_ridge_without_sw_complex": {"f_tot": 0.6437, "f_NE": 1.0, "Z_rot": 8.5},
+    "unbiased_P_LEE_without_hostless_prior": {"F50_N5000": 0.093, "F130_wider_N5000": 0.184},
+    "manik26_actual_grg_count": 2333,
+    "nearest_manik26_grg_arcmin": 69.56,
+    "stale_v1_hero_figure": true,
+    "posix_crlf_hash_mismatches": 3
+  }
+}

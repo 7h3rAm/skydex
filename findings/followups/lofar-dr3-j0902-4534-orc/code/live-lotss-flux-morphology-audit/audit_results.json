@@ -1,0 +1,45 @@
+{
+  "parent": "lofar-dr3-j0902-4534-orc",
+  "audit_id": "live-lotss-flux-morphology-audit",
+  "date": "2026-12-15",
+  "verdict": "PARTIALLY_SUPPORTED_DOWNGRADED_NOT_CANONICAL_ORC",
+  "authenticity_and_novelty": {
+    "live_lofar_sha256_exact_match": true,
+    "max_abs_diff_vs_repo": 0.0,
+    "four_night_sky_noise_r_range": [0.09, 0.32],
+    "four_night_ring_r_range": [0.60, 0.92],
+    "dr2_vs_dr3_6arcsec_sky_noise_r": 0.9847,
+    "dr2_vs_dr3_6arcsec_ring_r": 0.9942,
+    "prior_hits_degasperin26_mostert24_simbad": 0
+  },
+  "jvm_flux_error_and_spectral_index": {
+    "field_cleaned_sources_S20_over_S6": [0.915, 0.896],
+    "j0902_conv_6_to_20_S_mJy": 20.87,
+    "j0902_actual_cleaned_dr3_20arcsec_S_mJy": {"value": 10.00, "err": 0.46, "peak_mJy": 1.54, "peak_snr": 13.5},
+    "j0902_actual_cleaned_dr2_20arcsec_S_mJy": {"value": 10.09, "err": 0.50},
+    "single_night_20arcsec_S_mJy": {"P134+44": 10.47, "P138+45": 9.96, "P137+47": 9.02},
+    "median_pixel_ratio_actual20_over_conv6to20": 0.548,
+    "nvss_3sig_ul_mJy": {"r50_3p5beams": 2.48, "author_ul": 1.98},
+    "corrected_alpha_144_1400_ul": {"vs_2p48mJy": -0.63, "vs_1p98mJy": -0.73, "author_claimed": -0.99}
+  },
+  "morphology_and_model_selection": {
+    "clean_bg_rms_6arcsec_uJy": 57.9,
+    "interior_mean_snr_r14": 0.49,
+    "uniform_ring_vs_fr2_12p_clean_rms": {"chi2_ring": 545.6, "chi2_fr2": 527.9, "dchi2_fr2_minus_ring": -17.7, "dAIC": -7.7, "dBIC": 11.3},
+    "subsampled_6arcsec_16phase_median": {"dchi2_fr2_minus_ring": -25.5, "dAIC": -15.5, "dBIC_ring_vs_fr2": 4.0, "dBIC_quad_vs_ring": 81.8},
+    "bipolar_quad_ring_m2": 0.56,
+    "bipolar_vs_uniform_ring_dBIC": [56.0, 71.0],
+    "exact_6arcsec_arc_and_gap_snr": {"NE_arc": 12.91, "SW_arc": 16.72, "SE_gap_105_145": 1.83, "SE_gap_115_145": 1.52, "NW_gap_295_330": 3.00},
+    "beam_spillover_into_zeroed_gaps_at_20arcsec_snr": [1.45, 1.48]
+  },
+  "optical_host_geometry": {
+    "central_galaxy_4p7arcsec": {"id": "SDSS J090205.91+453410.2", "r_mag": 22.68, "g_minus_r": 0.82, "W1_mag": 21.71, "chance_align_prob": 0.30},
+    "wh24_bcg_z0p3952": {"offset_arcsec": 27.7, "pa_deg": 141, "r_mag": 18.51, "W1_mag": 17.02, "logMstar": 11.62, "lofar_6arcsec_snr_at_pos": 3.48, "lofar_6arcsec_snr_within_3arcsec": 4.25},
+    "rim_knots_ge5sig_with_optical_within_3arcsec": "5/15"
+  },
+  "null_controls_mismatch": {
+    "j0902_peak_snr_6arcsec": [7.6, 8.5],
+    "null_doubles_median_peak_snr": 28.8,
+    "null_doubles_range_peak_snr": [13.7, 347.2]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "parent": "vlt-muse-desi043-highz-dspl",
+  "audit_id": "live-eso-muse-lens-audit",
+  "date": "2026-12-15",
+  "verdict": "STRONG_CANDIDATE_CORE_CONFIRMED_SECONDARY_OVERCLAIMS_TRIMMED",
+  "live_eso_cubes": {
+    "combined_adp": "ADP.2024-12-17T09:03:31.007",
+    "exptime_s": 7306.61,
+    "sky_res_arcsec": 1.2345,
+    "nights": [
+      {"adp": "ADP.2023-07-07T10:11:15.604", "date": "2023-06-21", "sky_res": 1.55, "B_empSNR_range": [3.2, 4.6], "A1_empSNR": 26.8, "A2_empSNR": 4.7},
+      {"adp": "ADP.2023-10-18T14:50:59.929", "date": "2023-10-03", "sky_res": 1.23, "B_empSNR_range": [3.2, 6.4], "A1_empSNR": 37.5, "A2_empSNR": 4.8},
+      {"adp": "ADP.2024-08-31T02:03:08.604", "date": "2024-08-15", "sky_res": 0.92, "B_empSNR_range": [6.5, 13.0], "A1_empSNR": 68.7, "A2_empSNR": 14.3}
+    ]
+  },
+  "combined_detections": {
+    "deflector_G1_z": 0.6220,
+    "deflector_G1_D4000": 1.87,
+    "plane_B_5659p2_A_vac": {
+      "B1": {"dra": 1.42, "ddec": -4.39, "empSNR": 10.9},
+      "B2": {"dra": -3.43, "ddec": -3.80, "empSNR": 10.3},
+      "B3": {"dra": 6.98, "ddec": 1.04, "empSNR": 10.0},
+      "B4": {"dra": -1.21, "ddec": 1.87, "empSNR": 7.7}
+    },
+    "plane_A_7179p6_A_vac": {
+      "A1": {"dra": -1.60, "ddec": -0.59, "r_arcsec": 1.70, "empSNR": 86.4, "statSNR": 112.9, "n3_fwhm_maj": 1.66, "n3_fwhm_min": 1.15, "n3_q": 0.69, "n3_radial_dPA_deg": 3.6},
+      "A2": {"dra": 9.58, "ddec": 3.19, "r_arcsec": 10.10, "empSNR": 15.8, "statSNR": 24.3, "n3_fwhm_maj": 1.07, "n3_fwhm_min": 1.06, "n3_q": 0.99}
+    },
+    "unmodeled_z0p62_group_members": [
+      {"label": "Gal_S_OII", "dra": 2.19, "ddec": -7.59, "z_OII": 0.6228, "OII_snr": 17.0},
+      {"label": "Gal_SE_nearB1", "dra": 2.19, "ddec": -3.99, "sep_to_B1_arcsec": 0.87},
+      {"label": "Gal_NE_bright", "dra": 6.19, "ddec": 5.61, "sep_to_A2_arcsec": 4.1},
+      {"label": "Gal_NNE", "dra": 2.99, "ddec": 6.61}
+    ]
+  },
+  "line_profile_checks": {
+    "A1_centroid_vac_A": 7180.30,
+    "A2_centroid_vac_A": 7180.43,
+    "delta_lambda_A": 0.13,
+    "delta_v_centroid_kms": 5.4,
+    "delta_v_xcorr_kms": {"value": -10.5, "err": 5.3},
+    "emg_vs_OII_dchi2_stat": {"A1": 241.5, "B_stack": 19.3, "A2_alone": 9.8},
+    "secondary_lines_4750_9350_max_statSNR": 2.7
+  },
+  "independent_tm15_blind_B_to_A2_predictions": {
+    "beta_planck18": 0.95110,
+    "alpha_scale_4p906_over_3p655": 1.05141,
+    "predictions_by_gamma": [
+      {"gamma": 1.35, "pred_dra": 9.36, "pred_ddec": 3.43, "err_arcsec": 0.32, "n_outer_images": 1},
+      {"gamma": 1.45, "pred_dra": 9.21, "pred_ddec": 3.46, "err_arcsec": 0.46, "mu_out": 5.0, "n_outer_images": 1},
+      {"gamma": 1.55, "pred_dra": 9.19, "pred_ddec": 3.51, "err_arcsec": 0.51, "mu_out": 3.5, "n_outer_images": 1},
+      {"gamma": 1.80, "pred_dra": 9.48, "pred_ddec": 3.64, "err_arcsec": 0.46, "n_outer_images": 1},
+      {"gamma": 2.00, "pred_dra": 10.16, "pred_ddec": 3.61, "err_arcsec": 0.72, "n_outer_images": 1}
+    ]
+  },
+  "flaws_caught": {
+    "unlensed_3blob_vs_2blob_dchi2": {"two_blob_chi2A": 12557.8, "three_blob_chi2A": 12140.7, "improvement": -417.1, "note": "Author compared 2-knot lensed A1 against 1-blob unlensed A1; matching knot counts erases 2SEP raw chi2 lead."},
+    "a1_continuum_break_mirror_control": {
+      "A1_step": {"value": 4.26, "se": 1.72, "snr": 2.48},
+      "mirror_halo_step": {"value": 8.58, "se": 2.24, "snr": 3.82},
+      "B4_step_snr": -6.26
+    }
+  },
+  "prior_art": {
+    "lin_2026_table4_source_z": 0,
+    "eso_telbib_programs_checked": ["111.24P8", "112.2614", "113.267Q", "110.241E"],
+    "prior_source_plane_identifications": 0
+  }
+}

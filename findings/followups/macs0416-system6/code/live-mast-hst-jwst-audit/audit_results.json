@@ -1,0 +1,46 @@
+{
+  "parent": "macs0416-system6",
+  "audit_id": "live-mast-hst-jwst-audit",
+  "date": "2026-12-15",
+  "verdict": "STRONG_CANDIDATE_PHOTOMETRICALLY_CONFIRMED",
+  "hst_sep2025_f140w": {
+    "drz_2025_minus_2014_nJy": {"A": 152.2, "A_err_stat": 14.7, "A_snr": 10.3, "B": 2.1, "B_err_stat": 14.0, "B_snr": 0.2},
+    "drz_fwhm_arcsec": {"A": 0.226},
+    "individual_flt_r0p15_nJy": {
+      "ifjz11noq": {"A": 198.0, "A_err": 20.5, "A_snr": 9.7, "B": -6.8, "dq_center": 0, "xy_A": [811, 326]},
+      "ifjz11nqq": {"A": 183.9, "A_err": 18.5, "A_snr": 9.9, "B": 17.4, "dq_center": 0, "xy_A": [811, 376]},
+      "ifjz11o2q": {"A": 189.3, "A_err": 24.4, "A_snr": 7.7, "B": 5.2, "dq_center": 0, "xy_A": [856, 327]},
+      "ifjz11o6q": {"A": 195.1, "A_err": 21.9, "A_snr": 8.9, "B": 8.1, "dq_center": 0, "xy_A": [856, 376]}
+    },
+    "null_2014_split_nJy": {"A": 12.9, "A_err": 5.4, "A_snr": 2.4}
+  },
+  "jwst_jan2026_nircam": {
+    "F150W_vs_2025": {"dPA_V3_deg": 0.05, "A_nJy": 64.1, "A_err": 6.8, "A_snr": 9.4, "B_nJy": 82.7, "B_err": 7.3, "B_snr": 11.4, "fwhm_A": 0.065, "fwhm_B": 0.071, "rel_astrom_arcsec": 0.0020},
+    "F150W_vs_2023": {"dPA_V3_deg": 0.002, "A_nJy": 63.0, "A_err": 8.1, "A_snr": 7.8, "B_nJy": 83.5, "B_err": 7.8, "B_snr": 10.8},
+    "F210M_vs_2023": {"dPA_V3_deg": 207.6, "A_nJy": 149.6, "A_err": 10.8, "A_snr": 13.8, "B_nJy": 142.1, "B_err": 10.8, "B_snr": 13.2, "fwhm_A": 0.079, "fwhm_B": 0.083, "rel_astrom_arcsec": 0.0034},
+    "F300M_vs_2024_o019": {"dPA_V3_deg": -4.8, "A_nJy": 199.4, "A_err": 14.6, "A_snr": 13.7, "B_nJy": 123.2, "B_err": 15.4, "B_snr": 8.0, "fwhm_A": 0.139, "fwhm_B": 0.124, "rel_astrom_arcsec": 0.0063},
+    "F300M_vs_2024_o018": {"A_nJy": 143.9, "A_err": 20.4, "A_snr": 7.1, "B_nJy": 120.0, "B_err": 20.2, "B_snr": 5.9},
+    "F444W_vs_2023": {"dPA_V3_deg": 0.002, "A_nJy": 132.9, "A_err": 6.8, "A_snr": 19.4, "B_nJy": 74.9, "B_err": 6.5, "B_snr": 11.5, "fwhm_A": 0.163, "fwhm_B": 0.157, "rel_astrom_arcsec": 0.0099},
+    "F444W_vs_2022": {"dPA_V3_deg": 15.5, "A_nJy": 138.2, "A_err": 15.1, "A_snr": 9.1, "B_nJy": 83.1, "B_err": 15.3, "B_snr": 5.4},
+    "null_F150W_2025_2023": {"A_nJy": -1.8, "A_err": 1.6, "B_nJy": -1.2, "B_err": 2.2},
+    "null_F444W_2023_2022": {"A_nJy": 2.1, "A_err": 9.4, "B_nJy": 7.7, "B_err": 9.1}
+  },
+  "color_contrast_mag": {
+    "F150W_minus_F444W_A_minus_B_2023ref": {"value": 0.90, "stat_err": 0.19, "sys7_err": 0.24, "stat_sigma": 4.8},
+    "F150W_minus_F444W_A_minus_B_2022ref": {"value": 0.83, "stat_err": 0.28},
+    "F150W_minus_F300M_A_minus_B_o019ref": {"value": 0.80, "stat_err": 0.22, "sys7_err": 0.27}
+  },
+  "microlensing_and_physics": {
+    "macro_magnifications": {"mu_A": 7.8, "mu_B": -4.9, "sep_arcsec": 5.50},
+    "single_star_caustic_ruled_out": {"req_mu_hypergiant": 17600, "max_point_microcaustic_mu": 710, "mag_deficit": 3.5, "crossing_days_obs": 5},
+    "saddle_microlensing_expansion_sensitivity": "A routine +0.6 to +0.8 mag demagnification of saddle-point image B drops inferred blackbody radius growth R_A/R_B from +44% to +9% or 0%, while achromatic-invariant cooling (+0.90 mag) remains robust."
+  },
+  "archive_and_tns_updates": {
+    "tns_designation": "AT 2026anfn",
+    "tns_submitted_utc": "2026-12-13T09:27:23Z",
+    "proprietary_mast_coverage": [
+      "HST PID 17908 F140W visits on 2026-07-06, 2026-08-11, 2026-08-12, 2026-08-14 (releasing Jan-Feb 2027)",
+      "JWST PID 9969 NIRCam F150W/F200W/F277W/F356W (6700 s each) taken 2026-12-07 covering both A and B (currently proprietary)"
+    ]
+  }
+}
