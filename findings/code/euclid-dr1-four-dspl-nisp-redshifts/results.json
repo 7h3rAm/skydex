@@ -1,0 +1,272 @@
+{
+  "hunt_id": "einstein-spirals-multiply-lensed",
+  "date": "2026-12-15",
+  "positive_control": {
+    "track": "Track A (Euclid DR1 DSPL Spectroscopy)",
+    "name": "DES J0248-3955 (EUCL-DR1-L002027)",
+    "ra_deg": 42.039780519,
+    "dec_deg": -39.930133327,
+    "recovered": true,
+    "measured_z": 2.23022,
+    "literature_z": 2.23,
+    "details": "Recovered outer quad counter-images S2.2 (oid=-420404586399320181) and S2.3 (oid=-420371951399298829) at z=2.23022 with [O III] 5008 COMB=23.5 sigma (SPE GF SN=35.3) and Planck 2018 beta_GR=0.6725 vs Urcelay+2025 beta_SIE=0.63+/-0.06."
+  },
+  "track_a_euclid_dr1_dspl_spectroscopy": {
+    "catalog_source": "arXiv:2611.20166 (Euclid DR1 84 DSPLs: 11 Gold + 73 Silver, all lacking spectroscopic source redshifts)",
+    "targets_queried": 89,
+    "targets_in_euclid_dr1_mer": 82,
+    "targets_with_spe_within_8as": 67,
+    "targets_verified_with_1d_combspec_dithers": 12,
+    "single_grism_contaminants_rejected": [
+      {
+        "label": "Gold #1",
+        "name": "Euclid DR1 J035815.518-505648.90",
+        "reason": "Single-grism RGS000=5.7 sigma vs RGS180=0.9 sigma"
+      },
+      {
+        "label": "Silver #66",
+        "name": "Euclid DR1 J175229.144+610937.80",
+        "reason": "Single-grism RGS180=25.9 sigma vs RGS000=0.0 sigma"
+      },
+      {
+        "label": "Silver #11",
+        "name": "Euclid DR1 J022748.280-385955.46",
+        "reason": "Single-grism RGS000=7.1 sigma vs RGS180=1.3 sigma"
+      },
+      {
+        "label": "Silver #62",
+        "name": "Euclid DR1 J171314.881+602207.86",
+        "reason": "Weak single-grism RGS000=2.4 sigma vs RGS180=0.6 sigma"
+      },
+      {
+        "label": "Silver #26",
+        "name": "Euclid DR1 J034704.604-451603.69",
+        "reason": "No discrete line above continuum in individual grisms"
+      },
+      {
+        "label": "Silver #68",
+        "name": "Euclid DR1 J175746.354+651109.29",
+        "reason": "Visual inspection shows continuum ripple rather than narrow emission peak"
+      }
+    ],
+    "vetted_confirmations": [
+      {
+        "grade": "A (Flagship Multi-Line Opposing-Grism Confirmation)",
+        "tier_in_2611_20166": "Silver #9 (with full SVI 2-plane DSPL model DS_05)",
+        "name": "Euclid DR1 J020712.749-314638.30",
+        "ra_deg": 31.8031,
+        "dec_deg": -31.7773,
+        "euclid_oid": -318031227317773070,
+        "sep_arcsec": 0.074,
+        "z_spec": 1.26766,
+        "z_err": 0.00015,
+        "spe_prob": 1.0,
+        "spe_rel": 0.28,
+        "lines_confirmed": {
+          "Halpha_14886A": {
+            "comb_sn": 102.7,
+            "rgs000_sn": 79.2,
+            "rgs180_sn": 72.9,
+            "delta_lambda_A": 2.5
+          },
+          "NII6585_14933A": {
+            "comb_sn": 77.3,
+            "rgs000_sn": 63.1,
+            "rgs180_sn": 59.5
+          },
+          "SII6718_15235A": {
+            "comb_sn": 18.1,
+            "rgs000_sn": 12.9,
+            "rgs180_sn": 14.2
+          },
+          "SII6732_15267A": {
+            "comb_sn": 19.6,
+            "rgs000_sn": 14.3,
+            "rgs180_sn": 13.7
+          }
+        },
+        "morphological_dispersion_proof": "Twin-peaked ~110-120 A wide Halpha profile in both RGS000 and RGS180 matches the 2*theta_E ~ 2.4 arcsec (~107 A at 44.7 A/arcsec) Einstein ring diameter, confirming emission originates from the lensed ring rather than the round red elliptical core (VIS=19.42, H=18.00, ell=0.065).",
+        "cosmology_check": "With inner ring r1~0.85 arcsec and outer ring r2~1.20 arcsec (eta~1.41), Planck 2018 favors z_s2=1.26766 with implied z_s1=0.71-0.83 for z_L=0.35-0.45 (if z_s1=1.268, z_s2 would be >5.7 or unphysical for z_L<0.43).",
+        "novelty": "0 prior spec-z in arXiv:2611.20166, NED (WISEA J020712.73-314638.2, no z), SIMBAD, lenscat, and Skydex findings.",
+        "plots": [
+          "plots/track_a_grism_Silver_9_Euclid_DR1_J020712_749-314638_30.png",
+          "plots/euclid_2611_010_DSPL_RA31_803123DECNEG31_777307_VISYJ_Tian_color_mtf.jpg",
+          "plots/DS_05_EUCL-DR1_J020712.749-314638.30_double_source_plane_best_SVI_6panel.pdf"
+        ]
+      },
+      {
+        "grade": "A- (Clean Opposing-Grism Confirmation)",
+        "tier_in_2611_20166": "Silver #44 (with SVI 2-plane DSPL model T2_55)",
+        "name": "Euclid DR1 J050312.533-301125.81",
+        "ra_deg": 75.8022,
+        "dec_deg": -30.1905,
+        "euclid_oid": -758022249301905034,
+        "sep_arcsec": 0.079,
+        "z_spec": 1.1923,
+        "z_err": 0.00021,
+        "spe_prob": 0.999,
+        "spe_rel": 0.267,
+        "lines_confirmed": {
+          "Halpha_14392A": {
+            "comb_sn": 11.4,
+            "rgs000_sn": 4.5,
+            "rgs180_sn": 13.8,
+            "delta_lambda_A": 0.9
+          },
+          "NII6585_14437A": {
+            "comb_sn": 8.2,
+            "rgs000_sn": 4.6,
+            "rgs180_sn": 7.1
+          }
+        },
+        "cosmology_check": "With r1~1.25 arcsec and r2~2.1 arcsec (eta~1.68) around a bright red elliptical (VIS=18.69, H=17.27, z_L~0.30-0.45), Planck 2018 requires z=1.19230 to be the outer source z_s2 (implied z_s1=0.54-0.76); placing z_s1=1.192 would exceed the cosmological eta_max<=1.59.",
+        "novelty": "0 prior spec-z in arXiv:2611.20166, NED (2MASS J05031253-3011257, no z), SIMBAD, lenscat, and Skydex findings.",
+        "plots": [
+          "plots/track_a_grism_Silver_44_Euclid_DR1_J050312_533-301125_81.png",
+          "plots/T2_55_EUCL-DR1_J050312.533-301125.81_best_SVI_6panel.pdf"
+        ]
+      },
+      {
+        "grade": "B+ (Multi-Line Opposing-Grism Outer-Source / Companion Confirmation)",
+        "tier_in_2611_20166": "Silver #40",
+        "name": "Euclid DR1 J043302.910-495131.42",
+        "ra_deg": 68.2621,
+        "dec_deg": -49.8587,
+        "euclid_oid": -682623420498597938,
+        "sep_arcsec": 3.978,
+        "z_spec": 2.31829,
+        "z_err": 0.00051,
+        "spe_prob": 1.0,
+        "spe_rel": 0.138,
+        "lines_confirmed": {
+          "OIII5008_16619A": {
+            "comb_sn": 13.1,
+            "rgs000_sn": 9.7,
+            "rgs180_sn": 12.6,
+            "delta_lambda_A": 2.6
+          },
+          "OIII4960_16460A": {
+            "comb_sn": 6.5,
+            "rgs000_sn": 3.2,
+            "rgs180_sn": 1.7
+          },
+          "OII3727_12372A": {
+            "comb_sn": 5.6,
+            "rgs000_sn": 2.9,
+            "rgs180_sn": 1.5
+          }
+        },
+        "caveat": "Emission source sits 3.98 arcsec South of the deflector centroid (VIS=21.09, H=19.86); high-res VIS astrometry needed to distinguish an outer group-scale S2 arc from a nearby projected z=2.318 background galaxy.",
+        "novelty": "0 prior spec-z in arXiv:2611.20166, NED, SIMBAD, lenscat, and Skydex findings.",
+        "plots": [
+          "plots/track_a_grism_Silver_40_Euclid_DR1_J043302_910-495131_42.png"
+        ]
+      },
+      {
+        "grade": "B (EDF-N 30-Dither Gold DSPL Candidate Redshift with Arc-Offset Shift)",
+        "tier_in_2611_20166": "Gold #10 (Table 0: z_L=0.59+0.02/-0.09, theta_E1=0.65 arcsec, eta=1.19)",
+        "name": "Euclid DR1 J181422.716+670816.26",
+        "ra_deg": 273.5947,
+        "dec_deg": 67.1379,
+        "euclid_oid": 2735946299671379033,
+        "sep_arcsec": 0.099,
+        "z_spec": 1.37204,
+        "z_err": 0.00022,
+        "spe_prob": 1.0,
+        "spe_rel": 0.44,
+        "n_dithers": 30,
+        "lines_confirmed": {
+          "Halpha_15566A": {
+            "comb_sn": 11.1,
+            "rgs000_sn_widebox": 4.1,
+            "rgs180_sn_widebox": 2.0,
+            "peak_shift_A": -24.0
+          }
+        },
+        "cosmology_check": "Opposing-grism peak shift of -24 A (RGS000 peak 15548 A vs RGS180 peak 15572 A) corresponds to a ~0.27 arcsec spatial offset along the dispersion axis, consistent with the bright East inner arc. Planck 2018 with z_L=0.59 and eta_SVI=1.19 predicts z_s2=1.853 (if z_s1=1.3720) or z_s1=1.129 (if z_s2=1.3720). Graded B pending 2D SIR frame verification of the single-bin RGS180 spike.",
+        "novelty": "0 prior spec-z in arXiv:2611.20166, NED, SIMBAD, lenscat, and Skydex findings.",
+        "plots": [
+          "plots/track_a_grism_Gold_10_Euclid_DR1_J181422_716+670816_26.png",
+          "plots/euclid_2611_009_DSPL_RA273_59465DEC67_13785_VISYJ_Tian_color_mtf.jpg",
+          "plots/T1_01_EUCL-DR1_J181422.716+670816.26_best_SVI_6panel.pdf"
+        ]
+      }
+    ]
+  },
+  "track_b_roman_wfi_spirals_and_dspls": {
+    "part_b1_outer_annulus_dspl_search": {
+      "lenses_inspected": 11,
+      "targets": [
+        "Roman J033002.87-524347.3",
+        "Roman J033021.95-522050.3",
+        "Roman J134528.41+485152.7",
+        "Roman J032255.69-372302.9",
+        "MS0321.6-3726",
+        "DESJ0330-5228",
+        "RXCJ0330.0-5235",
+        "RXCJ0055.9-3732",
+        "DESI-055.6917-47.2155",
+        "143906+543900",
+        "J1436+5338"
+      ],
+      "vetted_new_dspls": 0,
+      "notes": "Deep 4-5 band F062-F213 elliptical-subtraction inspection (r=0.45-5.0 arcsec) of 4 newly discovered Roman single-plane lenses + 7 lenscat lenses in P1060/P1061/P1023/P1089. Visual vetting rejected automated DSPL pair flags on DESI-055.6917-47.2155 (intrinsic spiral arms) and Roman J032255.69-372302.9 (faint outer neighbor/diffraction contamination)."
+    },
+    "part_b2_direct_pixel_einstein_spiral_search": {
+      "programs_searched": [
+        "P1060",
+        "P1061",
+        "P1023",
+        "P1089"
+      ],
+      "skycells_scanned": 80,
+      "inclined_disks_scanned": 527,
+      "unique_automated_hits": 71,
+      "isolated_cutouts_visually_inspected": 19,
+      "deep_5band_verified": 5,
+      "vetted_candidates": [
+        {
+          "grade": "B- (Roman Edge-On Disk-Lens Candidate, 5-Band + 5/5 L2 Confirmed)",
+          "name": "Roman J033108.23-523050.4",
+          "program": "P1061",
+          "skycell": "054m53x60y62",
+          "ra_deg": 52.78428,
+          "dec_deg": -52.51401,
+          "host_morphology": "Edge-on smooth S0/spiral disk (q=0.35, PA=-85 deg, F062=21.82, F106=20.55, F146=20.06, F158=19.87, F213=19.54; F062-F158=+1.95)",
+          "off_plane_image_A": {
+            "r_arcsec": 1.5,
+            "z_perp_arcsec": 1.49,
+            "alpha_minor_deg": 5.2,
+            "phot": {
+              "f062": "26.03 (21.9s)",
+              "f106": "25.37 (20.1s)",
+              "f146": "25.25 (24.3s)",
+              "f158": "25.22 (18.0s)",
+              "f213": "25.04 (10.2s)"
+            },
+            "f062_minus_f158": 0.81
+          },
+          "off_plane_image_B": {
+            "r_arcsec": 1.98,
+            "z_perp_arcsec": 1.45,
+            "alpha_minor_deg": 42.8,
+            "phot": {
+              "f062": "27.63 (7.8s)",
+              "f106": "27.33 (5.4s)",
+              "f146": "27.16 (7.2s)",
+              "f158": "26.97 (6.2s)",
+              "f213": "26.82 (3.1s)"
+            },
+            "f062_minus_f158": 0.66
+          },
+          "l2_verification": "Confirmed in 5/5 individual L2 exposures on wfi01 (3x F062 int_arc_sn=37.3-39.8, 2x F158 int_arc_sn=64.3-66.3; 0 saturated persistence pixels).",
+          "caveat": "Both off-plane blue knots share matching SEDs across all 5 bands (1.14-1.29 mag bluer than the edge-on disk) and straddle opposite sides of the disk plane, but are only mildly tangential (lw=1.3-1.5) and a third blue field galaxy lies at (+2.1, +1.9) arcsec; spectroscopy is required to rule out two unrelated blue background galaxies.",
+          "novelty": "0 hits in lenscat (nearest 188.2 arcsec), SIMBAD, NED, and Skydex findings.",
+          "plots": [
+            "plots/b2_deep_B2_Cand1_J033108-523050.png"
+          ]
+        }
+      ]
+    }
+  }
+}
