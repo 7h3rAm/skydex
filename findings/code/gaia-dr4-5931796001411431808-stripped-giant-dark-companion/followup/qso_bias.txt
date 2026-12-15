@@ -1,0 +1,1 @@
+2000 QSO median plx -0.0597, median bias -0.0526, median(plx-bias) -0.0055, median(plx+bias) -0.1162

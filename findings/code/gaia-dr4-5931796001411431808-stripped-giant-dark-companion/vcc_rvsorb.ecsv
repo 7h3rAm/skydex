@@ -1,0 +1,35 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - name: source_id
+#   datatype: int64
+#   description: Source Identifier
+#   meta: !!omap
+#   - {ucd: meta.id;meta.main}
+# - name: p_rvs
+#   unit: d
+#   datatype: float64
+#   description: Orbital period
+#   meta: !!omap
+#   - {ucd: time.period}
+# - name: k1r
+#   unit: km / s
+#   datatype: float32
+#   description: Semi-amplitude of the centre of mass
+#   meta: !!omap
+#   - {ucd: spect.dopplerVeloc.opt}
+# - name: k1re
+#   unit: km / s
+#   datatype: float32
+#   description: Standard error on the semi-amplitude of the centre of mass
+#   meta: !!omap
+#   - {ucd: stat.error;spect.dopplerVeloc.opt}
+# - name: er
+#   datatype: float64
+#   description: Eccentricity of the orbit
+#   meta: !!omap
+#   - {ucd: src.orbital.eccentricity}
+# schema: astropy-2.0
+source_id p_rvs k1r k1re er
+2129561440969123200 497.6781049335352 7.213722 1.6895156 0.5755505297186946
+4096330663585437568 582.3109212367024 20.745722 5.2270184 0.3034059821897667

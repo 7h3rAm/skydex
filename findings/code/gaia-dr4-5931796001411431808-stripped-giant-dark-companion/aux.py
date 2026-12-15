@@ -1,0 +1,11 @@
+from q import q
+t=q("select n.source_id, n.solution_type, n.mass_function, n.semi_amplitude_secondary, n.mass_ratio, n.period as p_nss, n.semi_amplitude_primary as k1, n.semi_amplitude_primary_error as k1e, n.eccentricity, n.significance from gaiadr4.nss_two_body_orbit n join gaiadr4.vari_compact_companion v using (source_id)",sync=False)
+t.write('vcc_nss.ecsv',overwrite=True); print('nss',len(t)); print(set(t['solution_type']))
+t=q("select n.source_id, n.period as p_rvs, n.semi_amplitude_primary as k1r, n.semi_amplitude_primary_error as k1re, n.eccentricity as er from gaiadr4.rvs_two_body_orbit n join gaiadr4.vari_compact_companion v using (source_id)",sync=False)
+t.write('vcc_rvsorb.ecsv',overwrite=True); print('rvsorb',len(t))
+t=q("select e.source_id, e.frequency, e.global_ranking, e.model_type, e.derived_primary_ecl_depth, e.derived_secondary_ecl_depth from gaiadr4.vari_eclipsing_binary e join gaiadr4.vari_compact_companion v using (source_id)",sync=False)
+t.write('vcc_eb.ecsv',overwrite=True); print('eb',len(t))
+t=q("select c.source_id, c.classifier_name, c.classifier_best_class_name, c.classifier_best_class_prob from gaiadr4.vari_classifier_result c join gaiadr4.vari_compact_companion v using (source_id)",sync=False)
+t.write('vcc_cls.ecsv',overwrite=True); print('cls',len(t))
+t=q("select b.* from gaiadr4.bh_two_body_orbit b join gaiadr4.vari_compact_companion v using (source_id)",sync=False)
+t.write('vcc_bh.ecsv',overwrite=True); print('bh',len(t))
