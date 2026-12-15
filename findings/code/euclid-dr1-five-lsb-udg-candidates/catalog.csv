@@ -1,0 +1,8 @@
+skydex_id,internal_id,tier,ra_deg,dec_deg,environment_or_agc,dist_mpc,ls_re_arcsec,vis_re_arcsec,re_kpc,ls_n,vis_n,ls_mu0_g,ls_mu_mean_e_g,ls_g_minus_r,n_gc_2re,n_gc_bg,p_gc,w50_kms,log_mhi,ebv_sf11
+Skydex-UDG-1,A2_BLIND_07,Tier-1_DualSurvey,64.653768,-60.572547,2MASX J04182887-6040194 S0/elliptical group (D=77.2 Mpc),77.2,4.27,4.76,1.69,0.66,0.83,25.25,25.82,0.48,3,2.15,0.36385,,,0.0157
+Skydex-UDG-2,A2W3_15,Tier-1_DualSurvey,67.695285,-29.865998,MCG-05-11-012 elliptical group (D=57.7 Mpc),57.7,5.06,3.87,1.25,1.01,1.06,25.24,26.37,0.51,2,2.05,0.60736,,,0.0184
+Skydex-UDG-3,A2W3_08,Tier-1_DualSurvey,188.791887,74.083444,NGC 4589 elliptical group (D=27.9 Mpc),27.9,11.52,15.37,1.82,0.52,0.7,26.7,27.08,1.14,19,19.75,0.59722,,,0.0263
+Skydex-LSB-4,A2W3_19,Tier-1_DualSurvey,186.15049,75.346139,NGC 4386 / NGC 4291 Draco elliptical group (D=24.5 Mpc),24.5,3.99,3.67,0.45,0.38,0.63,25.9,26.11,0.25,0,1.55,1.0,,,0.0304
+Skydex-UDG-5,B1_ISO_421306,Tier-1_DualSurvey,219.60598,71.842131,"Isolated void (>2.53 Mpc from Z 317-8 at D=25.6 Mpc); uncatalogued spiral 25"" SE",,4.07,7.31,,0.56,0.69,25.4,25.84,0.99,5,3.9,0.35163,,,0.0214
+Skydex-HIUDG-1,B2_AGC749502,Tier-2_ALFALFA_NarrowHI,238.82001,24.44139,AGC 749502,106.1,12.53,,6.45,1.42,,22.75,24.62,0.4,,,,22.0,9.47,0.0452
+Skydex-HIUDG-2,B2_AGC323196,Tier-2_ALFALFA_NarrowHI,339.20792,18.42917,AGC 323196,96.2,14.4,,6.72,1.32,,23.05,24.73,0.32,,,,26.0,9.43,0.0335
