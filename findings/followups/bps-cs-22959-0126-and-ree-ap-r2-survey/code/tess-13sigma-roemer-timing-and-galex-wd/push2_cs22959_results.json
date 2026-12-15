@@ -1,0 +1,868 @@
+{
+  "target": {
+    "name": "BPS CS 22959-0126",
+    "gaia_dr4_source_id": "6438147116190958720",
+    "tic_id": 464490800,
+    "ra_deg": 284.7057446708389,
+    "dec_deg": -64.76209587643085,
+    "parallax_mas": 0.7413817365621904,
+    "parallax_error_mas": 0.010944668,
+    "distance_pc": 1348.83,
+    "distance_error_pc": 19.91,
+    "galactic_l_deg": 331.0125,
+    "galactic_b_deg": -25.1306,
+    "Z_pc": -572.8,
+    "phot_g_mean_mag": 13.2713,
+    "bp_rp": 0.6189
+  },
+  "gaia_dr4_orbit": {
+    "solution_type": "Orbital (Circular)",
+    "period_d": 85.11286,
+    "period_error_d": 0.14003,
+    "t_periastron_rel_J2017_5_d": 29.761416,
+    "t_periastron_error_d": 2.979594,
+    "t_periastron_btjd": 966.63642,
+    "eccentricity": 0.02142,
+    "inclination_deg": 135.597,
+    "inclination_error_deg": 8.285,
+    "pos_ascending_node_deg_catalog": 125.106,
+    "pos_ascending_node_deg_resolved": 305.106,
+    "pos_ascending_node_error_deg": 11.594,
+    "arg_periastron_deg_resolved": 180.0,
+    "semi_major_axis_mas": 0.11283,
+    "semi_major_axis_error_mas": 0.00926,
+    "semi_major_axis_au": 0.15219,
+    "predicted_a1sini_over_c_s": 53.14,
+    "predicted_a1sini_over_c_error_s": 9.01,
+    "epoch_astrometry_n_transits": 160,
+    "epoch_astrometry_chi2_5param": 397.08,
+    "epoch_astrometry_chi2_orbit": 131.45,
+    "epoch_astrometry_dchi2": 265.63
+  },
+  "part_a_tess_pulsation_timing": {
+    "verdict": "DIRECT_13SIGMA_ORBITAL_ROMER_DELAY_DETECTION",
+    "tess_sectors_200s_used": [
+      66,
+      67,
+      93,
+      94,
+      101,
+      103,
+      104
+    ],
+    "tess_sector_102_status": "detector_edge_corrupted_excluded",
+    "n_qlp_cadences": 62997,
+    "time_baseline_d": 1106.5,
+    "barycorr_diagnostic": "TESScut FFI timestamps differ from target-barycentered QLP BTJD_TDB by -70.5 to +46.8 s across sectors; exact target-barycentered QLP BTJD_TDB used for primary timing, with BARYCORR-aligned TESScut confirming at 10.55 sigma.",
+    "global_single_phase_ft": {
+      "f0_best_dinv": 129.17670286,
+      "pulsation_period_s": 668.851256,
+      "snr_sigma": 31.07,
+      "ft_noise_sigma_ppm": 26.21,
+      "dchi2_fm_fixed_P_vs_const": 145.22
+    },
+    "three_epoch_fm_fixed_gaia_P": {
+      "note": "Allows independent epoch phase zero-points across 2023, 2025, 2026 to absorb intrinsic roAp multi-year phase wander while preserving full phase coherence inside each multi-sector epoch.",
+      "P_fixed_d": 85.11286,
+      "f0_dinv": 129.1757023,
+      "f0_error_dinv": 0.0001736,
+      "a1sini_over_c_s": 64.72,
+      "a1sini_over_c_error_s": 4.97,
+      "T0_mid_btjd": 3812.661,
+      "T0_mid_error_d": 1.158,
+      "phase_diff_from_gaia_Tp_cycles": 0.4382,
+      "phase_diff_from_nodeflip_cycles": -0.0618,
+      "phase_diff_from_nodeflip_sigma": -0.93,
+      "dchi2_vs_const_f0": 171.24,
+      "detection_sigma": 13.09,
+      "epoch_amplitudes_ppm": {
+        "2023 (S66+S67)": 1033.0,
+        "2025 (S93+S94)": 920.4,
+        "2026 (S101+S103+S104)": 887.1
+      }
+    },
+    "gaia_phase_locked_test": {
+      "alpha_fitted": -1.261,
+      "alpha_error": 0.101,
+      "node_ambiguity_resolved": "Negative sign (alpha = -1.261 +/- 0.101) resolves Gaia DR4 180-deg astrometric node ambiguity to Omega = 305.1 deg, omega_1 = 180 deg.",
+      "dchi2_fitted_alpha": 147.64,
+      "sigma_fitted_alpha": 12.15,
+      "dchi2_exact_alpha_minus1_zero_free_orb_params": 140.94,
+      "sigma_exact_alpha_minus1": 11.87
+    },
+    "three_epoch_fm_free_P_tess_alone": {
+      "P_tess_d": 84.3378,
+      "P_tess_error_d": 0.1939,
+      "f0_dinv": 129.1755451,
+      "a1sini_over_c_s": 68.55,
+      "a1sini_over_c_error_s": 5.14,
+      "dchi2_vs_const_f0": 183.7,
+      "detection_sigma": 13.55,
+      "blind_periodogram_peak_d": 84.5,
+      "blind_periodogram_peak_dchi2": 180.57,
+      "blind_periodogram_1yr_alias_111d_dchi2": 123.84
+    },
+    "joint_gaia_tess_orbit": {
+      "P_joint_d": 84.8899,
+      "P_joint_error_d": 0.136,
+      "a1sini_over_c_s": 66.38,
+      "dchi2_astrometry_from_min": 2.76,
+      "dchi2_tess_vs_const": 176.7
+    },
+    "segment_oc_4day": {
+      "n_segments": 42,
+      "chi2_flat_tau0": 289.19,
+      "chi2_red_flat": 6.89,
+      "chi2_gaia_zero_free": 112.44,
+      "chi2_red_gaia": 2.68,
+      "chi2_tess_fixed_P": 63.55,
+      "chi2_red_tess_fixed_P": 1.59,
+      "segments": [
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3099.932037785842,
+          "orb_phase_gaia": 0.0643161038378679,
+          "amp_ppm": 1018.8684218703288,
+          "snr": 5.197262188388729,
+          "tau_s": 9.64201370780779,
+          "sigma_tau_s": 20.482285544237115
+        },
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3104.314899042606,
+          "orb_phase_gaia": 0.11581080474308436,
+          "amp_ppm": 1029.6566391906736,
+          "snr": 4.627304754420315,
+          "tau_s": -32.06788769201277,
+          "sigma_tau_s": 23.005143132004573
+        },
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3108.6900585097783,
+          "orb_phase_gaia": 0.16721501650702209,
+          "amp_ppm": 825.8006060406467,
+          "snr": 2.5427037930381484,
+          "tau_s": -98.77373090111189,
+          "sigma_tau_s": 41.865595387990794
+        },
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3113.5787031277578,
+          "orb_phase_gaia": 0.2246522196688261,
+          "amp_ppm": 1198.569451936754,
+          "snr": 5.010815755396266,
+          "tau_s": -61.01462169440232,
+          "sigma_tau_s": 21.244406776721767
+        },
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3117.5178465980075,
+          "orb_phase_gaia": 0.2709336333253063,
+          "amp_ppm": 943.9466518954482,
+          "snr": 4.908323565478165,
+          "tau_s": 4.416976251513759,
+          "sigma_tau_s": 21.688017664433286
+        },
+        {
+          "sector": 66,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3122.0006646218003,
+          "orb_phase_gaia": 0.3236027368684482,
+          "amp_ppm": 1476.6426205923108,
+          "snr": 5.796240275189911,
+          "tau_s": -38.31910257454786,
+          "sigma_tau_s": 18.365665178943395
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3128.7530464655165,
+          "orb_phase_gaia": 0.40293718600332795,
+          "amp_ppm": 1326.8188667181707,
+          "snr": 6.603012689984601,
+          "tau_s": -15.178744252701883,
+          "sigma_tau_s": 16.121702802769093
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3132.905234411801,
+          "orb_phase_gaia": 0.45172168176307537,
+          "amp_ppm": 955.3801700251116,
+          "snr": 4.72642868886179,
+          "tau_s": -43.37533343773972,
+          "sigma_tau_s": 22.52267307908546
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3136.3189722975508,
+          "orb_phase_gaia": 0.49183004958425514,
+          "amp_ppm": 956.5517051526496,
+          "snr": 2.815716371728191,
+          "tau_s": 3.210361775189703,
+          "sigma_tau_s": 37.806296564418574
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3141.9253490838773,
+          "orb_phase_gaia": 0.5576999639759777,
+          "amp_ppm": 1117.383875431041,
+          "snr": 4.606533842058496,
+          "tau_s": 25.772338650434197,
+          "sigma_tau_s": 23.10887357842032
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3145.215664766414,
+          "orb_phase_gaia": 0.5963582312652953,
+          "amp_ppm": 1415.1484388070123,
+          "snr": 6.915609185939755,
+          "tau_s": 37.272852849526686,
+          "sigma_tau_s": 15.392976284327004
+        },
+        {
+          "sector": 67,
+          "epoch_idx": 0,
+          "epoch": "2023 (S66+S67)",
+          "btjd": 3149.7003387232166,
+          "orb_phase_gaia": 0.6490491403618499,
+          "amp_ppm": 642.4124048987303,
+          "snr": 2.5434971543362233,
+          "tau_s": 45.85614828269267,
+          "sigma_tau_s": 41.85253677573913
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3832.338919651635,
+          "orb_phase_gaia": 0.6694420964520447,
+          "amp_ppm": 1117.7642488989036,
+          "snr": 5.633370155472109,
+          "tau_s": 52.08639622302047,
+          "sigma_tau_s": 18.896647167316015
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3836.4741426307273,
+          "orb_phase_gaia": 0.7180272690162255,
+          "amp_ppm": 827.5634943010052,
+          "snr": 4.6031730100247055,
+          "tau_s": 55.677083638183795,
+          "sigma_tau_s": 23.125745645235543
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3840.0484053845603,
+          "orb_phase_gaia": 0.7600216605067729,
+          "amp_ppm": 681.9727097622593,
+          "snr": 3.0124854288355345,
+          "tau_s": 44.72422135043851,
+          "sigma_tau_s": 35.336870735336035
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3845.1482409623964,
+          "orb_phase_gaia": 0.8199401686140391,
+          "amp_ppm": 1297.7622470584945,
+          "snr": 5.857907375431741,
+          "tau_s": 49.02378407295609,
+          "sigma_tau_s": 18.172326970772374
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3848.7880372436357,
+          "orb_phase_gaia": 0.8627045204559067,
+          "amp_ppm": 1296.5832990808497,
+          "snr": 6.947088573195407,
+          "tau_s": 16.716751837733433,
+          "sigma_tau_s": 15.323225991615748
+        },
+        {
+          "sector": 93,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3852.9530165333886,
+          "orb_phase_gaia": 0.9116393030642413,
+          "amp_ppm": 1041.9515968259561,
+          "snr": 5.060041807467164,
+          "tau_s": 12.553486892771833,
+          "sigma_tau_s": 21.037732936070295
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3859.318665234176,
+          "orb_phase_gaia": 0.9864299835606545,
+          "amp_ppm": 848.4371415776208,
+          "snr": 5.83077028388352,
+          "tau_s": -5.857406990748766,
+          "sigma_tau_s": 18.256903120515936
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3863.2767741548414,
+          "orb_phase_gaia": 0.03293422430187576,
+          "amp_ppm": 769.6480187183664,
+          "snr": 5.658295401923393,
+          "tau_s": -11.522595990752857,
+          "sigma_tau_s": 18.81340591632226
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3866.54402397937,
+          "orb_phase_gaia": 0.07132148838354624,
+          "amp_ppm": 795.7942856787236,
+          "snr": 4.4694553508353945,
+          "tau_s": -35.61174060401165,
+          "sigma_tau_s": 23.81762425950793
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3871.6893878836613,
+          "orb_phase_gaia": 0.13177491361827975,
+          "amp_ppm": 944.7584372973482,
+          "snr": 5.001810856039315,
+          "tau_s": -71.34248175623537,
+          "sigma_tau_s": 21.282653673781358
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3875.041133711597,
+          "orb_phase_gaia": 0.17115493018930295,
+          "amp_ppm": 848.5281071303837,
+          "snr": 4.90786635820341,
+          "tau_s": -83.91791585922559,
+          "sigma_tau_s": 21.690038077934283
+        },
+        {
+          "sector": 94,
+          "epoch_idx": 1,
+          "epoch": "2025 (S93+S94)",
+          "btjd": 3878.8304928489574,
+          "orb_phase_gaia": 0.2156765118614743,
+          "amp_ppm": 874.9749843457662,
+          "snr": 6.180553419189823,
+          "tau_s": -64.3815814071053,
+          "sigma_tau_s": 17.22366930125148
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4103.524850831844,
+          "orb_phase_gaia": 0.8556343114750931,
+          "amp_ppm": 910.8086141562759,
+          "snr": 6.772559333318332,
+          "tau_s": 44.611082938672794,
+          "sigma_tau_s": 15.71810639843988
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4107.440128943977,
+          "orb_phase_gaia": 0.9016353285125049,
+          "amp_ppm": 1077.0319815283178,
+          "snr": 7.530483128455948,
+          "tau_s": 32.48729047459985,
+          "sigma_tau_s": 14.136119339885104
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4110.725155277685,
+          "orb_phase_gaia": 0.9402314506824752,
+          "amp_ppm": 848.40684889152,
+          "snr": 3.8139935392812037,
+          "tau_s": 18.213335914783592,
+          "sigma_tau_s": 27.91085173440195
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4115.891444303548,
+          "orb_phase_gaia": 0.0009307273858283338,
+          "amp_ppm": 713.0760564496367,
+          "snr": 4.020222876776566,
+          "tau_s": -62.442184438852024,
+          "sigma_tau_s": 26.479081248400384
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4119.024647427725,
+          "orb_phase_gaia": 0.03774306259396809,
+          "amp_ppm": 1302.124607141444,
+          "snr": 9.762968246952981,
+          "tau_s": -72.334234513353,
+          "sigma_tau_s": 10.903631508180741
+        },
+        {
+          "sector": 101,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4122.996519330273,
+          "orb_phase_gaia": 0.08440900606638024,
+          "amp_ppm": 756.8204967039476,
+          "snr": 5.559386229612694,
+          "tau_s": -88.7636692340822,
+          "sigma_tau_s": 19.14812243549785
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4155.3696462108755,
+          "orb_phase_gaia": 0.46476430102593014,
+          "amp_ppm": 843.5990684166436,
+          "snr": 5.771073943722146,
+          "tau_s": 19.827096498641318,
+          "sigma_tau_s": 18.445753637699337
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4159.382171987963,
+          "orb_phase_gaia": 0.5119078911741965,
+          "amp_ppm": 830.4828279118602,
+          "snr": 6.130533682029055,
+          "tau_s": 84.83574404509712,
+          "sigma_tau_s": 17.364199221822346
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4162.825963911727,
+          "orb_phase_gaia": 0.5523693670697227,
+          "amp_ppm": 948.5066467379147,
+          "snr": 6.0358128372527515,
+          "tau_s": 63.86235388604946,
+          "sigma_tau_s": 17.636697999286707
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4167.893934789563,
+          "orb_phase_gaia": 0.6119134934432822,
+          "amp_ppm": 708.2827383959834,
+          "snr": 3.6409412127748153,
+          "tau_s": 19.2933764268908,
+          "sigma_tau_s": 29.237442180428978
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4171.376850691355,
+          "orb_phase_gaia": 0.6528346410985932,
+          "amp_ppm": 681.6296189066776,
+          "snr": 4.074464023679457,
+          "tau_s": 73.11619219990554,
+          "sigma_tau_s": 26.12657948927304
+        },
+        {
+          "sector": 103,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4175.339000365408,
+          "orb_phase_gaia": 0.699386357079149,
+          "amp_ppm": 1109.3874901678237,
+          "snr": 8.704948297445117,
+          "tau_s": 62.38270493284541,
+          "sigma_tau_s": 12.228884601426982
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4181.724603494098,
+          "orb_phase_gaia": 0.7744114842615062,
+          "amp_ppm": 989.1092536622211,
+          "snr": 7.678566957950447,
+          "tau_s": 60.86901440436126,
+          "sigma_tau_s": 13.863499370885034
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4185.85869539204,
+          "orb_phase_gaia": 0.8229833676335048,
+          "amp_ppm": 775.3249124454724,
+          "snr": 5.801651162201901,
+          "tau_s": 51.289020371126234,
+          "sigma_tau_s": 18.348536513947
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4189.2469706388265,
+          "orb_phase_gaia": 0.8627925722138556,
+          "amp_ppm": 992.3447915270688,
+          "snr": 6.329357090847317,
+          "tau_s": 11.00789395558039,
+          "sigma_tau_s": 16.81873951222964
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4194.917209308094,
+          "orb_phase_gaia": 0.9294128066291094,
+          "amp_ppm": 1209.014919274512,
+          "snr": 5.937245173871996,
+          "tau_s": 5.420803568732406,
+          "sigma_tau_s": 17.92949508962617
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4198.33782323403,
+          "orb_phase_gaia": 0.9696019617743801,
+          "amp_ppm": 727.8430880618658,
+          "snr": 4.961924943148884,
+          "tau_s": -22.654394976586325,
+          "sigma_tau_s": 21.45373205167616
+        },
+        {
+          "sector": 104,
+          "epoch_idx": 2,
+          "epoch": "2026 (S101+S103+S104)",
+          "btjd": 4202.179310755634,
+          "orb_phase_gaia": 0.014736005351693393,
+          "amp_ppm": 865.2032126644169,
+          "snr": 7.047072661496157,
+          "tau_s": -27.11598776389345,
+          "sigma_tau_s": 15.105819579877005
+        }
+      ]
+    },
+    "tesscut_barycorr_aligned_crosscheck": {
+      "P_d": 84.5974,
+      "a1sini_over_c_s": 56.74,
+      "dchi2_vs_const": 111.39,
+      "sigma": 10.55
+    },
+    "companion_mass_and_dilution": {
+      "fM_pulsation_timing_Msun": 0.04017,
+      "fM_pulsation_timing_error_Msun": 0.00926,
+      "M2_from_TESS_plus_Gaia_inc_Msun": 0.842,
+      "M2_err_plus_Msun": 0.241,
+      "M2_err_minus_Msun": 0.153,
+      "a0_over_a1_ratio": 0.815,
+      "a0_over_a1_error": 0.152,
+      "dark_WD_consistency_note": "a0/a1 = 0.82 +/- 0.14 is fully consistent with 1.00 (dark WD, L2=0) at ~1.2 sigma; a 0.65-0.85 M_sun cool WD needs zero luminosity dilution, whereas an ~0.8 M_sun K-dwarf would add ~12-14% flux in Ks/W1 (~0.13-0.14 mag) and give a0/a1 ~ 0.72."
+    },
+    "rotation_audit": {
+      "gaia_dr4_vari_rot_claimed_P_d": 0.368236,
+      "gaia_dr4_vari_rot_claimed_amp_mmag": 4.48,
+      "tess_amp_at_0p3682d_ppm": 59.9,
+      "tess_max_amp_0p5_to_10dinv_ppm": 324.7,
+      "gaia_dr4_epoch_G_n_transits": 162,
+      "gaia_dr4_epoch_G_std_mmag": 3.29,
+      "gaia_dr4_epoch_G_peak_near_129dinv": {
+        "f_dinv": 129.157586,
+        "amp_mmag": 1.7,
+        "FAP_local": 9.564e-08
+      },
+      "gaia_dr4_epoch_G_max_lowfreq_0p5_500d_FAP": 0.222,
+      "asassn_var_v2_match": false,
+      "conclusion": "Gaia DR4 vari_rotation_modulation P=0.3682 d (4.48 mmag) is REFUTED by TESS (59.9 ppm, >70x weaker) and is an alias of the 129.176 d^-1 roAp pulsation folded through Gaia's 6-hr spin/basic-angle sampling. No genuine rotational modulation is detected in Gaia DR4 epoch G (0.5-500 d, FAP=0.22) or TESS (0.5-10 d^-1)."
+    }
+  },
+  "part_b_uv_to_mir_sed_wd_search": {
+    "verdict": "GALEX_FUV_DETECTED_6P3SIG_PHOTONS_BUT_NO_SIGNIFICANT_HOT_WD_EXCESS",
+    "galex_ais_detection": {
+      "iau_name": "GALEX J185849.3-644542",
+      "sep_arcsec": 0.98,
+      "exptime_s": 111.0,
+      "fuv_mag_ab": 21.0372,
+      "fuv_magerr": 0.319,
+      "fuv_flux_uJy": 13.97,
+      "fuv_fluxerr_uJy": 4.1,
+      "fuv_artifact_flag": 0,
+      "fuv_raw_counts_r4p5arcsec": 17,
+      "fuv_expected_bg_counts_r4p5arcsec": 2.14,
+      "fuv_poisson_pvalue": 1.5312696470632645e-10,
+      "nuv_mag_ab": 16.7169,
+      "nuv_magerr": 0.0258,
+      "nuv_flux_uJy": 746.88,
+      "nuv_fluxerr_uJy": 17.72,
+      "nuv_raw_counts_r4p5arcsec": 1335
+    },
+    "photometry_16band": {
+      "GALEX_FUV": {
+        "lambda_eff_A": 1548.8,
+        "mag": 21.0372,
+        "mag_err": 0.319,
+        "system": "AB",
+        "fnu_mJy": 0.01397
+      },
+      "GALEX_NUV": {
+        "lambda_eff_A": 2303.4,
+        "mag": 16.7169,
+        "mag_err": 0.0258,
+        "system": "AB",
+        "fnu_mJy": 0.74691
+      },
+      "SM_u": {
+        "lambda_eff_A": 3500.2,
+        "mag": 14.9175,
+        "mag_err": 0.0149,
+        "system": "AB",
+        "fnu_mJy": 3.91766
+      },
+      "SM_v": {
+        "lambda_eff_A": 3878.7,
+        "mag": 14.4351,
+        "mag_err": 0.0122,
+        "system": "AB",
+        "fnu_mJy": 6.10923
+      },
+      "SM_g": {
+        "lambda_eff_A": 5016.1,
+        "mag": 13.4251,
+        "mag_err": 0.0031,
+        "system": "AB",
+        "fnu_mJy": 15.48768
+      },
+      "SM_r": {
+        "lambda_eff_A": 6076.8,
+        "mag": 13.2451,
+        "mag_err": 0.0032,
+        "system": "AB",
+        "fnu_mJy": 18.28042
+      },
+      "SM_i": {
+        "lambda_eff_A": 7732.8,
+        "mag": 13.23,
+        "mag_err": 0.0034,
+        "system": "AB",
+        "fnu_mJy": 18.53644
+      },
+      "SM_z": {
+        "lambda_eff_A": 9120.3,
+        "mag": 13.2558,
+        "mag_err": 0.0071,
+        "system": "AB",
+        "fnu_mJy": 18.10115
+      },
+      "Gaia_BP": {
+        "lambda_eff_A": 5035.8,
+        "mag": 13.5103,
+        "mag_err": 0.003,
+        "system": "Vega",
+        "fnu_mJy": 14.0073
+      },
+      "Gaia_G": {
+        "lambda_eff_A": 5822.4,
+        "mag": 13.2713,
+        "mag_err": 0.003,
+        "system": "Vega",
+        "fnu_mJy": 15.8677
+      },
+      "Gaia_RP": {
+        "lambda_eff_A": 7620.0,
+        "mag": 12.8915,
+        "mag_err": 0.003,
+        "system": "Vega",
+        "fnu_mJy": 17.81485
+      },
+      "2MASS_J": {
+        "lambda_eff_A": 12350.0,
+        "mag": 12.523,
+        "mag_err": 0.022,
+        "system": "Vega",
+        "fnu_mJy": 15.60588
+      },
+      "2MASS_H": {
+        "lambda_eff_A": 16620.0,
+        "mag": 12.406,
+        "mag_err": 0.026,
+        "system": "Vega",
+        "fnu_mJy": 11.16606
+      },
+      "2MASS_Ks": {
+        "lambda_eff_A": 21590.0,
+        "mag": 12.407,
+        "mag_err": 0.026,
+        "system": "Vega",
+        "fnu_mJy": 7.26433
+      },
+      "WISE_W1": {
+        "lambda_eff_A": 33526.0,
+        "mag": 12.315,
+        "mag_err": 0.024,
+        "system": "Vega",
+        "fnu_mJy": 3.67043
+      },
+      "WISE_W2": {
+        "lambda_eff_A": 46028.0,
+        "mag": 12.345,
+        "mag_err": 0.023,
+        "system": "Vega",
+        "fnu_mJy": 1.98148
+      }
+    },
+    "extinction_law": "Fitzpatrick (1999) R_V=3.1 with SFD/GNILC prior E(B-V)=0.066 +/- 0.015",
+    "best_primary_model_13band_incl_NUV": {
+      "model_grid": "SVO BT-Settl",
+      "metallicity_mh": -0.5,
+      "teff_K": 6900,
+      "logg": 4.0,
+      "R1_Rsun": 1.9396,
+      "ebv": 0.039,
+      "chi2_13": 36.5,
+      "fuv_excess_uJy": 2.49,
+      "fuv_excess_sigma": 0.61,
+      "note": "Metal-rich models ([M/H]=+0.3 to +0.5) fail catastrophically on GALEX NUV (chi2_13=189-305, underpredicting NUV by 220-300 uJy, which cannot come from any WD without overpredicting FUV by >5x). The mild metal-poor bulk atmosphere ([M/H]=-0.5, matching Gaia RVS [Fe/H]=-0.26 and halo/thick-disk kinematics v_LSR=131 km/s, Z=-573 pc) reproduces optical+NIR+MIR AND GALEX NUV (16.72 vs 16.72) AND GALEX FUV (21.25 vs 21.04, +0.61 sigma), while the +0.15 mag depression in SkyMapper v (3879 A) and Gaia XP 370-450 nm reflects localized cool-roAp Sr II/rare-earth line blanketing."
+    },
+    "metallicity_sensitivity_table": {
+      "-1.0": {
+        "teff_K": 7200,
+        "logg": 4.0,
+        "R1_Rsun": 1.9712,
+        "ebv": 0.124,
+        "chi2_13": 108.57,
+        "nuv_pred_mag": 16.557,
+        "nuv_pred_uJy": 865.39,
+        "fuv_pred_mag": 20.271,
+        "fuv_pred_uJy": 28.28,
+        "fuv_excess_uJy": -14.31,
+        "fuv_excess_sigma": -3.49,
+        "wd_fuv_3sigma_ul_uJy": 12.31,
+        "wd_teff_3sigma_ul_K": 22361.0,
+        "wd_cooling_age_3sigma_ll_Myr": 48.3
+      },
+      "-0.5": {
+        "teff_K": 6900,
+        "logg": 4.0,
+        "R1_Rsun": 1.9396,
+        "ebv": 0.039,
+        "chi2_13": 36.5,
+        "nuv_pred_mag": 16.716,
+        "nuv_pred_uJy": 747.24,
+        "fuv_pred_mag": 21.25,
+        "fuv_pred_uJy": 11.48,
+        "fuv_excess_uJy": 2.49,
+        "fuv_excess_sigma": 0.61,
+        "wd_fuv_3sigma_ul_uJy": 14.8,
+        "wd_teff_3sigma_ul_K": 20010.0,
+        "wd_cooling_age_3sigma_ll_Myr": 79.8
+      },
+      "+0.0": {
+        "teff_K": 7200,
+        "logg": 4.5,
+        "R1_Rsun": 1.8417,
+        "ebv": 0.075,
+        "chi2_13": 73.65,
+        "nuv_pred_mag": 16.883,
+        "nuv_pred_uJy": 641.16,
+        "fuv_pred_mag": 21.494,
+        "fuv_pred_uJy": 9.18,
+        "fuv_excess_uJy": 4.79,
+        "fuv_excess_sigma": 1.17,
+        "wd_fuv_3sigma_ul_uJy": 17.11,
+        "wd_teff_3sigma_ul_K": 22211.0,
+        "wd_cooling_age_3sigma_ll_Myr": 49.8
+      },
+      "+0.3": {
+        "teff_K": 7200,
+        "logg": 4.5,
+        "R1_Rsun": 1.8056,
+        "ebv": 0.063,
+        "chi2_13": 189.41,
+        "nuv_pred_mag": 17.095,
+        "nuv_pred_uJy": 527.06,
+        "fuv_pred_mag": 22.008,
+        "fuv_pred_uJy": 5.71,
+        "fuv_excess_uJy": 8.26,
+        "fuv_excess_sigma": 2.01,
+        "wd_fuv_3sigma_ul_uJy": 20.57,
+        "wd_teff_3sigma_ul_K": 22727.0,
+        "wd_cooling_age_3sigma_ll_Myr": 44.8
+      },
+      "+0.5": {
+        "teff_K": 7200,
+        "logg": 4.5,
+        "R1_Rsun": 1.7877,
+        "ebv": 0.056,
+        "chi2_13": 304.68,
+        "nuv_pred_mag": 17.278,
+        "nuv_pred_uJy": 445.66,
+        "fuv_pred_mag": 22.442,
+        "fuv_pred_uJy": 3.83,
+        "fuv_excess_uJy": 10.14,
+        "fuv_excess_sigma": 2.47,
+        "wd_fuv_3sigma_ul_uJy": 22.45,
+        "wd_teff_3sigma_ul_K": 22934.0,
+        "wd_cooling_age_3sigma_ll_Myr": 42.9
+      }
+    },
+    "wd_constraints_0p65Msun_DA": {
+      "wd_model_grid": "SVO Koester2 DA (logg=8.0)",
+      "R_WD_Rsun": 0.0121,
+      "best_fit_mh_minus0p5": {
+        "fuv_wd_3sigma_ul_uJy": 14.8,
+        "teff_wd_3sigma_ul_K": 20010.0,
+        "cooling_age_3sigma_ll_Myr": 79.8
+      },
+      "solar_mh_0p0": {
+        "fuv_wd_3sigma_ul_uJy": 17.11,
+        "teff_wd_3sigma_ul_K": 22211.0,
+        "cooling_age_3sigma_ll_Myr": 49.8
+      },
+      "model_independent_zero_primary_fuv": {
+        "fuv_wd_3sigma_ul_uJy": 26.28,
+        "teff_wd_3sigma_ul_K": 24440.0,
+        "cooling_age_3sigma_ll_Myr": 31.4
+      },
+      "high_energy_archival_check": "No Swift, XMM, Chandra, HST, or eROSITA DR1 detections within 15 arcsec."
+    }
+  }
+}
