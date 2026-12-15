@@ -1,0 +1,1100 @@
+{
+  "hunt_id": "redshift-frontier-z14",
+  "goal": "Push the galaxy redshift frontier past z ~ 14.44 (MoM-z14, arXiv:2505.11263)",
+  "date_utc": "2026-12-15",
+  "outcome": "CALIBRATED_NULL",
+  "vetted_new_z_gt_14p44_candidates": [],
+  "n_vetted_new_candidates": 0,
+  "survey_footprint": {
+    "total_fields_searched": 38,
+    "track_a_dja_v7_fields": 27,
+    "track_a_dja_v7_area_arcmin2": 1568.11,
+    "track_a_dja_v7_sources": 1038364,
+    "track_a_dja_nirspec_v4p4_total_spectra": 80367,
+    "track_a_dja_nirspec_v4p4_prism_spectra": 34949,
+    "track_b_venus_2026_clusters": 11,
+    "track_b_venus_2026_area_arcmin2": 121.69,
+    "track_b_venus_2026_sep_pos_detections": 44309,
+    "track_b_venus_2026_sep_neg_detections": 26056,
+    "combined_area_arcmin2": 1689.8,
+    "combined_area_deg2": 0.4694,
+    "combined_sources_scanned": 1082673,
+    "surface_density_95cl_upper_limit_arcmin2": 0.001775,
+    "surface_density_95cl_upper_limit_deg2": 6.39
+  },
+  "positive_and_negative_controls": {
+    "positive_control_mom_z14_dja_v7": {
+      "id": 54761,
+      "dist_arcsec": 0.0016,
+      "blue_ok": true,
+      "blue_stack_sn": 0.633,
+      "max_blue_sn": 1.026,
+      "sn150": 0.75,
+      "sn200": 6.06,
+      "sn277": 11.49,
+      "sn356": 10.18,
+      "sn444": 4.53,
+      "c150_277": 1.421,
+      "c200_277": 0.368,
+      "c277_356": -0.202,
+      "c356_444": -0.468,
+      "m277": 28.281,
+      "in_t1a": false,
+      "in_t2": false
+    },
+    "positive_control_mom_z14_dja_nirspec_v4p4": {
+      "file": "capers-cos07-v4_prism-clear_6368_102896.spec.fits",
+      "ra": 150.093318,
+      "dec": 2.273159,
+      "z_best_dja": 14.480445,
+      "grade": 1.0,
+      "note": "Highest z_best across all 80,367 spectra in DJA v4.4"
+    },
+    "sed_calibration_controls": {
+      "Positive Control 1: MoM-z14": {
+        "n_bands": 11,
+        "bands": [
+          "f090w",
+          "f115w",
+          "f150w",
+          "f200w",
+          "f277w",
+          "f356w",
+          "f410m",
+          "f435w",
+          "f444w",
+          "f606w",
+          "f814w"
+        ],
+        "z_hi": 15.15,
+        "beta_hi": -3.0,
+        "chi2_hi": 6.683,
+        "z_hi_ge1444": 15.15,
+        "chi2_hi_ge1444": 6.683,
+        "z_lo": 3.75,
+        "av_lo": 0.0,
+        "ew_oiii_hb_lo": 4500.0,
+        "chi2_lo": 22.823,
+        "teff_bd": 1300,
+        "chi2_bd": 89.879,
+        "dchi2_lo_minus_hi": 16.14,
+        "dchi2_lo_minus_z144": 16.14,
+        "dchi2_bd_minus_hi": 83.195,
+        "obs_flux_nJy": [
+          3.0,
+          -1.0,
+          1.0,
+          10.0,
+          15.0,
+          12.0,
+          8.0,
+          0.0,
+          8.0,
+          4.0,
+          -7.0
+        ],
+        "obs_err_nJy": [
+          3.004,
+          2.0,
+          2.001,
+          2.062,
+          1.501,
+          1.342,
+          2.729,
+          4.0,
+          1.844,
+          4.005,
+          4.0
+        ],
+        "pred_hi_nJy": [
+          0.0,
+          0.0,
+          0.0,
+          9.841,
+          14.698,
+          11.457,
+          9.905,
+          0.0,
+          9.207,
+          0.0,
+          0.0
+        ],
+        "pred_lo_nJy": [
+          3.088,
+          2.803,
+          2.518,
+          4.209,
+          14.156,
+          10.969,
+          9.751,
+          0.0,
+          10.969,
+          1.746,
+          3.208
+        ],
+        "pred_bd_nJy": [
+          0.11,
+          0.613,
+          1.626,
+          3.596,
+          5.765,
+          7.041,
+          14.732,
+          0.0,
+          15.568,
+          0.001,
+          0.055
+        ]
+      },
+      "Positive Control 2: JADES-GS-z14-0": {
+        "n_bands": 11,
+        "bands": [
+          "f090w",
+          "f115w",
+          "f150w",
+          "f182m",
+          "f200w",
+          "f210m",
+          "f277w",
+          "f335m",
+          "f356w",
+          "f410m",
+          "f444w"
+        ],
+        "z_hi": 14.4,
+        "beta_hi": -2.25,
+        "chi2_hi": 2.508,
+        "z_hi_ge1444": 14.55,
+        "chi2_hi_ge1444": 3.187,
+        "z_lo": 3.35,
+        "av_lo": 0.0,
+        "ew_oiii_hb_lo": 2000.0,
+        "chi2_lo": 88.862,
+        "teff_bd": 1300,
+        "chi2_bd": 432.932,
+        "dchi2_lo_minus_hi": 86.354,
+        "dchi2_lo_minus_z144": 85.674,
+        "dchi2_bd_minus_hi": 430.424,
+        "obs_flux_nJy": [
+          0.1,
+          -0.2,
+          0.5,
+          12.0,
+          28.0,
+          38.0,
+          37.0,
+          33.0,
+          32.0,
+          30.0,
+          31.0
+        ],
+        "obs_err_nJy": [
+          1.2,
+          1.0,
+          1.0,
+          2.088,
+          2.052,
+          2.907,
+          2.205,
+          2.442,
+          2.0,
+          2.343,
+          2.089
+        ],
+        "pred_hi_nJy": [
+          0.0,
+          0.0,
+          0.0,
+          12.946,
+          26.74,
+          37.533,
+          35.051,
+          33.367,
+          32.936,
+          31.771,
+          31.183
+        ],
+        "pred_lo_nJy": [
+          1.058,
+          1.195,
+          2.573,
+          6.43,
+          23.053,
+          44.855,
+          29.633,
+          22.742,
+          25.603,
+          34.326,
+          40.582
+        ],
+        "pred_bd_nJy": [
+          0.317,
+          1.764,
+          4.683,
+          8.164,
+          10.355,
+          12.374,
+          16.602,
+          13.37,
+          20.277,
+          42.422,
+          44.83
+        ]
+      },
+      "Negative/Impostor Control: CEERS-93316": {
+        "n_bands": 7,
+        "bands": [
+          "f115w",
+          "f150w",
+          "f200w",
+          "f277w",
+          "f356w",
+          "f410m",
+          "f444w"
+        ],
+        "z_hi": 16.65,
+        "beta_hi": -2.75,
+        "chi2_hi": 18.966,
+        "z_hi_ge1444": 16.65,
+        "chi2_hi_ge1444": 18.966,
+        "z_lo": 4.25,
+        "av_lo": 0.5,
+        "ew_oiii_hb_lo": 3000.0,
+        "chi2_lo": 14.86,
+        "teff_bd": 1300,
+        "chi2_bd": 239.691,
+        "dchi2_lo_minus_hi": -4.106,
+        "dchi2_lo_minus_z144": -4.106,
+        "dchi2_bd_minus_hi": 220.725,
+        "obs_flux_nJy": [
+          -1.5,
+          2.5,
+          12.0,
+          65.0,
+          64.0,
+          35.0,
+          52.0
+        ],
+        "obs_err_nJy": [
+          3.5,
+          3.202,
+          2.571,
+          3.925,
+          3.883,
+          4.366,
+          3.97
+        ],
+        "pred_hi_nJy": [
+          0.0,
+          0.0,
+          10.952,
+          66.969,
+          55.56,
+          49.832,
+          47.154
+        ],
+        "pred_lo_nJy": [
+          4.841,
+          5.314,
+          10.839,
+          56.488,
+          70.686,
+          40.496,
+          47.391
+        ],
+        "pred_bd_nJy": [
+          2.48,
+          6.584,
+          14.558,
+          23.339,
+          28.506,
+          59.638,
+          63.023
+        ]
+      }
+    },
+    "track_b_negative_image_null_control": {
+      "total_neg_sep_detections": 26056,
+      "raw_neg_triggers_before_psf_gate": 10,
+      "physical_psf_neg_false_triggers": 0
+    }
+  },
+  "track_a_dja_nirspec_v4p4_audit": {
+    "total_spectra": 80367,
+    "prism_spectra": 34949,
+    "z_best_gt_14p44_count": 1,
+    "z_best_gt_14p44_object": "MoM-z14 (capers-cos07-v4_prism-clear_6368_102896.spec.fits, z=14.48)",
+    "ungraded_photometric_dropout_prism_inspected": 10,
+    "ungraded_z_gt_14p44_survivors": 0,
+    "rejection_breakdown": {
+      "known_lowz_line_emitter_CEERS93316": 1,
+      "blue_continuum_or_balmer_break_in_1d_prism": 7,
+      "negative_sky_subtraction_artifact": 1,
+      "offset_sw_continuum_in_imaging_rubies_uds43_43280": 1
+    }
+  },
+  "track_a_dja_v7_photometric_audit": {
+    "raw_dropouts": 376,
+    "after_flag0_and_psf_radius_and_f444": 83,
+    "after_gate2_gate3_sed_dchi2_ge9": 7,
+    "unique_after_dedup_and_ceers93316": 5,
+    "after_visual_and_gate1_dither_vetting": 0,
+    "notable_rejected_candidates": [
+      {
+        "id": "ceers-full_75928",
+        "ra": 214.914542,
+        "dec": 52.943024,
+        "reason": "Known z_spec=4.91 impostor CEERS-93316 ([O III] 50sigma, Halpha 45sigma in PRISM)"
+      },
+      {
+        "id": "ceers-par_28962",
+        "ra": 215.014055,
+        "dec": 52.768043,
+        "reason": "Visual Gate: sits directly on SW F150W/F200W detector module zero-coverage edge"
+      },
+      {
+        "id": "smacs0723_1061",
+        "ra": 110.702459,
+        "dec": -73.494846,
+        "reason": "Visual Gate: negative F200W background dip (-3.6sigma) in lensed arc complex, no isolated LW source"
+      },
+      {
+        "id": "primer-cosmos_34013_64485",
+        "ra": 150.116708,
+        "dec": 2.29631,
+        "reason": "Visual + Gate 4: faint wing north of brighter galaxy; F410M=-0.27sigma, MIRI F770W=-1.84sigma"
+      },
+      {
+        "id": "abells1063_1271",
+        "ra": 342.249983,
+        "dec": -44.562949,
+        "reason": "Visual Gate: bright star diffraction spike in upper-right quadrant"
+      },
+      {
+        "id": "macs0647_2450",
+        "ra": 101.912813,
+        "dec": 70.21318,
+        "reason": "Visual Gate: BCG halo oversubtraction artifact (F200W=-3.6sigma)"
+      },
+      {
+        "id": "abell2744par_15728",
+        "ra": 3.652006,
+        "dec": -30.461058,
+        "reason": "Gate 1 Stage-2 *_cal.fits & MAST Stage-3 i2d KILL: 0 real flux across clean GO-2561 dithers (F277W=-0.18,+0.28sigma; Stage-3 max=2.1sigma); DJA v7.0 bad-pixel/transient artifact"
+      }
+    ],
+    "a2744par_15728_gate1_receipt": {
+      "F277W": {
+        "n_dithers_checked": 2,
+        "n_detected_gt2p5": 0,
+        "n_dq_clean": 2,
+        "median_flux_nJy": 0.35,
+        "flux_std_nJy": 1.81,
+        "astro_rms_mas": null,
+        "dithers": [
+          {
+            "obs_id": "jw02561002002_03201_00004_nrcalong",
+            "det_xy": [
+              514.8,
+              192.3
+            ],
+            "flux_nJy": -1.46,
+            "sn": -0.18,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": 144.3,
+            "dy_mas": -39.6,
+            "fwhm_arcsec": 0.1661
+          },
+          {
+            "obs_id": "jw02561002002_03201_00006_nrcalong",
+            "det_xy": [
+              525.7,
+              204.8
+            ],
+            "flux_nJy": 2.16,
+            "sn": 0.28,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": -57.9,
+            "dy_mas": -77.9,
+            "fwhm_arcsec": 0.1067
+          }
+        ]
+      },
+      "F356W": {
+        "n_dithers_checked": 6,
+        "n_detected_gt2p5": 0,
+        "n_dq_clean": 4,
+        "median_flux_nJy": 3.33,
+        "flux_std_nJy": 2.41,
+        "astro_rms_mas": null,
+        "dithers": [
+          {
+            "obs_id": "jw02561002002_05201_00006_nrcalong",
+            "det_xy": [
+              526.5,
+              204.5
+            ],
+            "flux_nJy": -1.23,
+            "sn": -0.17,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": 188.7,
+            "dy_mas": 188.7,
+            "fwhm_arcsec": 0.2721
+          },
+          {
+            "obs_id": "jw02561002002_05201_00005_nrcalong",
+            "det_xy": [
+              526.7,
+              204.7
+            ],
+            "flux_nJy": 3.53,
+            "sn": 0.45,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": -35.6,
+            "dy_mas": 66.7,
+            "fwhm_arcsec": 0.0593
+          },
+          {
+            "obs_id": "jw02561002002_05201_00004_nrcalong",
+            "det_xy": [
+              515.6,
+              192.0
+            ],
+            "flux_nJy": 3.14,
+            "sn": 0.44,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": 88.5,
+            "dy_mas": -68.9,
+            "fwhm_arcsec": 0.1066
+          },
+          {
+            "obs_id": "jw02561002002_05201_00002_nrcalong",
+            "det_xy": [
+              521.0,
+              198.3
+            ],
+            "flux_nJy": -20.84,
+            "sn": -2.96,
+            "dq_or_3x3": 2164277253,
+            "dq_do_not_use": true,
+            "dx_mas": 188.7,
+            "dy_mas": -52.8,
+            "fwhm_arcsec": 0.1548
+          },
+          {
+            "obs_id": "jw02561002002_05201_00003_nrcalong",
+            "det_xy": [
+              515.7,
+              192.2
+            ],
+            "flux_nJy": 5.34,
+            "sn": 0.7,
+            "dq_or_3x3": 2147483652,
+            "dq_do_not_use": false,
+            "dx_mas": 48.9,
+            "dy_mas": 36.7,
+            "fwhm_arcsec": 0.0593
+          },
+          {
+            "obs_id": "jw02561002002_05201_00001_nrcalong",
+            "det_xy": [
+              521.2,
+              198.4
+            ],
+            "flux_nJy": null,
+            "sn": null,
+            "dq_or_3x3": 2164277249,
+            "dq_do_not_use": true,
+            "dx_mas": 47.0,
+            "dy_mas": -48.2,
+            "fwhm_arcsec": 0.3638
+          }
+        ]
+      },
+      "F444W": {
+        "n_dithers_checked": 6,
+        "n_detected_gt2p5": 0,
+        "n_dq_clean": 4,
+        "median_flux_nJy": 8.95,
+        "flux_std_nJy": 7.36,
+        "astro_rms_mas": null,
+        "dithers": [
+          {
+            "obs_id": "jw02561002002_07201_00003_nrcalong",
+            "det_xy": [
+              515.1,
+              192.6
+            ],
+            "flux_nJy": 15.52,
+            "sn": 1.49,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": 98.4,
+            "dy_mas": -0.4,
+            "fwhm_arcsec": 0.1277
+          },
+          {
+            "obs_id": "jw02561002002_07201_00004_nrcalong",
+            "det_xy": [
+              515.0,
+              192.4
+            ],
+            "flux_nJy": -4.69,
+            "sn": -0.44,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": -29.5,
+            "dy_mas": -43.1,
+            "fwhm_arcsec": 0.0593
+          },
+          {
+            "obs_id": "jw02561002002_07201_00005_nrcalong",
+            "det_xy": [
+              526.0,
+              205.1
+            ],
+            "flux_nJy": 8.87,
+            "sn": 0.78,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": -51.6,
+            "dy_mas": -53.2,
+            "fwhm_arcsec": 0.0729
+          },
+          {
+            "obs_id": "jw02561002002_07201_00006_nrcalong",
+            "det_xy": [
+              525.9,
+              204.9
+            ],
+            "flux_nJy": 9.04,
+            "sn": 0.9,
+            "dq_or_3x3": 2147483648,
+            "dq_do_not_use": false,
+            "dx_mas": 135.1,
+            "dy_mas": 47.2,
+            "fwhm_arcsec": 0.2935
+          },
+          {
+            "obs_id": "jw02561002002_07201_00001_nrcalong",
+            "det_xy": [
+              520.6,
+              198.8
+            ],
+            "flux_nJy": -34.18,
+            "sn": -3.32,
+            "dq_or_3x3": 2164277249,
+            "dq_do_not_use": true,
+            "dx_mas": 21.3,
+            "dy_mas": -35.6,
+            "fwhm_arcsec": 0.0593
+          },
+          {
+            "obs_id": "jw02561002002_07201_00002_nrcalong",
+            "det_xy": [
+              520.4,
+              198.6
+            ],
+            "flux_nJy": -39.33,
+            "sn": -3.91,
+            "dq_or_3x3": 2164277249,
+            "dq_do_not_use": true,
+            "dx_mas": -35.5,
+            "dy_mas": -16.9,
+            "fwhm_arcsec": 0.0593
+          }
+        ]
+      }
+    }
+  },
+  "track_b_venus_2026_audit": {
+    "clusters": [
+      {
+        "cluster": "RXCJ0949+1707",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3878,
+        "n_sep_neg": 2361,
+        "n_5band_pos": 51,
+        "n_5band_neg": 2,
+        "n_final_pos": 40,
+        "n_final_neg": 2,
+        "emp_rms_njy": {
+          "F150W": 7.016,
+          "F200W": 6.156,
+          "F277W": 5.797,
+          "F356W": 5.721,
+          "F444W": 6.132,
+          "F090W": 5.87,
+          "F115W": 7.025,
+          "F300M": 8.15,
+          "F410M": 8.546,
+          "F210M": 10.489
+        },
+        "elapsed_s": 167.9
+      },
+      {
+        "cluster": "MACSJ0025-1222",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3906,
+        "n_sep_neg": 2614,
+        "n_5band_pos": 38,
+        "n_5band_neg": 1,
+        "n_final_pos": 32,
+        "n_final_neg": 0,
+        "emp_rms_njy": {
+          "F150W": 6.427,
+          "F200W": 6.121,
+          "F277W": 4.975,
+          "F356W": 5.479,
+          "F444W": 5.413,
+          "F090W": 5.497,
+          "F115W": 6.053,
+          "F300M": 7.366,
+          "F410M": 6.795,
+          "F210M": 9.007
+        },
+        "elapsed_s": 67.4
+      },
+      {
+        "cluster": "RXCJ0018+1626",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3959,
+        "n_sep_neg": 2050,
+        "n_5band_pos": 37,
+        "n_5band_neg": 1,
+        "n_final_pos": 32,
+        "n_final_neg": 0,
+        "emp_rms_njy": {
+          "F150W": 6.971,
+          "F200W": 6.278,
+          "F277W": 6.612,
+          "F356W": 5.224,
+          "F444W": 7.059,
+          "F090W": 5.852,
+          "F115W": 6.321,
+          "F300M": 6.796,
+          "F410M": 8.031,
+          "F210M": 8.103
+        },
+        "elapsed_s": 49.9
+      },
+      {
+        "cluster": "MACSJ1206-0847",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3640,
+        "n_sep_neg": 2529,
+        "n_5band_pos": 27,
+        "n_5band_neg": 1,
+        "n_final_pos": 21,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 6.7,
+          "F200W": 6.293,
+          "F277W": 6.001,
+          "F356W": 5.762,
+          "F444W": 5.924,
+          "F090W": 5.247,
+          "F115W": 5.874,
+          "F300M": 7.597,
+          "F410M": 7.155,
+          "F210M": 9.152
+        },
+        "elapsed_s": 37.8
+      },
+      {
+        "cluster": "MACSJ1115+0129",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3483,
+        "n_sep_neg": 2370,
+        "n_5band_pos": 31,
+        "n_5band_neg": 1,
+        "n_final_pos": 25,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 7.638,
+          "F200W": 6.678,
+          "F277W": 6.198,
+          "F356W": 5.519,
+          "F444W": 6.4,
+          "F090W": 6.47,
+          "F115W": 5.786,
+          "F300M": 6.879,
+          "F410M": 9.077,
+          "F210M": 8.656
+        },
+        "elapsed_s": 46.2
+      },
+      {
+        "cluster": "MACSJ1311-0310",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3783,
+        "n_sep_neg": 3334,
+        "n_5band_pos": 24,
+        "n_5band_neg": 1,
+        "n_final_pos": 21,
+        "n_final_neg": 0,
+        "emp_rms_njy": {
+          "F150W": 7.062,
+          "F200W": 5.894,
+          "F277W": 5.987,
+          "F356W": 5.913,
+          "F444W": 5.004,
+          "F090W": 5.547,
+          "F115W": 6.268,
+          "F300M": 7.31,
+          "F410M": 6.983,
+          "F210M": 8.878
+        },
+        "elapsed_s": 49.3
+      },
+      {
+        "cluster": "RXJ1532+3021",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3289,
+        "n_sep_neg": 1939,
+        "n_5band_pos": 23,
+        "n_5band_neg": 1,
+        "n_final_pos": 18,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 6.869,
+          "F200W": 5.396,
+          "F277W": 5.25,
+          "F356W": 5.443,
+          "F444W": 5.136,
+          "F090W": 5.15,
+          "F115W": 6.204,
+          "F300M": 5.918,
+          "F410M": 6.914,
+          "F210M": 8.248
+        },
+        "elapsed_s": 157.8
+      },
+      {
+        "cluster": "MACSJ0940+0744",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 3741,
+        "n_sep_neg": 2363,
+        "n_5band_pos": 15,
+        "n_5band_neg": 1,
+        "n_final_pos": 11,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 7.175,
+          "F200W": 5.866,
+          "F277W": 5.929,
+          "F356W": 6.283,
+          "F444W": 7.035,
+          "F090W": 6.227,
+          "F115W": 6.675,
+          "F300M": 7.655,
+          "F410M": 8.119,
+          "F210M": 8.21
+        },
+        "elapsed_s": 207.2
+      },
+      {
+        "cluster": "RXCJ0911+1746",
+        "area_arcmin2": 10.12,
+        "n_sep_pos": 4118,
+        "n_sep_neg": 2275,
+        "n_5band_pos": 12,
+        "n_5band_neg": 1,
+        "n_final_pos": 12,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 7.003,
+          "F200W": 6.273,
+          "F277W": 6.384,
+          "F356W": 5.728,
+          "F444W": 7.231,
+          "F090W": 5.795,
+          "F115W": 6.094,
+          "F300M": 7.442,
+          "F410M": 8.909,
+          "F210M": 9.714
+        },
+        "elapsed_s": 167.0
+      },
+      {
+        "cluster": "RXCJ0600-2007",
+        "area_arcmin2": 14.85,
+        "n_sep_pos": 4774,
+        "n_sep_neg": 1858,
+        "n_5band_pos": 8,
+        "n_5band_neg": 2,
+        "n_final_pos": 5,
+        "n_final_neg": 2,
+        "emp_rms_njy": {
+          "F150W": 5.502,
+          "F200W": 5.151,
+          "F277W": 5.156,
+          "F356W": 5.303,
+          "F444W": 4.458,
+          "F090W": 4.963,
+          "F115W": 5.63,
+          "F300M": 8.352,
+          "F410M": 7.204,
+          "F210M": 7.27
+        },
+        "elapsed_s": 149.8
+      },
+      {
+        "cluster": "PLCKG287+32.9",
+        "area_arcmin2": 15.76,
+        "n_sep_pos": 5738,
+        "n_sep_neg": 2363,
+        "n_5band_pos": 35,
+        "n_5band_neg": 2,
+        "n_final_pos": 25,
+        "n_final_neg": 1,
+        "emp_rms_njy": {
+          "F150W": 5.644,
+          "F200W": 5.76,
+          "F277W": 5.23,
+          "F356W": 5.071,
+          "F444W": 5.203,
+          "F090W": 4.669,
+          "F115W": 5.767,
+          "F300M": 6.908,
+          "F410M": 7.125,
+          "F210M": 5.614
+        },
+        "elapsed_s": 175.8
+      }
+    ],
+    "raw_10band_pos_candidates": 242,
+    "killed_sub_psf_lw_hot_pixels": 197,
+    "killed_mosaic_edge_lt_2arcsec": 9,
+    "physical_psf_sources": 36,
+    "killed_outer_sky_blue_detection": 33,
+    "outer_sky_blue_clean_sources": 3,
+    "killed_by_gate2_and_gate4_medium_bands": 3,
+    "final_survivors": 0,
+    "three_cleanest_venus_impostors": [
+      {
+        "cid": "MACSJ1206-0847_POS_61",
+        "cluster": "MACSJ1206-0847",
+        "ra": 181.5414294,
+        "dec": -8.7766183,
+        "fwhm_277_356_444_arcsec": [
+          0.204,
+          0.144,
+          0.267
+        ],
+        "z_hi": 16.8,
+        "chi2_hi": 38.199,
+        "z_lo": 4.1,
+        "chi2_lo": 23.884,
+        "dchi2_lo_minus_hi": -14.316,
+        "phot_r016": {
+          "F090W": {
+            "flux_nJy": -8.188,
+            "err_nJy": 7.305,
+            "sn": -1.12
+          },
+          "F115W": {
+            "flux_nJy": -16.112,
+            "err_nJy": 8.177,
+            "sn": -1.97
+          },
+          "F150W": {
+            "flux_nJy": 1.037,
+            "err_nJy": 9.327,
+            "sn": 0.11
+          },
+          "F200W": {
+            "flux_nJy": 22.459,
+            "err_nJy": 8.761,
+            "sn": 2.56
+          },
+          "F210M": {
+            "flux_nJy": -11.053,
+            "err_nJy": 12.741,
+            "sn": -0.87
+          },
+          "F277W": {
+            "flux_nJy": 54.637,
+            "err_nJy": 6.001,
+            "sn": 9.1
+          },
+          "F300M": {
+            "flux_nJy": 4.295,
+            "err_nJy": 7.597,
+            "sn": 0.57
+          },
+          "F356W": {
+            "flux_nJy": 42.254,
+            "err_nJy": 5.762,
+            "sn": 7.33
+          },
+          "F410M": {
+            "flux_nJy": 41.813,
+            "err_nJy": 7.155,
+            "sn": 5.84
+          },
+          "F444W": {
+            "flux_nJy": 34.472,
+            "err_nJy": 5.924,
+            "sn": 5.82
+          }
+        }
+      },
+      {
+        "cid": "MACSJ1206-0847_POS_601",
+        "cluster": "MACSJ1206-0847",
+        "ra": 181.536083,
+        "dec": -8.8051442,
+        "fwhm_277_356_444_arcsec": [
+          0.584,
+          0.213,
+          0.278
+        ],
+        "z_hi": 24.45,
+        "chi2_hi": 38.563,
+        "z_lo": 6.65,
+        "chi2_lo": 20.861,
+        "dchi2_lo_minus_hi": -17.702,
+        "phot_r016": {
+          "F090W": {
+            "flux_nJy": -6.91,
+            "err_nJy": 7.305,
+            "sn": -0.95
+          },
+          "F115W": {
+            "flux_nJy": 4.572,
+            "err_nJy": 8.177,
+            "sn": 0.56
+          },
+          "F150W": {
+            "flux_nJy": -4.485,
+            "err_nJy": 9.327,
+            "sn": -0.48
+          },
+          "F200W": {
+            "flux_nJy": -1.99,
+            "err_nJy": 8.761,
+            "sn": -0.23
+          },
+          "F210M": {
+            "flux_nJy": 0.232,
+            "err_nJy": 12.741,
+            "sn": 0.02
+          },
+          "F277W": {
+            "flux_nJy": -2.334,
+            "err_nJy": 6.001,
+            "sn": -0.39
+          },
+          "F300M": {
+            "flux_nJy": 1.678,
+            "err_nJy": 7.597,
+            "sn": 0.22
+          },
+          "F356W": {
+            "flux_nJy": 42.348,
+            "err_nJy": 5.762,
+            "sn": 7.35
+          },
+          "F410M": {
+            "flux_nJy": -12.724,
+            "err_nJy": 7.155,
+            "sn": -1.78
+          },
+          "F444W": {
+            "flux_nJy": 0.408,
+            "err_nJy": 5.924,
+            "sn": 0.07
+          }
+        }
+      },
+      {
+        "cid": "MACSJ0940+0744_POS_2824",
+        "cluster": "MACSJ0940+0744",
+        "ra": 145.237702,
+        "dec": 7.751981,
+        "fwhm_277_356_444_arcsec": [
+          0.405,
+          0.415,
+          0.741
+        ],
+        "z_hi": 16.35,
+        "chi2_hi": 12.6,
+        "z_lo": 4.65,
+        "chi2_lo": 4.511,
+        "dchi2_lo_minus_hi": -8.089,
+        "phot_r016": {
+          "F090W": {
+            "flux_nJy": -10.09,
+            "err_nJy": 8.669,
+            "sn": -1.16
+          },
+          "F115W": {
+            "flux_nJy": -2.57,
+            "err_nJy": 9.292,
+            "sn": -0.28
+          },
+          "F150W": {
+            "flux_nJy": 3.158,
+            "err_nJy": 9.989,
+            "sn": 0.32
+          },
+          "F200W": {
+            "flux_nJy": 11.185,
+            "err_nJy": 8.166,
+            "sn": 1.37
+          },
+          "F210M": {
+            "flux_nJy": 19.609,
+            "err_nJy": 11.429,
+            "sn": 1.72
+          },
+          "F277W": {
+            "flux_nJy": 62.288,
+            "err_nJy": 5.929,
+            "sn": 10.51
+          },
+          "F300M": {
+            "flux_nJy": 57.391,
+            "err_nJy": 7.655,
+            "sn": 7.5
+          },
+          "F356W": {
+            "flux_nJy": 94.906,
+            "err_nJy": 6.283,
+            "sn": 15.11
+          },
+          "F410M": {
+            "flux_nJy": 114.288,
+            "err_nJy": 8.119,
+            "sn": 14.08
+          },
+          "F444W": {
+            "flux_nJy": 128.49,
+            "err_nJy": 7.035,
+            "sn": 18.26
+          }
+        }
+      }
+    ]
+  },
+  "artifacts": [
+    "track_a_dja_sweep.py",
+    "track_b_venus_sweep.py",
+    "sed_vetter.py",
+    "vet_gates_1_5.py",
+    "audit_track_b_and_controls.py",
+    "make_diagnostics_and_results.py",
+    "contact_sheet_1_track_a.jpg",
+    "contact_sheet_2_track_b.jpg",
+    "diagnostic_controls_sed_chi2.png",
+    "diagnostic_venus_impostors_sed.png",
+    "results.json",
+    "summary.md"
+  ]
+}

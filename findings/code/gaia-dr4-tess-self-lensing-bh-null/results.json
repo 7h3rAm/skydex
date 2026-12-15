@@ -1,0 +1,252 @@
+{
+  "hunt_id": "self-lensing-bh-tess",
+  "outcome": "calibrated_null_with_upper_limits",
+  "new_confirmed_slbs": 0,
+  "positive_controls": {
+    "SLB5_TIC272090787": {
+      "name": "SLB5",
+      "tic": 272090787,
+      "p_gaia": 79.566936,
+      "p_refined": 79.601931,
+      "n_sectors": 28,
+      "snr_emp": 10.786133814425982,
+      "snr_loo": 10.668913539913786,
+      "height_ppm": 922.0790210987547,
+      "sigma_emp_ppm": 85.6108209414471,
+      "dur_hr": 4.0,
+      "n_cycles": 11,
+      "n_pos_cycles": 11,
+      "dphi_pred90_hr": -3.3986909355249226,
+      "dbic_agol_vs_flat": -558.2410613905806,
+      "dbic_agol_vs_flare": -53.92099499246183,
+      "dbic_agol_vs_hb": -32.12703474732871,
+      "lr_asymmetry": 0.17451927084096752,
+      "sec_eclipse_snr": 10.443535073112908,
+      "sec_eclipse_ppm": 903.351430152176,
+      "sec_eclipse_dphi": 0.6604000000000001,
+      "ctrl_25_snr": 1.7854864960078496,
+      "ctrl_50_snr": 4.326865003644952
+    },
+    "SLB6_TIC382044802": {
+      "name": "SLB6",
+      "tic": 382044802,
+      "p_gaia": 21.705035,
+      "p_refined": 21.7047125,
+      "n_sectors": 42,
+      "snr_emp": 15.075518981608782,
+      "snr_loo": 14.828626882010077,
+      "height_ppm": 292.9203971757904,
+      "sigma_emp_ppm": 19.407238177020943,
+      "dur_hr": 4.0,
+      "n_cycles": 43,
+      "n_pos_cycles": 43,
+      "dphi_pred90_hr": 1.7412471579438544,
+      "dbic_agol_vs_flat": -463.29831130466664,
+      "dbic_agol_vs_flare": -44.07524103037031,
+      "dbic_agol_vs_hb": -4.004652991006878,
+      "lr_asymmetry": 0.14271341153510836,
+      "sec_eclipse_snr": 4.572011782154564,
+      "sec_eclipse_ppm": 86.73879314918229,
+      "sec_eclipse_dphi": 0.5012,
+      "ctrl_25_snr": 2.1337694370650193,
+      "ctrl_50_snr": 2.6391307219912745
+    },
+    "two_sided_clean_check": {
+      "SLB5_snr_2s": 10.72,
+      "SLB5_snr_loo": 9.67,
+      "SLB5_height_ppm": 904,
+      "SLB5_cycles": "10/10",
+      "SLB6_snr_2s": 15.36,
+      "SLB6_snr_loo": 11.03,
+      "SLB6_height_ppm": 291,
+      "SLB6_cycles": "36/38"
+    },
+    "dr4_epoch_calibration": "Empirically verified Gaia DR4 t_periastron reference epoch J2017.5 = BJD 2457936.875 (BTJD 936.875) with self-lensing at nu+omega=90 deg (SLB5 delta=-3.4h, SLB6 delta=+1.7h) and WD secondary eclipse at nu+omega=270 deg (SLB6 -87 ppm, SNR=4.57 at delta_phi=0.5012)."
+  },
+  "gaia_dr4_raw_rows_queried": 24175,
+  "unique_geometrically_selected_targets": 795,
+  "tic_v82_matched": 795,
+  "total_tess_screened": 578,
+  "blind_spot_breakdown": {
+    "Spot 1: Unnamed bh_two_body_orbit (100 rows)": {
+      "n_tess_screened": 23,
+      "n_amp_detectable_6sig": 7,
+      "median_6sig_limit_ppm": 5924.0,
+      "sum_p_lens_x_p_obs": 3.36,
+      "n_eff_detectable_if_100pct_compact": 0.52,
+      "n_m2_ge_1p4_screened": 23,
+      "n_eff_m2_ge_1p4_detectable": 0.52
+    },
+    "Spot 2: Fainter 13<=G<=15.5 NSS + Short-P SLB5/6 Twins": {
+      "n_tess_screened": 333,
+      "n_amp_detectable_6sig": 11,
+      "median_6sig_limit_ppm": 6898.0,
+      "sum_p_lens_x_p_obs": 61.78,
+      "n_eff_detectable_if_100pct_compact": 0.45,
+      "n_m2_ge_1p4_screened": 146,
+      "n_eff_m2_ge_1p4_detectable": 0.08
+    },
+    "Spot 3: Subgiants & Giants (logg<3.5, G<14.5)": {
+      "n_tess_screened": 111,
+      "n_amp_detectable_6sig": 0,
+      "median_6sig_limit_ppm": 5445.0,
+      "sum_p_lens_x_p_obs": 7.81,
+      "n_eff_detectable_if_100pct_compact": 0.0,
+      "n_m2_ge_1p4_screened": 111,
+      "n_eff_m2_ge_1p4_detectable": 0.0
+    },
+    "Spot 4: Non-NSS High-RV + VariCompactCompanion": {
+      "n_tess_screened": 111,
+      "n_amp_detectable_6sig": 1,
+      "median_6sig_limit_ppm": 9504.0,
+      "sum_p_lens_x_p_obs": 15.41,
+      "n_eff_detectable_if_100pct_compact": 0.03,
+      "n_m2_ge_1p4_screened": 32,
+      "n_eff_m2_ge_1p4_detectable": 0.0
+    }
+  },
+  "negative_controls": {
+    "pass1_standard_1sided": {
+      "total_screened": 457,
+      "by_spot": {
+        "spot2a_faint_astro_highM2": 108,
+        "spot2a_faint_astro_wd": 82,
+        "spot4_high_rv": 79,
+        "spot3a_giant_astro": 70,
+        "spot3b_giant_sb1": 41,
+        "spot4b_vari_compact": 32,
+        "spot1_bh_unnamed": 23,
+        "spot2b_faint_sb1": 20,
+        "spot2a_faint_astro_supp": 2
+      },
+      "astro_n": 278,
+      "astro_targ_pos_ge6": 112,
+      "astro_targ_pos_loo_ge6": 107,
+      "astro_targ_neg_ge6": 88,
+      "astro_ctrl25_ge6": 36,
+      "astro_ctrl50_ge6": 26,
+      "astro_ctrl75_ge6": 32,
+      "all_blind_pos_ge6": 310,
+      "all_blind_pos_loo_ge6": 300,
+      "all_blind_neg_ge6": 270,
+      "elapsed_sec": 96.0
+    },
+    "pass2_clean_2sided_edgetrimmed": {
+      "total_clean_screened": 578,
+      "by_spot": {
+        "spot2a_faint_astro_highM2": 108,
+        "spot2a_shortP_wd": 97,
+        "spot2a_faint_astro_wd": 82,
+        "spot4_high_rv": 79,
+        "spot3a_giant_astro": 70,
+        "spot3b_giant_sb1": 41,
+        "spot4b_vari_compact": 32,
+        "spot2a_shortP_highM2": 24,
+        "spot1_bh_unnamed": 23,
+        "spot2b_faint_sb1": 20,
+        "spot2a_faint_astro_supp": 2
+      },
+      "astro_n": 399,
+      "astro_targ_pos2s_ge6": 80,
+      "astro_targ_pos2s_loo_ge55": 68,
+      "astro_targ_neg2s_ge6": 75,
+      "astro_ctrl25_ge6": 17,
+      "astro_ctrl50_ge6": 23,
+      "astro_ctrl75_ge6": 10,
+      "all_blind_pos2s_ge6": 241,
+      "all_blind_neg2s_ge6": 174,
+      "elapsed_sec": 84.0
+    }
+  },
+  "upper_limits_95pct_poisson": {
+    "N_eff_all_578": 0.99,
+    "f_compact_ul95_all": 1.0,
+    "N_eff_m2_ge_1p4": 0.6,
+    "f_compact_ul95_m2_ge_1p4": 1.0,
+    "N_eff_m2_ge_3p0_bh": 0.58,
+    "f_compact_ul95_m2_ge_3p0": 1.0
+  },
+  "spot1_notable_non_named_bh_audits": {
+    "Gaia_DR4_6907829587034411520_TIC205598225": {
+      "confidence_level": 2,
+      "refute_reason": null,
+      "G": 11.06,
+      "P_d": 125.112,
+      "e": 0.712,
+      "i_deg": 88.0,
+      "m2_astro_msun": 4.46,
+      "f_m_astro": 2.56,
+      "f_m_spectro": 0.0746,
+      "p_lens_90": 0.608,
+      "h_sl_90_ppm": 974,
+      "tess_conjunctions_covered": 0,
+      "assessment": "Highest geometric P_lens (0.61) among un-refuted conf=2 rows, but exhibits a 34x discrepancy between mass_function_astro (2.56 Msun) and mass_function_spectro (0.075 Msun) at i=88 deg, indicating a likely photocentre-contaminated triple/binary rather than a true 4.46 Msun BH; additionally, none of its 3 TESS sectors (54, 81, 92) covered conjunction."
+    },
+    "Gaia_DR4_1375023957225438976_TIC283857539": {
+      "confidence_level": 2,
+      "refute_reason": null,
+      "G": 14.22,
+      "P_d": 417.675,
+      "e": 0.99,
+      "i_deg": 88.12,
+      "m2_msun": 3.65,
+      "significance": 5.35,
+      "p_lens_90": 1.0,
+      "h_sl_90_ppm": 604,
+      "assessment": "Extreme eccentricity (e=0.9895, K1=260 km/s, significance=5.35) places conj90 at periastron (0.036 AU); likely spurious eccentric fit; 0 of 5 TESS FFI sectors cover conj90."
+    },
+    "Gaia_DR4_166309345680003328_TIC239670329": {
+      "confidence_level": 3,
+      "refute_reason": "inconsistent with RV",
+      "G": 11.72,
+      "P_d": 36.86,
+      "m2_msun": 3.65,
+      "assessment": "Triggered 2-sided SNR=12.15 (+2573 ppm) at predicted conjunction, but forensic inspection revealed a 3-point single-sector flare/glitch in Sec 19 (+3.9 sigma cy centroid shift), completely absent in Sectors 43, 71, 86."
+    }
+  },
+  "vetted_false_positive_taxonomy": {
+    "qlp_orbit_edge_earthshine_ramps": [
+      "TIC 470737758",
+      "TIC 251325337",
+      "TIC 267479007",
+      "TIC 84829126",
+      "TIC 310493865",
+      "TIC 284153681"
+    ],
+    "eclipsing_binaries_and_heartbeats": [
+      "TIC 151277723",
+      "TIC 248520284",
+      "TIC 458930130",
+      "TIC 468575722",
+      "TIC 141144769",
+      "TIC 373233314",
+      "TIC 445522339",
+      "TIC 247201823"
+    ],
+    "blended_centroid_bkg_artifacts": [
+      "TIC 434112113 (cx=-13.4/-26.7 sig, bkg=+6.3/+3.9 sig)"
+    ],
+    "single_sector_flares_or_asteroids": [
+      "TIC 49800841 (+28% 3h spike)",
+      "TIC 111998763 (+22% 3h spike)",
+      "TIC 85535770 (+50% outburst)",
+      "TIC 239670329 (3-pt Sec 19 spike)",
+      "TIC 238347571"
+    ],
+    "step_discontinuities_and_stellar_oscillations": [
+      "TIC 396843419 (3% QLP step jump)",
+      "TIC 261106467",
+      "TIC 317999492"
+    ]
+  },
+  "artifacts": {
+    "summary_figure": "search/hunts/self-lensing-bh-tess/slb_hunt_summary_figure.png",
+    "positive_controls_plot": "search/hunts/self-lensing-bh-tess/positive_controls_slb5_slb6.jpg",
+    "forensic_sheet_1": "search/hunts/self-lensing-bh-tess/finalists_forensic_sheet.jpg",
+    "forensic_sheet_2": "search/hunts/self-lensing-bh-tess/clean_survivors_sheet.jpg",
+    "master_targets_csv": "search/hunts/self-lensing-bh-tess/targets_master.csv",
+    "shortP_targets_csv": "search/hunts/self-lensing-bh-tess/targets_shortP_extra.csv",
+    "screen_results_pass1_csv": "search/hunts/self-lensing-bh-tess/tess_screen_results.csv",
+    "screen_results_pass2_2sided_csv": "search/hunts/self-lensing-bh-tess/tess_clean2sided_results.csv"
+  }
+}

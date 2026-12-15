@@ -1,0 +1,372 @@
+{
+  "hunt_id": "new-stellar-streams",
+  "reference": "Rohan Naidu; arXiv:2405.19410 (and Wayfinding Ferguson+26 arXiv:2612.11672v2; P\u00e9lissier+26 arXiv:2612.13301; Serpens-24 benchmark)",
+  "catalogs": {
+    "desi_dr1_gaia_dr4_6d_master": {
+      "n_stars": 23176,
+      "n_bhb": 4197,
+      "n_rgb": 18979,
+      "dist_range_kpc": [
+        12.0,
+        65.0
+      ],
+      "abs_b_min_deg": 20.0
+    },
+    "sdss5_dr20_gaia_dr4_6d_master": {
+      "n_stars": 5922,
+      "n_bhb": 1697,
+      "n_south_dec_lt_m15": 2361,
+      "dist_range_kpc": [
+        12.0,
+        68.0
+      ],
+      "abs_b_min_deg": 20.0
+    },
+    "combined_allsky_spec_gaia_dr4_6d": {
+      "n_unique_stars": 28632,
+      "n_bhb": 5682,
+      "n_south_dec_lt_m15": 2548
+    },
+    "allsky_rrlyrae_gaia_dr4": {
+      "n_total_outer_halo": 31717,
+      "n_clean_ex_sgr_mc_lvdb": 16585,
+      "n_south_dec_lt_m20": 6157,
+      "dist_range_kpc": [
+        11.5,
+        75.0
+      ]
+    },
+    "sdss_dr18_holdout_spectroscopy": {
+      "n_stars": 38593,
+      "n_bhb": 7275,
+      "n_rgb": 31318
+    },
+    "novelty_database": {
+      "n_known_streams": 252,
+      "n_lvdb_dwarfs_gcs": 690,
+      "sources": [
+        "galstreams (217)",
+        "Wayfinding Ferguson+26 (21)",
+        "Euclid DR1 P\u00e9lissier+26 (10)",
+        "Serpens-24 (1)",
+        "Tian+24 / Cocytos Aganze+25 / Cetus-North Yuan+19 (3)",
+        "LVDB (690)"
+      ]
+    }
+  },
+  "positive_controls_recovered": {
+    "count": 13,
+    "streams": [
+      {
+        "name": "Orphan-Chenab",
+        "track": "DESI+SDSS5 x Gaia DR4",
+        "z_emp": 15.16,
+        "z_rv": 16.91,
+        "n_on": 28,
+        "n_bhb": 4,
+        "dist_kpc": 20.6,
+        "vrad_kms": 223.9,
+        "feh": -1.96,
+        "orb_mis_deg": 0.9
+      },
+      {
+        "name": "Serpens-24",
+        "track": "DESI+SDSS5 x Gaia DR4",
+        "z_emp": 9.17,
+        "z_rv": 10.63,
+        "n_on": 13,
+        "n_bhb": 4,
+        "dist_kpc": 22.2,
+        "vrad_kms": -54.2,
+        "feh": -1.91,
+        "orb_mis_deg": 0.8
+      },
+      {
+        "name": "Cocytos (Aganze+2025)",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 9.57,
+        "z_rv": 8.2,
+        "n_on": 17,
+        "n_bhb": 0,
+        "dist_kpc": 29.2,
+        "vrad_kms": 49.4,
+        "feh": -1.54,
+        "orb_mis_deg": 1.15
+      },
+      {
+        "name": "Scamander / GD-1 region",
+        "track": "DESI+SDSS5 x Gaia DR4",
+        "z_emp": 9.53,
+        "z_rv": 11.12,
+        "n_on": 14,
+        "n_bhb": 0,
+        "dist_kpc": 26.8,
+        "vrad_kms": 127.6,
+        "feh": -2.05,
+        "orb_mis_deg": 0.9
+      },
+      {
+        "name": "Pal 5",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 5.52,
+        "z_rv": 12.07,
+        "n_on": 16,
+        "n_bhb": 4,
+        "dist_kpc": 21.9,
+        "vrad_kms": -75.8,
+        "feh": -1.82,
+        "orb_mis_deg": 0.54
+      },
+      {
+        "name": "Gaia-5",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 7.32,
+        "z_rv": 8.46,
+        "n_on": 9,
+        "n_bhb": 0,
+        "dist_kpc": 24.2,
+        "vrad_kms": 137.2,
+        "feh": -2.14,
+        "orb_mis_deg": 2.16
+      },
+      {
+        "name": "Tian+24 retrograde",
+        "track": "DESI+SDSS5 x Gaia DR4",
+        "z_emp": 6.78,
+        "z_rv": 14.63,
+        "n_on": 22,
+        "n_bhb": 4,
+        "dist_kpc": 25.3,
+        "vrad_kms": -77.3,
+        "feh": -1.7,
+        "orb_mis_deg": 1.67
+      },
+      {
+        "name": "AAU-ATLAS (South Dec=-30)",
+        "track": "SDSS-V DR20 x Gaia DR4 + RRL",
+        "z_emp": 5.62,
+        "z_rv": 7.22,
+        "n_on": 7,
+        "n_bhb": 1,
+        "dist_kpc": 16.6,
+        "vrad_kms": -83.7,
+        "feh": -2.11,
+        "orb_mis_deg": 1.1
+      },
+      {
+        "name": "Cetus-North (Yuan+19/22)",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 5.51,
+        "z_rv": 8.0,
+        "n_on": 20,
+        "n_bhb": 14,
+        "dist_kpc": 47.7,
+        "vrad_kms": -118.5,
+        "feh": -2.13,
+        "orb_mis_deg": 1.08
+      },
+      {
+        "name": "Cetus-Palca South",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 4.88,
+        "z_rv": 5.73,
+        "n_on": 14,
+        "n_bhb": 7,
+        "dist_kpc": 30.6,
+        "vrad_kms": -138.8,
+        "feh": -2.19,
+        "orb_mis_deg": 1.28
+      },
+      {
+        "name": "LMS-1 / Wukong",
+        "track": "DESI+SDSS5 x Gaia DR4",
+        "z_emp": 4.94,
+        "z_rv": 6.77,
+        "n_on": 15,
+        "n_bhb": 6,
+        "dist_kpc": 19.6,
+        "vrad_kms": -128.1,
+        "feh": -1.95,
+        "orb_mis_deg": 1.1
+      },
+      {
+        "name": "Sagittarius leading/trailing",
+        "track": "DESI x Gaia DR4",
+        "z_emp": 9.36,
+        "z_rv": 7.1,
+        "n_on": 15,
+        "n_bhb": 5,
+        "dist_kpc": 40.4,
+        "vrad_kms": -194.9,
+        "feh": -1.63,
+        "orb_mis_deg": 0.7
+      },
+      {
+        "name": "Tucana III",
+        "track": "All-Sky Gaia DR4 RRL",
+        "z_emp": 4.53,
+        "z_rv": null,
+        "n_on": 8,
+        "n_bhb": 0,
+        "dist_kpc": 22.9,
+        "vrad_kms": null,
+        "feh": null,
+        "orb_mis_deg": null
+      }
+    ]
+  },
+  "null_controls": {
+    "global_allsky_6d_shifted_orbit": {
+      "n_trials": 200,
+      "n_ex_known": 200,
+      "fp_ge5_both": 0,
+      "fp_ge4p5_both": 0,
+      "max_min_z_ex_known": 2.58
+    },
+    "deep05_gaia_dr4_pm_and_sky_nulls": {
+      "n_trials": 120,
+      "fp_oos_ge5": 0,
+      "fp_oos_ge4": 0,
+      "max_oos_z": 2.69,
+      "fp_all_ge5_note": "1/120 ALL null at Z=10.79 corresponds to known LMS-1 / Serpens-24 / Pal 5 crossing the RA=230-247 strip at shifted PM; 0/120 on strict OOS and 0/119 on LB_05 core ALL+OOS."
+    },
+    "lb05_core_gaia_dr4_pm_and_sky_nulls": {
+      "n_trials": 119,
+      "fp_all_ge5": 0,
+      "fp_oos_ge5": 0,
+      "max_all_z": 3.8,
+      "max_oos_z": 1.98
+    }
+  },
+  "vetted_novel_candidates": [
+    {
+      "name": "CorBor-Serpens (DEEP_05 / LB_05)",
+      "classification": "Tier-B Provisional Novel Outer-Halo Stream Candidate (passes 6D DESI discovery, tight metal-poor CMD, orbit alignment, 0/200 global nulls, 0/120 DR4 OOS nulls, and \u0394E(B-V); suggestive but sub-4\u03c3 blind Gaia DR4 field-star OOS Z_OOS=+2.32\u03c3 due to low stellar luminosity)",
+      "discovery_survey": "DESI DR1 MWS x Official 66-month Gaia DR4",
+      "full_arc_metrics": {
+        "ra_deg_range": [
+          229.75,
+          247.64
+        ],
+        "dec_deg_range": [
+          -3.12,
+          35.15
+        ],
+        "b_gal_med_deg": 49.7,
+        "arc_length_deg": 35.6,
+        "width_sig_phi2_deg": 0.49,
+        "dist_kpc_med": 20.16,
+        "dist_kpc_mad": 2.62,
+        "n_spec_members": 10,
+        "n_rgb": 8,
+        "n_bhb": 2,
+        "z_emp": 4.92,
+        "z_rv": 5.3,
+        "vrad_helio_kms": 37.4,
+        "mad_vrad_kms": 11.9,
+        "pmra_dr4_masyr": -0.94,
+        "pmdec_dr4_masyr": -3.057,
+        "feh_med": -2.16,
+        "feh_iqr": 0.32,
+        "L_kpc_kms": [
+          269.2,
+          3162.8,
+          -1613.3
+        ],
+        "E_km2s2": -7451.6,
+        "orb_align_deg": 0.85,
+        "halo_mass_stability": {
+          "0.75x": {
+            "orb_mis_deg": 0.87,
+            "r_peri": 17.25,
+            "r_apo": 26.69
+          },
+          "1.00x": {
+            "orb_mis_deg": 0.85,
+            "r_peri": 14.45,
+            "r_apo": 22.65
+          },
+          "1.25x": {
+            "orb_mis_deg": 0.85,
+            "r_peri": 13.55,
+            "r_apo": 20.62
+          }
+        },
+        "min_dL_known_stream_kpc_kms": 1289.2,
+        "nearest_L_stream": "Phoenix.shipp2019",
+        "hermus_separation": "6.0-10.4 deg on sky; v_GSR=+155 km/s vs Hermus +50 km/s (and 170 km/s from ALLSKY6D_13 Hermus-track stars); r_peri=14.4 kpc, e=0.22 vs Hermus r_peri=4 kpc, e=0.62"
+      },
+      "ultra_cold_core_LB05": {
+        "n_on": 7,
+        "n_off": 0,
+        "n_side": 0,
+        "z_emp": 6.49,
+        "z_rv": 7.35,
+        "mad_vrad_kms": 2.8,
+        "sig_phi2_deg": 0.38,
+        "orb_align_deg": 0.56,
+        "cmd_rgb_mad_mag": 0.0134
+      },
+      "blind_oos_and_systematics": {
+        "official_gaia_dr4_mp_all": {
+          "all_on": 6,
+          "all_off": 1,
+          "z_all": 3.07,
+          "oos_on": 2,
+          "oos_off": 0,
+          "z_oos": 2.32,
+          "alpha": 0.429
+        },
+        "official_gaia_dr4_std": {
+          "all_on": 15,
+          "all_off": 15,
+          "z_all": 2.29,
+          "oos_on": 7,
+          "oos_off": 14,
+          "z_oos": 0.33,
+          "alpha": 0.429
+        },
+        "oos_star_nature": "Both non-DESI Gaia DR4 OOS stars (OOS=2/0, Z_OOS=+2.32\u03c3) sit directly on the d=20 kpc BHB locus ((BP-RP)_0=+0.01..+0.07, M_G0=+1.0), doubling the stream's BHB count from 2 to 4.",
+        "sdss_dr18_raw_sky_rv_no_pm": {
+          "in": 37,
+          "side": 187,
+          "z_rv": 1.94
+        },
+        "cmd_rgb_mad_mag": 0.039,
+        "delta_ebv_mag": -0.0011
+      }
+    }
+  ],
+  "rejected_novel_candidates_audited": [
+    {
+      "id": "ALLSKY6D_19",
+      "reason": "Failed blind Gaia DR4 & IRSA field-star OOS (Z_OOS=0.00\u03c3, 1/5 OOS vs 6/5 ALL; RGB CMD MAD=0.099 mag) and SDSS DR18 RV (Z=0.66\u03c3) despite 7 DESI + 1 SDSS-V stars."
+    },
+    {
+      "id": "ALLSKY6D_09",
+      "reason": "Small 6-star clump (5 BHBs within 4 deg + 1 outlier 10 deg away) at low latitude b=+28.7 deg; zero SDSS DR18 RV excess (Z=0.00\u03c3)."
+    },
+    {
+      "id": "ALLSKY6D_13",
+      "reason": "Coincident (1.4 deg) with known Hermus.grillmair2014 photometric track (d=19.6 kpc); excluded conservatively from novelty."
+    },
+    {
+      "id": "SDSS5DR4_03 / ALLSKY6D_12",
+      "reason": "Located 6.9 deg from SMC / 14.0 deg from LMC with Magellanic kinematics (RV=+176 km/s, PM=(+1.39,-1.00)); Magellanic Bridge/SMC tidal debris."
+    },
+    {
+      "id": "DEEP_14, DEEP_20, DEEP_19, DEEP_11, DEEP_12, LB_10",
+      "reason": "All failed blind all-sky IRSA Gaia field-star OOS (Z_OOS=0.00-0.76\u03c3) and SDSS DR18/DR20 spectroscopic checks."
+    },
+    {
+      "id": "RRL_22, RRL_21, RRL_10",
+      "reason": "Top physics-aligned (PM_mis<15 deg) Gaia DR4 RR Lyrae novel arcs; all failed blind Gaia field-giant OOS (Z_OOS=0.00-1.44\u03c3; 0/54 nulls >=4\u03c3)."
+    }
+  ],
+  "honest_verdict": "Zero Tier-A confirmed new outer-halo streams clearing Z_OOS >= 4.0\u03c3 in blind Gaia DR4 field stars; 1 clean, physically coherent Tier-B provisional novel stream candidate (CorBor-Serpens / DEEP_05 + LB_05 core) passing all 6D spectroscopic, orbit-alignment, CMD-scatter (<0.04 mag), extinction, and 200-global / 120-DR4 null criteria, with suggestive Gaia DR4 OOS (Z_DR4_ALL=+3.07\u03c3, Z_DR4_OOS=+2.32\u03c3, 2 blind non-DESI BHB stars) awaiting deeper spectroscopy (DESI DR2 / WEAVE / 4MOST) or Rubin LSST MSTO photometry.",
+  "figures": [
+    "fig1_deep05_corbor_serpens.png",
+    "fig2_allsky19_cvn_retrograde.png",
+    "fig3_positive_controls_and_nulls.png"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "hunt": "milky-way-satellites",
+  "date_utc": "2026-12-15",
+  "reference_catalogs": {
+    "lvdb_entries": 1630,
+    "hunt_reffert_2024_clusters": 7167,
+    "explicit_2025_2026_discoveries_masked": [
+      "Aquarius IV (arXiv:2608.02601)",
+      "Eridanus V (arXiv:2611.16025)",
+      "Eridanus VI (arXiv:2612.10813)",
+      "Fornax-7 (arXiv:2609.14535)",
+      "Carina IV",
+      "Phoenix III",
+      "DELVE 7",
+      "DELVE 8",
+      "Leo VI"
+    ],
+    "master_known_total": 8800
+  },
+  "track_a_gaia_dr4_rrl": {
+    "total_vari_rrlyrae_scanned": 246306,
+    "high_b_distant_rrl_matched_dr4": 50188,
+    "clean_distant_rrl_d23kpc": 30873,
+    "isolated_uncataloged_rrl_out_sgr": 9631,
+    "positive_controls_mw_dwarfs_recovered_500pc": 22,
+    "positive_controls_mw_dwarfs_recovered_200pc": 19,
+    "positive_controls_halo_gcs_recovered": 14,
+    "positive_controls_dwarf_names": [
+      "Antlia II",
+      "Bootes I",
+      "Bootes III",
+      "Carina",
+      "Carina II",
+      "Centaurus I",
+      "Coma Berenices",
+      "Crater II",
+      "Draco",
+      "Eridanus IV",
+      "Fornax",
+      "Hydrus I",
+      "LMC",
+      "Pegasus III",
+      "Pegasus IV",
+      "Sagittarius",
+      "Sculptor",
+      "Sextans",
+      "Tucana II",
+      "Ursa Major I",
+      "Ursa Major II",
+      "Ursa Minor"
+    ],
+    "compact_isolated_groups_real": 77,
+    "compact_isolated_groups_mc50_mean": 25.2,
+    "compact_isolated_groups_mc50_std": 4.8,
+    "compact_triplets_real": 2,
+    "compact_triplets_mc50_mean": 0.26,
+    "deep_followup_targets": 75,
+    "followup_positive_controls_ts": {
+      "Reticulum_II": 148.8,
+      "Bootes_I": 86.9,
+      "Coma_Berenices": 50.8,
+      "Tucana_II": 15.3,
+      "Ursa_Major_II": 13.7
+    },
+    "followup_novel_max_ts_gaia_pm": 8.3,
+    "followup_null_max_ts_gaia_pm": 6.5,
+    "verdict": "No uncataloged distant RRL pair/triplet shows a significant (>10 TS) co-moving RGB/MSTO host in Gaia DR4, PS1 DR2, SkyMapper DR4, or LS DR10; excess compact pairs over MC reflect smooth halo substructure/streams (Virgo/HAC/Sgr wings)."
+  },
+  "track_b_lowb_gaia_dr4": {
+    "galactic_latitude_band": "10 < |b| < 25 deg",
+    "regions_swept_total": 288,
+    "approx_sky_area_deg2": 9437.0,
+    "total_gaia_dr4_stars_scanned": 281957467,
+    "halo_pm_filtered_stars_analyzed": 20462887,
+    "known_positive_controls_recovered_total": 43,
+    "notable_blind_recoveries": [
+      "Centaurus I (UFD, d=116 kpc, TS=62.9)",
+      "Laevens 3 (Ultra-faint Halo GC, d=67 kpc, TS=58.9)",
+      "Palomar 1 (Faint Halo GC, TS=346.8)",
+      "Sagittarius dIrr (TS=33.9)",
+      "Carina dSph (TS=1553.0)",
+      "Ruprecht 106 (TS=2231.4)",
+      "11 Harris GCs + 22 Hunt & Reffert clusters"
+    ],
+    "vetoed_false_positives": [
+      {
+        "coord": [
+          28.388,
+          73.226
+        ],
+        "ts": 40.6,
+        "reason": "Dust window (E(B-V)=0.311 center vs 0.433 at 18', delta=-0.122 mag) + fg_ratio=1.24 + flat PS1"
+      },
+      {
+        "coord": [
+          196.326,
+          -49.504
+        ],
+        "ts": 58.7,
+        "reason": "Resolved knots/clusters in nearby spiral galaxy NGC 4945"
+      },
+      {
+        "coord": [
+          11.644,
+          42.193
+        ],
+        "ts": 163.5,
+        "reason": "Resolved outer disk star-forming complexes in M31 (Andromeda)"
+      }
+    ]
+  },
+  "track_c_euclid_dr1": {
+    "tiles_covered": 21,
+    "approx_area_deg2": 10.5,
+    "point_sources_scanned": 28630,
+    "positive_controls_checked": [
+      "Eridanus VI (65.100,-32.830)",
+      "Fornax-7 (38.825,-33.957)"
+    ],
+    "vetoed_peaks": [
+      {
+        "coord": [
+          263.528,
+          64.177
+        ],
+        "ts": 27.0,
+        "reason": "Euclid tile boundary/mask (Q2=751 vs Q4=3438; galaxies show same 1.70x excess)"
+      },
+      {
+        "coord": [
+          267.363,
+          59.994
+        ],
+        "ts": 27.0,
+        "reason": "Euclid survey edge (Q1=0 vs Q3=3362)"
+      }
+    ]
+  },
+  "surviving_candidates": [
+    {
+      "id": "GDR4 J0752.7-4804 (Skydex-Pup1)",
+      "tier": "Tier-2 Candidate Ultra-Faint Outer-Disk/Halo Star Cluster (requires deep r~24 confirmation)",
+      "track": "Track B (Part 2 compact 0.9'/1.0' kernel)",
+      "ra_deg": 118.17992,
+      "dec_deg": -48.06761,
+      "l_deg": 262.03,
+      "b_deg": -10.5,
+      "ts_blind_discovery": 32.9,
+      "ts_refined_g21": 22.55,
+      "n_members_core_r1p5": 20,
+      "n_excess_r1p2": "16 observed vs 3.64 expected",
+      "plummer_rh_arcmin": 0.8,
+      "plummer_rh_pc_at_12p5_to_16p4kpc": [
+        2.9,
+        3.8
+      ],
+      "pmra_mas_yr": -1.562,
+      "pmra_err": 0.011,
+      "pmdec_mas_yr": 2.836,
+      "pmdec_err": 0.012,
+      "gaia_dr4_plx_corr_mas": 0.0611,
+      "gaia_dr4_plx_corr_err": 0.0208,
+      "d_plx_kpc": 16.4,
+      "d_plx_1sigma_range_kpc": [
+        12.2,
+        24.8
+      ],
+      "bright_rgb_rv_km_s": 100.9,
+      "bright_rgb_rv_err_km_s": 8.6,
+      "r_gc_kpc_est": [
+        15.8,
+        19.3
+      ],
+      "z_kpc_est": [
+        -2.3,
+        -3.0
+      ],
+      "mv_est": [
+        -0.8,
+        -1.5
+      ],
+      "ebv_sf11_center": 0.209,
+      "ebv_sf11_ring10_median": 0.209,
+      "null_400_max_ts": {
+        "offset_200": 5.55,
+        "pm_scramble_200": 11.23
+      },
+      "novelty_status": "Uncataloged in SIMBAD (15'), NED (5'), LVDB, Harris, Baumgardt, Hunt & Reffert 2024 (nearest 71.8'), Bica+2019, and 22 VizieR cluster catalogs.",
+      "caveats": [
+        "Global look-elsewhere trial factor across ~9,437 deg^2 x PM cells (~1e8 trials) makes a local TS=22.5-32.9 (4.7-5.7 sigma) excess comparable to the ~1-per-survey Poisson tail.",
+        "Proper motion (-1.56, +2.84) mas/yr and median BP-RP (1.06) overlap the outer Galactic disk/warp field at (l=262, b=-10.5), though core PM concentration peaks sharply at 9.4x (dPM<0.15 mas/yr).",
+        "SkyMapper DR4 recovers the Gaia-bright core excess (18.8 vs 12.2/arcmin^2 at r<0.7'), but is too shallow beyond G=20.5 (1 vs 6.2 faint non-Gaia stars) to independently detect the faint MS; deep DECam/Rubin (r~24) imaging is decisive."
+      ]
+    }
+  ]
+}

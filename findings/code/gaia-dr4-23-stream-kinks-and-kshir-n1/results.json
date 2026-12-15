@@ -1,0 +1,1110 @@
+{
+  "hunt": "tidal-stream-kinks",
+  "date_utc": "2026-12-15",
+  "data_sources": [
+    "ESA Gaia DR4 TAP (gaiadr4.gaia_source, G < 20.7, ruwe < 1.4)",
+    "ESA Euclid DR1 TAP (dr1.mer_catalogue_wide_survey, point_like_prob > 0.80)",
+    "Pan-STARRS1 DR2 MAST (20.4 < g < 22.3, iPSF - iKron < 0.05)",
+    "IRSA SFD98/SandF Dust (refPixelValueSandF)",
+    "Mateu (2023) galstreams + Ibata+24 tracks + Pelissier+26 Euclid DR1 (arXiv:2612.13301)",
+    "Baumgardt MW GCs (165) + Pace LVDB MW Dwarfs (71) + LMC/SMC/Sgr (223 total perturbers)",
+    "Gaia DR4 RVS + SDSS DR18 SkyServer + LAMOST DR7 CfA VizieR"
+  ],
+  "positive_controls": {
+    "GD-1": {
+      "status": "PASSED",
+      "snr_dr4": 36.7,
+      "bonaca19_spur": {
+        "phi1_deg": -36.0,
+        "W_deg": 12,
+        "Z_sigma": 12.18,
+        "N_spur": 96,
+        "bg_exp": 20.1
+      },
+      "southern_blob": {
+        "phi1_deg": -18.0,
+        "W_deg": 12,
+        "Z_sigma": 8.69,
+        "N_spur": 89,
+        "bg_exp": 30.0
+      },
+      "gaps": [
+        {
+          "phi1_deg": -22.5,
+          "W_deg": 5,
+          "S_sigma": 6.45,
+          "ebv": 0.0127
+        },
+        {
+          "phi1_deg": -9.0,
+          "W_deg": 6,
+          "S_sigma": 5.62,
+          "ebv": 0.0102
+        },
+        {
+          "phi1_deg": -43.0,
+          "W_deg": 8,
+          "S_sigma": 4.36,
+          "ebv": 0.0101,
+          "note": "Bonaca+19 -40 deg gap (>5s in tight core)"
+        }
+      ]
+    },
+    "AAU-ATLAS_Tavangar26_Spur": {
+      "status": "BLIND_INDEPENDENT_RECOVERY",
+      "prior_publication": "Tavangar et al. (Dec 2026, arXiv:2612.15636), 6.2 sigma in Gaia DR4 + DES at phi1_Li in [4.5, 7.0] deg",
+      "our_recovery": {
+        "phi1_ours_range": [
+          -9.2,
+          0.8
+        ],
+        "dphi2_range": [
+          0.45,
+          1.35
+        ],
+        "N_spur_tight_PM": 32,
+        "N_mirror": 5,
+        "N_far": 2,
+        "field_ratio_NS": 1.02,
+        "Z_mirror_local": 8.05,
+        "Z_far_local": 7.52,
+        "p_global_5000perm": 0.0004,
+        "Z_global_look_elsewhere": 3.35,
+        "orbit_MWPot14_counts": {
+          "north": 51,
+          "south": 3,
+          "far": 5
+        },
+        "KS_CMD_G0_p": 0.697,
+        "KS_CMD_BPRP0_p": 0.215,
+        "KS_plx_p": 0.608,
+        "ps1_subgaia": {
+          "dr4_core": 140,
+          "dr4_north": 66,
+          "dr4_south": 38,
+          "dr4_field_ratio_NS": 1.02,
+          "dr4_Z_NS": 3.97,
+          "ps1_core_msto": 1233,
+          "ps1_north_msto": 1089,
+          "ps1_south_msto": 1071,
+          "ps1_core_ctrl": 1325,
+          "ps1_north_ctrl": 1310,
+          "ps1_south_ctrl": 1328,
+          "ps1_Z_core": 3.43,
+          "ps1_Z_north_spur": 0.7
+        },
+        "galpy_backtrack": {
+          "r_peri_kpc": 12.66,
+          "r_apo_kpc": 41.88,
+          "bar_danger": false,
+          "close_flybys_MWPot14": 0
+        }
+      }
+    }
+  },
+  "new_confirmed_discoveries_gt_4p5_global": [],
+  "tier_b_new_candidates": [
+    {
+      "id": "Kshir-N1",
+      "stream": "Kshir",
+      "feature_type": "off-track northern spur candidate",
+      "coords_icrs": {
+        "ra_range_deg": [
+          229.8,
+          244.7
+        ],
+        "dec_range_deg": [
+          67.4,
+          69.2
+        ],
+        "ra_med": 235.57,
+        "dec_med": 68.6
+      },
+      "stream_coords": {
+        "phi1_range_deg": [
+          -8.7,
+          -2.7
+        ],
+        "dphi2_range_deg": [
+          0.45,
+          1.35
+        ],
+        "d_kpc": 11.0
+      },
+      "gaia_dr4_stats": {
+        "N_spur": 39,
+        "N_mirror": 10,
+        "N_far": 16,
+        "N_core": 35,
+        "allsky_hpx7_field_ratio_NS": 1.056,
+        "allsky_hpx7_nobs_NS": [
+          580,
+          582
+        ],
+        "Z_mirror_raw": 6.9,
+        "Z_mirror_field_norm": 6.72,
+        "Z_far": 5.65,
+        "p_global_5000perm": 0.003,
+        "Z_global_look_elsewhere": 2.75,
+        "orbit_MWPot14_counts": {
+          "north": 31,
+          "south": 18,
+          "far": 14
+        },
+        "KS_G0_p": 0.371,
+        "KS_BPRP0_p": 0.001,
+        "KS_dmu1_p": 0.173,
+        "KS_dmu2_p": 0.173,
+        "KS_plx_p": 0.778,
+        "med_RUWE": 1.009
+      },
+      "dust_sfd98": {
+        "core": 0.0263,
+        "north": 0.0266,
+        "south": 0.026,
+        "dEBV_NS": 0.0007
+      },
+      "ps1_subgaia_20p4_22p2": {
+        "mc": 522,
+        "cc": 1540,
+        "mn": 530,
+        "cn": 1545,
+        "ms": 486,
+        "cs": 1496,
+        "Z_core": 0.68,
+        "Z_north": 0.87
+      },
+      "galpy_backtrack_1p5Gyr": {
+        "r_peri_kpc": 14.43,
+        "r_apo_kpc": 15.3,
+        "bar_danger": false,
+        "closest_baryonic": "NGC_2298 (1.43 kpc = 95 rh at -430 Myr); Sagittarius (5.70 kpc at -1075 Myr)"
+      },
+      "grade": "Tier-B Candidate (NOT confirmed >4.5s global)",
+      "downgrade_reasons": [
+        "Global look-elsewhere Z_global = 2.75s (p = 0.0030 across single stream)",
+        "Orbit-frame sensitivity: MWPotential2014 orbit passes +0.18 deg north of ibata2024 track at phi1=-6 deg, reducing asymmetry from 39 vs 10 to 31 vs 18 (~2.4s local)",
+        "Slight blueward color offset in KS(BPRP0) p = 0.001",
+        "Un-PM-filtered PS1 sub-Gaia (+0.87s) is IMF-consistent with core (+0.68s) but not an independent >3s lock"
+      ],
+      "follow_up_needed": "DESI DR2 / WEAVE radial velocities (expected RV ~ -263 km/s) and metallicities of the 39 Gaia DR4 spur stars"
+    }
+  ],
+  "hostile_veto_rejections": [
+    {
+      "stream": "Leiptr",
+      "initial_trigger": "5.0s PM kink @ -27.6 deg, 5.6s naive spatial step @ -8.5 deg, 6.5s south wing @ -4.3 deg",
+      "veto_reason": "Eliminated by continuous MWPotential2014 orbit residual (Z_glob = -0.05s pos, +0.57s PM; south/north wings become symmetric 12 vs 9 relative to physical orbit) + 2000-trial true-scatter permutation test."
+    },
+    {
+      "stream": "Svol (M3)",
+      "initial_trigger": "6.1-7.2s naive PM step @ +6/+19 deg",
+      "veto_reason": "Eliminated by continuous MWPotential2014 orbit residual (Z_glob = -0.57s PM, -0.87s pos); also bar-interacting (r_peri=4.74 kpc) with M3 progenitor (b=0.37 kpc, v_rel=6 km/s) and NGC 4833 flyby (0.25 kpc)."
+    },
+    {
+      "stream": "Ylgr",
+      "initial_trigger": "4.8-5.0s gap @ -11/-12 deg",
+      "veto_reason": "Western stream tail falls below background (N_on <= bg from phi1=-16 to -6 deg) across a background density gradient."
+    },
+    {
+      "stream": "Pal 5",
+      "initial_trigger": "7.1s gap @ +7 deg, 9.0s kink @ +3.6 deg, 10.2s south fanning",
+      "veto_reason": "Known bar- and Sagittarius-perturbed trailing-tail fanning (Erkal+17, Pearson+17, Bonaca+20; Sgr b_nom=3.48 kpc at -1.02 Gyr; PS1 MSTO/ctrl flat 0.509/0.506/0.495)."
+    },
+    {
+      "stream": "NGC 288 & M30",
+      "initial_trigger": "5.8-8.5s off-track excesses",
+      "veto_reason": "Known GC extra-tidal halo envelope (NGC 288) and L1/L2 Lagrange-point S-curve (M30)."
+    },
+    {
+      "stream": "Jhelum & NGC 1261",
+      "initial_trigger": "6.8-7.5s off-track tight-PM parallel bands",
+      "veto_reason": "Known dual-component streams (Jhelum-a/b, Bonaca+19b; NGC1261a/b, Ibata+24)."
+    },
+    {
+      "stream": "Phlegethon & Phoenix",
+      "initial_trigger": "4.4-5.0s initial off-track triggers",
+      "veto_reason": "Eliminated by exact uniform circle-union geometry (Phoenix) and degree-2 track tilt rectification (Phlegethon)."
+    }
+  ],
+  "euclid_dr1_2612_13301_audit": {
+    "Phoenix_Severn_kinematic_link": {
+      "question": "Pelissier+26 (Dec 8, 2026) open question: does Euclid DR1 Severn kinematically extend Phoenix via a strong kink?",
+      "result": "NULL in Gaia DR4 (G < 20.7): ON(|phi2|<0.35 deg) = 13 vs 10.75 expected from off-track sideband (Z = +0.7s). Rules out a bright RGB extension at Phoenix's PM, consistent with Severn's 33.5 mag/arcsec^2 surface brightness."
+    },
+    "Mandovi_and_TarnGaronne_euclid_mer": {
+      "fetched_stars": {
+        "Mandovi": 196208,
+        "Tarn-Garonne": 293323
+      },
+      "note": "Verified 100% Euclid DR1 MER coverage (point_like_prob > 0.80, spurious_flag = 0) along Mandovi, Tarn-Garonne, Duwamish, Lot, and NGC 1261."
+    }
+  },
+  "streams_audited_count": 23,
+  "stream_sweep_table": [
+    {
+      "name": "Pal5",
+      "status": "ok",
+      "d_med_kpc": 20.7,
+      "L_deg": 30.7,
+      "snr": 17.6,
+      "n_on": 1273,
+      "sig": 0.2,
+      "ridge_shift_max": 0.0,
+      "best_gap": 7.06,
+      "best_kink": 8.95,
+      "best_spur": 10.15,
+      "top_gaps": [
+        {
+          "type": "GAP",
+          "phi1": 7.0,
+          "W": 6,
+          "S_comp": 7.06,
+          "S_wide": 4.89,
+          "N_in": 149,
+          "N_L": 383,
+          "N_R": 195,
+          "comp_ratio": 0.952,
+          "nobs_ratio": 0.93,
+          "ebv_in": 0.0522,
+          "debv": 0.0082,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "top_kinks": [
+        {
+          "type": "KINK",
+          "phi1": 3.6,
+          "W": 4,
+          "dp2_step": -0.31,
+          "Z_pos": 8.95,
+          "dmu2_step": 0.008,
+          "Z_pm": 0.24,
+          "N_L": 280,
+          "N_R": 156,
+          "Z_max": 8.95
+        }
+      ],
+      "top_spurs": [
+        {
+          "type": "SPUR",
+          "side": "south(-)",
+          "phi1": 8.0,
+          "W": 12,
+          "Z_spur": 10.15,
+          "N_spur": 453,
+          "bg_exp": 269.88,
+          "N_core": 366,
+          "bg_core": 245.2,
+          "med_dmu1": -0.011,
+          "med_dmu2": -0.027,
+          "veto": [],
+          "clean": true
+        },
+        {
+          "type": "SPUR",
+          "side": "north(+)",
+          "phi1": 14.0,
+          "W": 4,
+          "Z_spur": 4.42,
+          "N_spur": 113,
+          "bg_exp": 72.25,
+          "N_core": 136,
+          "bg_core": 81.7,
+          "med_dmu1": 0.095,
+          "med_dmu2": -0.052,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "masked_objs": [
+        {
+          "name": "Pal5_prog",
+          "phi1": -3.35,
+          "dphi2": 0.29,
+          "r_deg": 0.6
+        },
+        {
+          "name": "NGC 5904",
+          "kind": "GC",
+          "phi1": -1.62,
+          "dphi2": 1.58,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Palomar 5",
+          "kind": "GC",
+          "phi1": -3.36,
+          "dphi2": 0.29,
+          "r_deg": 0.55
+        }
+      ]
+    },
+    {
+      "name": "AAU-ATLAS",
+      "status": "ok",
+      "d_med_kpc": 21.4,
+      "L_deg": 22.5,
+      "snr": 14.6,
+      "n_on": 335,
+      "sig": 0.14,
+      "ridge_shift_max": 0.42,
+      "best_gap": 4.13,
+      "best_kink": 0.0,
+      "best_spur": 4.58,
+      "top_gaps": [
+        {
+          "type": "GAP",
+          "phi1": 1.0,
+          "W": 6,
+          "S_comp": 4.13,
+          "S_wide": 4.03,
+          "N_in": 61,
+          "N_L": 99,
+          "N_R": 117,
+          "comp_ratio": 0.999,
+          "nobs_ratio": 0.97,
+          "ebv_in": 0.0131,
+          "debv": -0.0015,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "top_kinks": [],
+      "top_spurs": [
+        {
+          "type": "SPUR",
+          "side": "north(+)",
+          "phi1": -3.0,
+          "W": 10,
+          "Z_spur": 4.58,
+          "N_spur": 42,
+          "bg_exp": 18.85,
+          "N_core": 145,
+          "bg_core": 29.7,
+          "med_dmu1": -0.001,
+          "med_dmu2": 0.157,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "masked_objs": []
+    },
+    {
+      "name": "Phoenix",
+      "status": "ok",
+      "d_med_kpc": 17.5,
+      "L_deg": 16.8,
+      "snr": 10.3,
+      "n_on": 174,
+      "sig": 0.14,
+      "ridge_shift_max": 0.2,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Phoenix III",
+          "kind": "Dwarf",
+          "phi1": 4.98,
+          "dphi2": 0.98,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Phlegethon",
+      "status": "ok",
+      "d_med_kpc": 3.4,
+      "L_deg": 71.0,
+      "snr": 7.3,
+      "n_on": 266,
+      "sig": 0.55,
+      "ridge_shift_max": 0.8,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "NGC 7078",
+          "kind": "GC",
+          "phi1": 31.99,
+          "dphi2": 2.54,
+          "r_deg": 0.55
+        },
+        {
+          "name": "NGC 7089",
+          "kind": "GC",
+          "phi1": 19.23,
+          "dphi2": 1.69,
+          "r_deg": 0.55
+        }
+      ]
+    },
+    {
+      "name": "Gjoll",
+      "status": "ok",
+      "d_med_kpc": 3.6,
+      "L_deg": 50.3,
+      "snr": 5.7,
+      "n_on": 92,
+      "sig": 0.55,
+      "ridge_shift_max": 0.62,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Gjoll_prog",
+          "phi1": 49.41,
+          "dphi2": 0.05,
+          "r_deg": 1.0
+        },
+        {
+          "name": "Eridanus IV",
+          "kind": "Dwarf",
+          "phi1": -25.45,
+          "dphi2": -0.56,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Ylgr",
+      "status": "ok",
+      "d_med_kpc": 9.6,
+      "L_deg": 47.1,
+      "snr": 6.6,
+      "n_on": 330,
+      "sig": 0.24,
+      "ridge_shift_max": 1.01,
+      "best_gap": 4.97,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [
+        {
+          "type": "GAP",
+          "phi1": -11.0,
+          "W": 6,
+          "S_comp": 4.97,
+          "S_wide": 5.79,
+          "N_in": 19,
+          "N_L": 26,
+          "N_R": 90,
+          "comp_ratio": 0.973,
+          "nobs_ratio": 1.144,
+          "ebv_in": 0.0383,
+          "debv": -0.0019,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": []
+    },
+    {
+      "name": "Fjorm",
+      "status": "ok",
+      "d_med_kpc": 5.7,
+      "L_deg": 71.0,
+      "snr": -0.3,
+      "n_on": 124,
+      "sig": 0.47,
+      "ridge_shift_max": 0.76,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Fjorm_prog",
+          "phi1": -64.29,
+          "dphi2": 0.91,
+          "r_deg": 0.8
+        },
+        {
+          "name": "NGC 5024",
+          "kind": "GC",
+          "phi1": -18.97,
+          "dphi2": 0.93,
+          "r_deg": 0.55
+        },
+        {
+          "name": "NGC 5053",
+          "kind": "GC",
+          "phi1": -19.14,
+          "dphi2": -0.01,
+          "r_deg": 0.55
+        },
+        {
+          "name": "NGC 5272",
+          "kind": "GC",
+          "phi1": -7.07,
+          "dphi2": -2.39,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Canes Venatici I",
+          "kind": "Dwarf",
+          "phi1": -3.33,
+          "dphi2": 2.23,
+          "r_deg": 0.65
+        },
+        {
+          "name": "Draco II",
+          "kind": "Dwarf",
+          "phi1": 34.55,
+          "dphi2": 1.25,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Sylgr",
+      "status": "ok",
+      "d_med_kpc": 3.3,
+      "L_deg": 28.9,
+      "snr": 2.1,
+      "n_on": 123,
+      "sig": 0.47,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Virgo I",
+          "kind": "Dwarf",
+          "phi1": 5.7,
+          "dphi2": 0.75,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Kshir",
+      "status": "ok",
+      "d_med_kpc": 11.0,
+      "L_deg": 36.0,
+      "snr": 6.4,
+      "n_on": 590,
+      "sig": 0.37,
+      "ridge_shift_max": 0.99,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Munoz 1",
+          "kind": "GC",
+          "phi1": -10.09,
+          "dphi2": -1.26,
+          "r_deg": 0.45
+        },
+        {
+          "name": "Ursa Minor",
+          "kind": "Dwarf",
+          "phi1": -9.41,
+          "dphi2": -0.96,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Slidr",
+      "status": "ok",
+      "d_med_kpc": 3.0,
+      "L_deg": 35.7,
+      "snr": 3.9,
+      "n_on": 73,
+      "sig": 0.22,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Leo I",
+          "kind": "Dwarf",
+          "phi1": -9.65,
+          "dphi2": -1.3,
+          "r_deg": 0.65
+        },
+        {
+          "name": "Leo V",
+          "kind": "Dwarf",
+          "phi1": 13.14,
+          "dphi2": -2.29,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "Leiptr",
+      "status": "ok",
+      "d_med_kpc": 7.2,
+      "L_deg": 52.4,
+      "snr": 15.7,
+      "n_on": 292,
+      "sig": 0.55,
+      "ridge_shift_max": 0.21,
+      "best_gap": 0.0,
+      "best_kink": 4.87,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [
+        {
+          "type": "KINK",
+          "phi1": -27.6,
+          "W": 8,
+          "dp2_step": -0.255,
+          "Z_pos": 2.75,
+          "dmu2_step": 0.227,
+          "Z_pm": 4.87,
+          "N_L": 55,
+          "N_R": 64,
+          "Z_max": 4.87
+        }
+      ],
+      "top_spurs": [],
+      "masked_objs": []
+    },
+    {
+      "name": "Svol",
+      "status": "ok",
+      "d_med_kpc": 7.0,
+      "L_deg": 57.3,
+      "snr": 6.3,
+      "n_on": 302,
+      "sig": 0.55,
+      "ridge_shift_max": 0.4,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [
+        {
+          "type": "GAP",
+          "phi1": -9.0,
+          "W": 6,
+          "S_comp": 2.65,
+          "S_wide": 3.97,
+          "N_in": 16,
+          "N_L": 40,
+          "N_R": 39,
+          "comp_ratio": 0.796,
+          "nobs_ratio": 1.025,
+          "ebv_in": 0.0291,
+          "debv": 0.0002,
+          "veto": [
+            "FIELD(0.80)"
+          ],
+          "clean": false
+        }
+      ],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "NGC 5466",
+          "kind": "GC",
+          "phi1": -26.52,
+          "dphi2": 0.44,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Bootes III",
+          "kind": "Dwarf",
+          "phi1": -28.05,
+          "dphi2": -1.31,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "C-19",
+      "status": "ok",
+      "d_med_kpc": 20.0,
+      "L_deg": 17.3,
+      "snr": 4.2,
+      "n_on": 406,
+      "sig": 0.44,
+      "ridge_shift_max": 0.58,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": []
+    },
+    {
+      "name": "Hrid",
+      "status": "ok",
+      "d_med_kpc": 3.3,
+      "L_deg": 46.2,
+      "snr": 2.9,
+      "n_on": 44,
+      "sig": 0.55,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Draco III",
+          "kind": "Dwarf",
+          "phi1": -31.69,
+          "dphi2": -0.58,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "M92",
+      "status": "ok",
+      "d_med_kpc": 9.1,
+      "L_deg": 17.8,
+      "snr": 4.1,
+      "n_on": 160,
+      "sig": 0.14,
+      "ridge_shift_max": 0.71,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "M92_prog",
+          "phi1": -3.44,
+          "dphi2": -0.36,
+          "r_deg": 0.8
+        },
+        {
+          "name": "NGC 6341",
+          "kind": "GC",
+          "phi1": -3.44,
+          "dphi2": -0.36,
+          "r_deg": 0.55
+        }
+      ]
+    },
+    {
+      "name": "M5",
+      "status": "ok",
+      "d_med_kpc": 7.5,
+      "L_deg": 32.7,
+      "snr": 6.5,
+      "n_on": 202,
+      "sig": 0.37,
+      "ridge_shift_max": 0.2,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "M5_prog",
+          "phi1": 26.64,
+          "dphi2": -0.18,
+          "r_deg": 0.8
+        },
+        {
+          "name": "NGC 5024",
+          "kind": "GC",
+          "phi1": -8.05,
+          "dphi2": 1.07,
+          "r_deg": 0.55
+        },
+        {
+          "name": "NGC 5053",
+          "kind": "GC",
+          "phi1": -7.1,
+          "dphi2": 0.93,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Bootes I",
+          "kind": "Dwarf",
+          "phi1": 3.79,
+          "dphi2": 2.06,
+          "r_deg": 0.65
+        },
+        {
+          "name": "Bootes II",
+          "kind": "Dwarf",
+          "phi1": 4.02,
+          "dphi2": 0.35,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "M2",
+      "status": "ok",
+      "d_med_kpc": 10.6,
+      "L_deg": 20.9,
+      "snr": 7.1,
+      "n_on": 298,
+      "sig": 0.55,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "M2_prog",
+          "phi1": 8.78,
+          "dphi2": 0.26,
+          "r_deg": 0.8
+        },
+        {
+          "name": "NGC 7089",
+          "kind": "GC",
+          "phi1": 8.78,
+          "dphi2": 0.26,
+          "r_deg": 0.55
+        }
+      ]
+    },
+    {
+      "name": "NGC5466",
+      "status": "ok",
+      "d_med_kpc": 14.5,
+      "L_deg": 21.3,
+      "snr": 6.9,
+      "n_on": 148,
+      "sig": 0.19,
+      "ridge_shift_max": 0.24,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "NGC5466_prog",
+          "phi1": -2.93,
+          "dphi2": 0.09,
+          "r_deg": 0.6
+        },
+        {
+          "name": "NGC 5466",
+          "kind": "GC",
+          "phi1": -2.93,
+          "dphi2": 0.09,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Bootes III",
+          "kind": "Dwarf",
+          "phi1": -3.25,
+          "dphi2": -2.44,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "NGC288",
+      "status": "ok",
+      "d_med_kpc": 10.6,
+      "L_deg": 27.1,
+      "snr": 7.8,
+      "n_on": 261,
+      "sig": 0.16,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 5.79,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [
+        {
+          "type": "SPUR",
+          "side": "south(-)",
+          "phi1": -4.0,
+          "W": 4,
+          "Z_spur": 5.79,
+          "N_spur": 46,
+          "bg_exp": 17.0,
+          "N_core": 62,
+          "bg_core": 17.8,
+          "med_dmu1": -0.044,
+          "med_dmu2": -0.069,
+          "veto": [],
+          "clean": true
+        },
+        {
+          "type": "SPUR",
+          "side": "north(+)",
+          "phi1": -4.0,
+          "W": 4,
+          "Z_spur": 5.27,
+          "N_spur": 43,
+          "bg_exp": 17.0,
+          "N_core": 62,
+          "bg_core": 17.8,
+          "med_dmu1": 0.133,
+          "med_dmu2": -0.012,
+          "veto": [],
+          "clean": true
+        }
+      ],
+      "masked_objs": [
+        {
+          "name": "NGC288_prog",
+          "phi1": -7.6,
+          "dphi2": 1.2,
+          "r_deg": 0.8
+        },
+        {
+          "name": "NGC 288",
+          "kind": "GC",
+          "phi1": -7.6,
+          "dphi2": 1.2,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Sculptor",
+          "kind": "Dwarf",
+          "phi1": -0.29,
+          "dphi2": 1.75,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "NGC1261",
+      "status": "ok",
+      "d_med_kpc": 17.9,
+      "L_deg": 26.5,
+      "snr": 3.1,
+      "n_on": 450,
+      "sig": 0.55,
+      "ridge_shift_max": 0.76,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "NGC1261_prog",
+          "phi1": 7.61,
+          "dphi2": -0.22,
+          "r_deg": 0.6
+        },
+        {
+          "name": "NGC 1261",
+          "kind": "GC",
+          "phi1": 7.61,
+          "dphi2": -0.23,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Reticulum II",
+          "kind": "Dwarf",
+          "phi1": 11.08,
+          "dphi2": 0.24,
+          "r_deg": 0.65
+        }
+      ]
+    },
+    {
+      "name": "M30",
+      "status": "ok",
+      "d_med_kpc": 8.5,
+      "L_deg": 12.8,
+      "snr": 3.3,
+      "n_on": 128,
+      "sig": 0.22,
+      "ridge_shift_max": 0.0,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "M30_prog",
+          "phi1": 0.88,
+          "dphi2": 0.35,
+          "r_deg": 0.7
+        },
+        {
+          "name": "NGC 7099",
+          "kind": "GC",
+          "phi1": 0.88,
+          "dphi2": 0.35,
+          "r_deg": 0.55
+        },
+        {
+          "name": "Palomar 12",
+          "kind": "GC",
+          "phi1": 3.07,
+          "dphi2": 0.72,
+          "r_deg": 0.55
+        }
+      ]
+    },
+    {
+      "name": "Jhelum",
+      "status": "ok",
+      "d_med_kpc": 10.9,
+      "L_deg": 71.0,
+      "snr": 3.8,
+      "n_on": 1241,
+      "sig": 0.44,
+      "ridge_shift_max": 0.56,
+      "best_gap": 0.0,
+      "best_kink": 0.0,
+      "best_spur": 0.0,
+      "top_gaps": [],
+      "top_kinks": [],
+      "top_spurs": [],
+      "masked_objs": [
+        {
+          "name": "Grus I",
+          "kind": "Dwarf",
+          "phi1": 31.46,
+          "dphi2": -0.95,
+          "r_deg": 0.65
+        }
+      ]
+    }
+  ]
+}
