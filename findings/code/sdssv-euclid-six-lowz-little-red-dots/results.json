@@ -1,0 +1,783 @@
+{
+  "hunt": "low-z-little-red-dots",
+  "date_utc": "2026-12-15",
+  "screening_funnel": {
+    "sdss_v_dr20_qso_prop_z0p02_0p55": 95587,
+    "sdss_v_dr20_broad_ha_high_balmer_dec": 2266,
+    "sdss_v_dr20_spall_red_non_hotdog": 5000,
+    "sdss_dr1_17_lowz_z0p025_0p25_compact": 5000,
+    "euclid_dr1_southern_vshape_queried": 1300,
+    "euclid_dr1_x_sdss5_lco_overlap": 27,
+    "1d_spectra_downloaded_and_fitted": 200,
+    "passed_strict_spectroscopic_lrd_cuts": 19,
+    "rejected_mw_dust_impostors": 3,
+    "rejected_xray_bright_or_red_qso_sed": 8,
+    "final_vetted_new_tier1a_xray_quiet": 6,
+    "final_vetted_new_tier1b_spiders_faint": 2,
+    "final_vetted_track_a_euclid_tier2": 3
+  },
+  "positive_controls": [
+    {
+      "name": "J1025+1402",
+      "internal_id": "CTRL_J1025+1402",
+      "tier": "positive_control",
+      "ra_deg": 156.37622,
+      "dec_deg": 14.035377,
+      "gal_l_deg": 226.56,
+      "gal_b_deg": 53.59,
+      "redshift": 0.10043,
+      "observatory": "sdss",
+      "sdss_id": null,
+      "sdss5_carton": "nan",
+      "mw_ebv_sfd": 0.0516,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.0281,
+        "wise_6p5_neighbor_peak_ratio": 0.018,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 2.08,
+        "k_blue_dered": 2.81,
+        "fwhm_ha_broad_kms": 1643.5,
+        "ew_ha_broad_A": 287.3,
+        "dbic_broad_ha": 5046.5,
+        "balmer_decrement_intrinsic": 34.0,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": 400.8,
+        "ha_absorption_v_kms": -51.5,
+        "fwhm_oiii_5007_kms": 152.3,
+        "log_oiii_hb": 0.72,
+        "log_nii_ha": -31.2,
+        "nev_3426_snr": null
+      },
+      "sed_fit": {
+        "T_bb_K": 3531.6,
+        "lam_peak_flam_um": 0.821,
+        "logL_bb_erg_s": 43.378,
+        "dbic_lrd_vs_red_qso": 220.0,
+        "dbic_lrd_vs_single_pl": 480.1
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 42.11,
+        "log_Lx_over_Lbb_uplim": -1.27,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 0
+      },
+      "novelty": {
+        "simbad": "2MASS J10253030+1402078 (Sy1, z=0.10067, d=0.0\")",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": true,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/control_J1025p1402.png"
+    },
+    {
+      "name": "J1022+0841",
+      "internal_id": "CTRL_J1022+0841",
+      "tier": "positive_control",
+      "ra_deg": 155.53553,
+      "dec_deg": 8.698933,
+      "gal_l_deg": 233.41,
+      "gal_b_deg": 50.22,
+      "redshift": 0.2227,
+      "observatory": "sdss",
+      "sdss_id": null,
+      "sdss5_carton": "nan",
+      "mw_ebv_sfd": 0.0365,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.0085,
+        "wise_6p5_neighbor_peak_ratio": 0.065,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 1.98,
+        "k_blue_dered": 3.12,
+        "fwhm_ha_broad_kms": 2627.9,
+        "ew_ha_broad_A": 588.5,
+        "dbic_broad_ha": 1221.5,
+        "balmer_decrement_intrinsic": 14.2,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": 73.3,
+        "ha_absorption_v_kms": 185.7,
+        "fwhm_oiii_5007_kms": 179.1,
+        "log_oiii_hb": 0.83,
+        "log_nii_ha": -1.04,
+        "nev_3426_snr": -0.9
+      },
+      "sed_fit": {
+        "T_bb_K": 3980.5,
+        "lam_peak_flam_um": 0.728,
+        "logL_bb_erg_s": 43.552,
+        "dbic_lrd_vs_red_qso": 47.0,
+        "dbic_lrd_vs_single_pl": 270.5
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 42.86,
+        "log_Lx_over_Lbb_uplim": -0.69,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 0
+      },
+      "novelty": {
+        "simbad": "SDSS J102208.52+084156.1 (Sy1, z=0.22281, d=0.0\")",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": true,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/control_J1022p0841.png"
+    },
+    {
+      "name": "J1717+3807",
+      "internal_id": "CTRL_J1717+3807",
+      "tier": "positive_control",
+      "ra_deg": 259.42388,
+      "dec_deg": 38.131247,
+      "gal_l_deg": 62.35,
+      "gal_b_deg": 34.05,
+      "redshift": 0.19607,
+      "observatory": "eboss",
+      "sdss_id": null,
+      "sdss5_carton": "nan",
+      "mw_ebv_sfd": 0.0485,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.1084,
+        "wise_6p5_neighbor_peak_ratio": 0.023,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.77,
+        "k_blue_dered": -0.78,
+        "fwhm_ha_broad_kms": 2684.0,
+        "ew_ha_broad_A": 608.2,
+        "dbic_broad_ha": 8564.1,
+        "balmer_decrement_intrinsic": 20.8,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": 307.3,
+        "ha_absorption_v_kms": -222.2,
+        "fwhm_oiii_5007_kms": 216.2,
+        "log_oiii_hb": 0.82,
+        "log_nii_ha": -1.59,
+        "nev_3426_snr": -0.3
+      },
+      "sed_fit": {
+        "T_bb_K": 2446.5,
+        "lam_peak_flam_um": 1.184,
+        "logL_bb_erg_s": 43.974,
+        "dbic_lrd_vs_red_qso": 50.7,
+        "dbic_lrd_vs_single_pl": 23.1
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.34,
+        "log_Lx_over_Lbb_uplim": -0.63,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 0
+      },
+      "novelty": {
+        "simbad": "SDSS J171741.73+380752.4 (QSO, z=0.196046, d=0.0\")",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": true,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/control_J1717p3807.png"
+    }
+  ],
+  "new_lrds_tier1a_xray_quiet": [
+    {
+      "name": "SDSSV J055814.52-255716.6",
+      "internal_id": "B1_LCO_72441560",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 89.560484,
+      "dec_deg": -25.954609,
+      "gal_l_deg": 231.57,
+      "gal_b_deg": -22.56,
+      "redshift": 0.32146,
+      "observatory": "LCO",
+      "sdss_id": 72441560,
+      "sdss5_carton": "bhm_gua_bright",
+      "mw_ebv_sfd": 0.0314,
+      "morphology": {
+        "ls_dr10_type": "REX",
+        "ls_dr10_shape_r_arcsec": 0.243,
+        "g_minus_z_centroid_offset_arcsec": 0.0252,
+        "wise_6p5_neighbor_peak_ratio": 0.029,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 1.76,
+        "k_blue_dered": -6.0,
+        "fwhm_ha_broad_kms": 4801.4,
+        "ew_ha_broad_A": 374.6,
+        "dbic_broad_ha": 1026.9,
+        "balmer_decrement_intrinsic": 8.1,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -1.7,
+        "ha_absorption_v_kms": -0.5,
+        "fwhm_oiii_5007_kms": 414.4,
+        "log_oiii_hb": 1.01,
+        "log_nii_ha": -0.79,
+        "nev_3426_snr": 1.2
+      },
+      "sed_fit": {
+        "T_bb_K": 2828.9,
+        "lam_peak_flam_um": 1.024,
+        "logL_bb_erg_s": 44.301,
+        "dbic_lrd_vs_red_qso": 39.8,
+        "dbic_lrd_vs_single_pl": 52.8
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.23,
+        "log_Lx_over_Lbb_uplim": -1.07,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 2
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1_LCO_72441560.png"
+    },
+    {
+      "name": "SDSSV J034003.40-483757.7",
+      "internal_id": "EUCL_LCO_93007475",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 55.014184,
+      "dec_deg": -48.632708,
+      "gal_l_deg": 258.0,
+      "gal_b_deg": -51.1,
+      "redshift": 0.13698,
+      "observatory": "LCO",
+      "sdss_id": 93007475,
+      "sdss5_carton": "bhm_gua_dark_d3",
+      "mw_ebv_sfd": 0.0106,
+      "morphology": {
+        "ls_dr10_type": "REX",
+        "ls_dr10_shape_r_arcsec": 0.476,
+        "g_minus_z_centroid_offset_arcsec": 0.0257,
+        "wise_6p5_neighbor_peak_ratio": 0.043,
+        "euclid_dr1_object_id": "-550141652486326912",
+        "euclid_vis_ab": 18.43,
+        "euclid_h_ab": 17.23
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.11,
+        "k_blue_dered": 4.0,
+        "fwhm_ha_broad_kms": 1824.9,
+        "ew_ha_broad_A": 69.5,
+        "dbic_broad_ha": 651.8,
+        "balmer_decrement_intrinsic": 39.8,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": 48.9,
+        "ha_absorption_v_kms": 330.3,
+        "fwhm_oiii_5007_kms": 241.4,
+        "log_oiii_hb": 0.77,
+        "log_nii_ha": -0.17,
+        "nev_3426_snr": -1.3
+      },
+      "sed_fit": {
+        "T_bb_K": 4295.4,
+        "lam_peak_flam_um": 0.675,
+        "logL_bb_erg_s": 43.708,
+        "dbic_lrd_vs_red_qso": 54.0,
+        "dbic_lrd_vs_single_pl": 518.9
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 42.4,
+        "log_Lx_over_Lbb_uplim": -1.31,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": -1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_EUCL_LCO_93007475.png"
+    },
+    {
+      "name": "SDSSV J030409.04-445559.6",
+      "internal_id": "B1_LCO_92425659",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 46.037659,
+      "dec_deg": -44.93323,
+      "gal_l_deg": 255.7,
+      "gal_b_deg": -58.15,
+      "redshift": 0.2376,
+      "observatory": "LCO",
+      "sdss_id": 92425659,
+      "sdss5_carton": "bhm_gua_dark_d3",
+      "mw_ebv_sfd": 0.0192,
+      "morphology": {
+        "ls_dr10_type": "REX",
+        "ls_dr10_shape_r_arcsec": 0.2339801,
+        "g_minus_z_centroid_offset_arcsec": 0.0051,
+        "wise_6p5_neighbor_peak_ratio": 0.272,
+        "euclid_dr1_object_id": "-460376074449332352",
+        "euclid_vis_ab": 20.29,
+        "euclid_h_ab": 19.25
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.79,
+        "k_blue_dered": 1.92,
+        "fwhm_ha_broad_kms": 1627.1,
+        "ew_ha_broad_A": 69.0,
+        "dbic_broad_ha": 101.4,
+        "balmer_decrement_intrinsic": 6.0,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -11.2,
+        "ha_absorption_v_kms": 22.5,
+        "fwhm_oiii_5007_kms": 284.5,
+        "log_oiii_hb": 1.5,
+        "log_nii_ha": -0.67,
+        "nev_3426_snr": 3.2
+      },
+      "sed_fit": {
+        "T_bb_K": 4963.0,
+        "lam_peak_flam_um": 0.584,
+        "logL_bb_erg_s": 43.435,
+        "dbic_lrd_vs_red_qso": 28.3,
+        "dbic_lrd_vs_single_pl": 160.7
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 42.93,
+        "log_Lx_over_Lbb_uplim": -0.51,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": -1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1_LCO_92425659.png"
+    },
+    {
+      "name": "SDSSV J162443.38+425828.0",
+      "internal_id": "B1_APO_60959295",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 246.180768,
+      "dec_deg": 42.974436,
+      "gal_l_deg": 67.7,
+      "gal_b_deg": 44.41,
+      "redshift": 0.26248,
+      "observatory": "APO",
+      "sdss_id": 60959295,
+      "sdss5_carton": "bhm_gua_dark",
+      "mw_ebv_sfd": 0.009,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.0227,
+        "wise_6p5_neighbor_peak_ratio": 0.112,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.33,
+        "k_blue_dered": 4.0,
+        "fwhm_ha_broad_kms": 1902.7,
+        "ew_ha_broad_A": 44.0,
+        "dbic_broad_ha": 42.7,
+        "balmer_decrement_intrinsic": 8.0,
+        "balmer_decrement_is_lower_limit": true,
+        "ha_absorption_dbic": -11.7,
+        "ha_absorption_v_kms": -68.2,
+        "fwhm_oiii_5007_kms": 391.5,
+        "log_oiii_hb": 0.75,
+        "log_nii_ha": -0.56,
+        "nev_3426_snr": -1.3
+      },
+      "sed_fit": {
+        "T_bb_K": 4114.5,
+        "lam_peak_flam_um": 0.704,
+        "logL_bb_erg_s": 43.737,
+        "dbic_lrd_vs_red_qso": 4.8,
+        "dbic_lrd_vs_single_pl": 282.4
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.63,
+        "log_Lx_over_Lbb_uplim": -0.11,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 0
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1_APO_60959295.png"
+    },
+    {
+      "name": "SDSSV J032704.56-470055.8",
+      "internal_id": "EUCL_LCO_93082754",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 51.76898,
+      "dec_deg": -47.015504,
+      "gal_l_deg": 256.63,
+      "gal_b_deg": -53.68,
+      "redshift": 0.33023,
+      "observatory": "LCO",
+      "sdss_id": 93082754,
+      "sdss5_carton": "bhm_gua_dark_d3",
+      "mw_ebv_sfd": 0.0139,
+      "morphology": {
+        "ls_dr10_type": "SER",
+        "ls_dr10_shape_r_arcsec": 0.478,
+        "g_minus_z_centroid_offset_arcsec": 0.0227,
+        "wise_6p5_neighbor_peak_ratio": 0.043,
+        "euclid_dr1_object_id": "-517690047470155264",
+        "euclid_vis_ab": 19.61,
+        "euclid_h_ab": 18.2
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.24,
+        "k_blue_dered": 2.91,
+        "fwhm_ha_broad_kms": 2338.2,
+        "ew_ha_broad_A": 107.6,
+        "dbic_broad_ha": 211.6,
+        "balmer_decrement_intrinsic": 11.0,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -12.8,
+        "ha_absorption_v_kms": 29.8,
+        "fwhm_oiii_5007_kms": 720.0,
+        "log_oiii_hb": 0.46,
+        "log_nii_ha": -0.21,
+        "nev_3426_snr": 0.0
+      },
+      "sed_fit": {
+        "T_bb_K": 4905.3,
+        "lam_peak_flam_um": 0.591,
+        "logL_bb_erg_s": 44.091,
+        "dbic_lrd_vs_red_qso": 22.5,
+        "dbic_lrd_vs_single_pl": 353.3
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.26,
+        "log_Lx_over_Lbb_uplim": -0.83,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": -1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_EUCL_LCO_93082754.png"
+    },
+    {
+      "name": "SDSSV J041159.57-071442.2",
+      "internal_id": "B1_APO_75702188",
+      "tier": "Tier 1A (Spectroscopically Confirmed X-ray-Quiet Low-z LRD Analog)",
+      "ra_deg": 62.998219,
+      "dec_deg": -7.245068,
+      "gal_l_deg": 199.8,
+      "gal_b_deg": -38.56,
+      "redshift": 0.20371,
+      "observatory": "APO",
+      "sdss_id": 75702188,
+      "sdss5_carton": "bhm_gua_bright",
+      "mw_ebv_sfd": 0.0962,
+      "morphology": {
+        "ls_dr10_type": "SER",
+        "ls_dr10_shape_r_arcsec": 0.71,
+        "g_minus_z_centroid_offset_arcsec": 0.0647,
+        "wise_6p5_neighbor_peak_ratio": 0.065,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.93,
+        "k_blue_dered": 3.27,
+        "fwhm_ha_broad_kms": 4236.8,
+        "ew_ha_broad_A": 82.4,
+        "dbic_broad_ha": 297.1,
+        "balmer_decrement_intrinsic": 6.2,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -15.9,
+        "ha_absorption_v_kms": 254.8,
+        "fwhm_oiii_5007_kms": 276.0,
+        "log_oiii_hb": 1.69,
+        "log_nii_ha": -0.25,
+        "nev_3426_snr": -0.9
+      },
+      "sed_fit": {
+        "T_bb_K": 4469.4,
+        "lam_peak_flam_um": 0.648,
+        "logL_bb_erg_s": 43.968,
+        "dbic_lrd_vs_red_qso": 111.6,
+        "dbic_lrd_vs_single_pl": 371.9
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 42.78,
+        "log_Lx_over_Lbb_uplim": -1.19,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": 1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1_APO_75702188.png"
+    }
+  ],
+  "new_lrds_tier1b_spiders_faint": [
+    {
+      "name": "SDSSV J062707.04-582612.8",
+      "internal_id": "B1E_LCO_98368384",
+      "tier": "Tier 1B (Spectroscopically Confirmed LRD-like / Faint Stacked-eROSITA SPIDERS Carton)",
+      "ra_deg": 96.779338,
+      "dec_deg": -58.436878,
+      "gal_l_deg": 267.56,
+      "gal_b_deg": -25.97,
+      "redshift": 0.42709,
+      "observatory": "LCO",
+      "sdss_id": 98368384,
+      "sdss5_carton": "nan",
+      "mw_ebv_sfd": 0.0791,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.0305,
+        "wise_6p5_neighbor_peak_ratio": 0.063,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 2.66,
+        "k_blue_dered": 1.48,
+        "fwhm_ha_broad_kms": 2996.1,
+        "ew_ha_broad_A": 225.0,
+        "dbic_broad_ha": 142.6,
+        "balmer_decrement_intrinsic": 8.7,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -12.1,
+        "ha_absorption_v_kms": -92.4,
+        "fwhm_oiii_5007_kms": 237.8,
+        "log_oiii_hb": 1.03,
+        "log_nii_ha": -0.65,
+        "nev_3426_snr": 4.3
+      },
+      "sed_fit": {
+        "T_bb_K": 3705.1,
+        "lam_peak_flam_um": 0.782,
+        "logL_bb_erg_s": 44.049,
+        "dbic_lrd_vs_red_qso": 52.1,
+        "dbic_lrd_vs_single_pl": 164.7
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.52,
+        "log_Lx_over_Lbb_uplim": -0.53,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": -1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1E_LCO_98368384.png"
+    },
+    {
+      "name": "SDSSV J021806.01-404901.3",
+      "internal_id": "B1_LCO_93777562",
+      "tier": "Tier 1B (Spectroscopically Confirmed LRD-like / Faint Stacked-eROSITA SPIDERS Carton)",
+      "ra_deg": 34.525044,
+      "dec_deg": -40.817024,
+      "gal_l_deg": 255.98,
+      "gal_b_deg": -67.52,
+      "redshift": 0.47317,
+      "observatory": "LCO",
+      "sdss_id": 93777562,
+      "sdss5_carton": "bhm_spiders_agn_lsdr10_d3",
+      "mw_ebv_sfd": 0.0135,
+      "morphology": {
+        "ls_dr10_type": "PSF",
+        "ls_dr10_shape_r_arcsec": 0.0,
+        "g_minus_z_centroid_offset_arcsec": 0.0379,
+        "wise_6p5_neighbor_peak_ratio": 0.112,
+        "euclid_dr1_object_id": null,
+        "euclid_vis_ab": null,
+        "euclid_h_ab": null
+      },
+      "spectroscopy": {
+        "k_opt_dered_4200_6400": 0.33,
+        "k_blue_dered": -2.16,
+        "fwhm_ha_broad_kms": 3179.6,
+        "ew_ha_broad_A": 170.2,
+        "dbic_broad_ha": 28.5,
+        "balmer_decrement_intrinsic": 6.0,
+        "balmer_decrement_is_lower_limit": false,
+        "ha_absorption_dbic": -14.6,
+        "ha_absorption_v_kms": -214.3,
+        "fwhm_oiii_5007_kms": 292.1,
+        "log_oiii_hb": 1.01,
+        "log_nii_ha": -13.95,
+        "nev_3426_snr": 2.1
+      },
+      "sed_fit": {
+        "T_bb_K": 3054.8,
+        "lam_peak_flam_um": 0.949,
+        "logL_bb_erg_s": 43.973,
+        "dbic_lrd_vs_red_qso": 12.6,
+        "dbic_lrd_vs_single_pl": 22.9
+      },
+      "xray_and_variability": {
+        "public_xray_matches": "NONE",
+        "log_Lx_uplim_erg_s": 43.62,
+        "log_Lx_over_Lbb_uplim": -0.35,
+        "radio_matches": "NONE",
+        "ztf_alerce_alerts": -1
+      },
+      "novelty": {
+        "simbad": "nan",
+        "ned": "nan",
+        "in_lin25_lin26_ding26_park26": false,
+        "in_assef18": false,
+        "in_secrest15": false
+      },
+      "figure": "figures/candidate_B1_LCO_93777562.png"
+    }
+  ],
+  "track_a_euclid_tier2_candidates": [
+    {
+      "name": "EUCL J043220.84-320040.8",
+      "ra_deg": 68.086836,
+      "dec_deg": -32.011324,
+      "spe_z_nisp": 1.705,
+      "point_like_prob": 0.891,
+      "vis_minus_y": 0.62,
+      "y_minus_h": 1.03,
+      "mag_h_ab": 20.92,
+      "allwise_w1": 17.19,
+      "allwise_w1_w2": 1.01,
+      "erass1": "NONE",
+      "simbad": "nan",
+      "tier": "Tier 2 (Photometric + NISP template redshift, awaiting optical/NIR slit spectrum)"
+    },
+    {
+      "name": "EUCL J032931.53-403011.6",
+      "ra_deg": 52.381361,
+      "dec_deg": -40.503213,
+      "spe_z_nisp": 1.56,
+      "point_like_prob": 0.819,
+      "vis_minus_y": 0.54,
+      "y_minus_h": 1.01,
+      "mag_h_ab": 21.32,
+      "allwise_w1": 17.489,
+      "allwise_w1_w2": 0.48,
+      "erass1": "NONE",
+      "simbad": "nan",
+      "tier": "Tier 2 (Photometric + NISP template redshift, awaiting optical/NIR slit spectrum)"
+    },
+    {
+      "name": "EUCL J040437.26-521008.6",
+      "ra_deg": 61.15524,
+      "dec_deg": -52.169057,
+      "spe_z_nisp": 1.63,
+      "point_like_prob": 0.811,
+      "vis_minus_y": 0.74,
+      "y_minus_h": 1.0,
+      "mag_h_ab": 21.15,
+      "allwise_w1": 17.165,
+      "allwise_w1_w2": 0.83,
+      "erass1": "NONE",
+      "simbad": "nan",
+      "tier": "Tier 2 (Photometric + NISP template redshift, awaiting optical/NIR slit spectrum)"
+    }
+  ],
+  "rejected_impostors_examples": [
+    {
+      "cid": "B3_7257_56658_97",
+      "ra": 87.4933,
+      "dec": -0.4357,
+      "z": 0.121,
+      "reason": "Milky Way Orion foreground dust E(B-V)=0.765; dereddened k_opt=-0.82, Ha/Hb=4.7"
+    },
+    {
+      "cid": "B1_APO_76231334",
+      "ra": 62.7054,
+      "dec": 5.3891,
+      "z": 0.361,
+      "reason": "Milky Way dust E(B-V)=0.393; dereddened k_opt=-0.98, Ha/Hb=5.4"
+    },
+    {
+      "cid": "B1E_APO_76179736",
+      "ra": 57.8049,
+      "dec": 2.1049,
+      "z": 0.3135,
+      "reason": "Milky Way dust E(B-V)=0.307; dereddened k_opt=-0.38, Ha/Hb=5.6"
+    },
+    {
+      "cid": "B3_6369_56217_878",
+      "ra": 36.4267,
+      "dec": -3.3404,
+      "z": 0.1693,
+      "reason": "X-ray bright 4XMM-DR13 detection (4XMM J022542.4-032025)"
+    },
+    {
+      "cid": "B1_LCO_110706469",
+      "ra": 314.6873,
+      "dec": -50.9293,
+      "z": 0.2291,
+      "reason": "ROSAT 1RXS X-ray source (1RXS J205845.3-505541) & blue dereddened continuum k_opt=-0.29"
+    },
+    {
+      "cid": "B1_LCO_78846393",
+      "ra": 201.8833,
+      "dec": -5.5668,
+      "z": 0.3265,
+      "reason": "Reddened QSO + Hot Dust Torus preferred over LRD BB (dBIC=-57.3)"
+    },
+    {
+      "cid": "B1_LCO_100564591",
+      "ra": 147.5757,
+      "dec": -19.8297,
+      "z": 0.406,
+      "reason": "Reddened QSO + Hot Dust Torus preferred over LRD BB (dBIC=-12.5)"
+    }
+  ]
+}
