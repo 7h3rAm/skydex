@@ -3698,6 +3698,8 @@ known_check:
     - "SIMBAD 30 arcsec: 0; VSX 120 arcsec: nearest unrelated stars at 53 and 79 arcsec; ASAS-SN 30 arcsec: 0"
     - "arXiv, OpenAlex, Zenodo by Gaia, TIC, 2MASS and UCAC4 ids: 0"
     - "ExoFOP-TESS: no TOI, CTOI, files or notes"
+    - "Scripted rerun 2026-12-18 (exact-phrase queries, service errors logged apart from empty results): arXiv, OpenAlex and Zenodo return 0 for 'Gaia DR3 <id>', 'TIC <id>' and '2MASS J<id>' of both stars; ExoFOP TIC 408324194 and TIC 408322679 return 0 TOIs, CTOIs, imaging, spectroscopy, time series and files; no lookup errored"
+    - "Rerun positive controls: ASASSN-V J185005.56+172107.3 comes back known in VSX, ASAS-SN, ATLAS and Gaia DR3 and DR4 variability; arXiv 'TIC 172900988' 5, OpenAlex 50, Zenodo 'KIC 8462852' 33; ExoFOP TIC 172900988 354 rows"
     - "Skydex index and repository: no match"
     - "ALeRCE broker: alert objects ZTF18abdettw (A) and ZTF18abnykwi (B) carry only machine-learning class probabilities with no period; their top classes disagree (A: Periodic-Other, YSO, CV/Nova, RSCVn; B: Periodic-Other, RSCVn, EA at 0.25)"
   result: "No period or classification in any source on 2026-12-18 beyond ALeRCE machine-learning probabilities; each lookup path returned a known object as a positive control."
