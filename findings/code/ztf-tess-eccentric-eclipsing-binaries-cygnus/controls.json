@@ -1,0 +1,220 @@
+{
+ "dates_utc": {
+  "detected": "2026-12-15",
+  "controls_and_known_check": "2026-12-18"
+ },
+ "blind_known_ea_recovery": {
+  "what": "Same scan + period search, run blind on 10 VSX EA stars (P 2-40 d, 14-17.5 mag) inside already scanned ZTF fields; hit = P, 2P or P/2 within 0.5% at rank 1",
+  "flagged_by_scan": "8/10",
+  "period_recovered_rank1": "4/10",
+  "rows": [
+   {
+    "name": "ZTF J044343.05+334432.6",
+    "P_vsx": 2.13582,
+    "flagged": true,
+    "top_peak": 38.43731,
+    "result": "miss"
+   },
+   {
+    "name": "ZTF J054349.05+142123.5",
+    "P_vsx": 2.6757148,
+    "flagged": true,
+    "top_peak": 2.67512,
+    "result": "P"
+   },
+   {
+    "name": "ASASSN-V J064302.92+215444.1",
+    "P_vsx": 3.0184,
+    "flagged": true,
+    "top_peak": 1.50955,
+    "result": "P/2"
+   },
+   {
+    "name": "ASASSN-V J185005.56+172107.3",
+    "P_vsx": 3.2373,
+    "flagged": true,
+    "top_peak": 3.2372,
+    "result": "P"
+   },
+   {
+    "name": "KID 05181455",
+    "P_vsx": 5.579609,
+    "flagged": false,
+    "top_peak": 0.5,
+    "result": "miss"
+   },
+   {
+    "name": "KID 03128793",
+    "P_vsx": 24.67426,
+    "flagged": true,
+    "top_peak": 32.91281,
+    "result": "miss"
+   },
+   {
+    "name": "ZTF J193730.84+375536.0",
+    "P_vsx": 8.2866252,
+    "flagged": true,
+    "top_peak": 24.85948,
+    "result": "miss"
+   },
+   {
+    "name": "KID 03130300",
+    "P_vsx": 5.768022,
+    "flagged": false,
+    "top_peak": 0.50001,
+    "result": "miss"
+   },
+   {
+    "name": "ZTF J193815.36+375147.0",
+    "P_vsx": 2.2535749,
+    "flagged": true,
+    "top_peak": 29.29731,
+    "result": "miss"
+   },
+   {
+    "name": "ZTF J194919.46+091741.8",
+    "P_vsx": 2.6799708,
+    "flagged": true,
+    "top_peak": 2.68025,
+    "result": "P"
+   }
+  ],
+  "lesson": "Misses peak at spurious 25-38 d periods: one well-sampled eclipse night scores at many trial periods. A long period from this search alone is not trusted; both periods here rest on the two-dip ephemeris fit and on TESS windows predicted from ZTF."
+ },
+ "night_shuffle_null": {
+  "what": "Whole ZTF nights moved to other nights' dates (keeps in-night clustering, destroys periodicity); top search score per draw vs the real top score",
+  "A_1858992451384838016": {
+   "real_top": [
+    35.3688,
+    76.0
+   ],
+   "null_scores": [
+    11.0,
+    11.0,
+    15.0,
+    14.0,
+    13.0,
+    16.0,
+    15.0,
+    13.0,
+    16.0,
+    16.0,
+    13.0,
+    13.0,
+    13.0,
+    13.0,
+    14.0,
+    14.0,
+    12.0,
+    13.0,
+    14.0,
+    12.0
+   ],
+   "n": 20,
+   "seeds": "1000-1019",
+   "null_max": 16.0,
+   "null_median": 13.0,
+   "n_ge_real": 0,
+   "result": "PASS"
+  },
+  "B_1858941392812326784": {
+   "real_top": [
+    17.83772,
+    39.0
+   ],
+   "null_scores": [
+    9.0,
+    11.0,
+    12.0,
+    13.0,
+    12.0,
+    10.0,
+    13.0,
+    12.0,
+    9.0,
+    10.0,
+    14.0,
+    11.0,
+    14.0,
+    12.0,
+    12.0,
+    12.0,
+    11.0,
+    10.0,
+    14.0,
+    10.0
+   ],
+   "n": 20,
+   "seeds": "1000-1019",
+   "null_max": 14.0,
+   "null_median": 12.0,
+   "n_ge_real": 0,
+   "result": "PASS",
+   "note": "real 2P peak (35.67572, 38) also exceeds every null draw"
+  }
+ },
+ "tess_ephemeris_test": {
+  "what": "TESS FFI sectors 14, 15, 41, 55 and 82 (not used for discovery); windows predicted from the ZTF ephemeris; hit = depth SNR > 5; output of tess_check.py",
+  "edge_mask": "bins within 0.3 d of a segment edge and segments < 1.5 d dropped; added after inspecting the first run (comparison stars swing 8-10 sigma there)",
+  "A": {
+   "ztf_ephemeris": "6/6",
+   "P+1%": "0/5",
+   "P/2": "3/5",
+   "2P": "2/2 (2P windows are a subset of the P windows)",
+   "random_2000_all_hit": 0,
+   "blind_dips": 7,
+   "blind_dips_off_ephemeris": 1,
+   "off_note": "BTJD 2823.844, depth 3.5%, 0.42 d before the s55 segment end; target +1.5 sigma vs +0.8 to +1.1 sigma in 3 comparison stars: edge systematic"
+  },
+  "B": {
+   "ztf_ephemeris": "11/11",
+   "P+1%": "0/11",
+   "P/2": "7/13",
+   "2P": "5/5 (subset of P windows)",
+   "random_2000_all_hit": 0,
+   "blind_dips": 12,
+   "blind_dips_off_ephemeris": 0
+  },
+  "without_edge_mask": {
+   "A": "6/7 windows, 5 OFF dips",
+   "B": "12/12 windows, 1 OFF dip; every OFF dip at a segment start or in a short scattered-light segment"
+  },
+  "shared_primary": "Both stars dip 9-10 sigma at BTJD 2817.886 while comparison stars stay within 2.4 sigma; the ephemerides coincide by chance there (cycle 21 of A, cycle 43 of B)"
+ },
+ "known_check": {
+  "catalogues_5arcsec": {
+   "VSX": 0,
+   "ASAS-SN catv2021": 0,
+   "ATLAS (Heinze 2018)": 0,
+   "Gaia DR3 vari": 0,
+   "Gaia DR4 vari_summary": 0,
+   "ZTF Chen 2020": 0,
+   "TESS Fetherolf 2023": 0,
+   "TESS EBs Prsa 2022": 0,
+   "SIMBAD": 0
+  },
+  "wider": {
+   "SIMBAD 30 arcsec": "0 for both",
+   "VSX 120 arcsec": "nearest A 53 arcsec (ROT), B 79 arcsec (S), both other Gaia stars",
+   "ASAS-SN 30 arcsec": "0 for both"
+  },
+  "literature": "arXiv, OpenAlex (full text and search) and Zenodo: 0 hits for the Gaia DR3 id, TIC id (with and without space), 2MASS and UCAC4 names of both stars",
+  "exofop": "both TICs resolve; no TOI, no CTOI, 0 files, 0 notes, 0 observations",
+  "skydex": "no match in the Skydex llms.txt index or a clone of macrogrants/skydex (commits c8652af6 and ee171da0, 2026-12-18) by id, name or coordinates",
+  "positive_controls": "Gaia BH1 id: OpenAlex 17, Zenodo 1; ExoFOP TIC 25155310 returns TOI 114.01; arXiv 'TIC 172900988' returns 5; VSX cone at V1500 Cyg returns it",
+  "alerce": {
+   "date": "2026-12-18",
+   "A": {
+    "oid": "ZTF18abdettw",
+    "ndet": 83,
+    "rank1_classes": "lc_classifier Periodic-Other 0.55, stochastic YSO 0.86, ATAT CV/Nova 0.94, ATAT 0.3.6 RSCVn 0.50"
+   },
+   "B": {
+    "oid": "ZTF18abnykwi",
+    "ndet": 24,
+    "rank1_classes": "lc_classifier Periodic-Other 0.56, ATAT 1.0.0 EA 0.25, BHRF 2.0.0 EA 0.13, ATAT 0.3.6 RSCVn 0.38"
+   },
+   "note": "broker probabilities only, no period, classifiers disagree; not a prior report but disclosed"
+  }
+ }
+}
