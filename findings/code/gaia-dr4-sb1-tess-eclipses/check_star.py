@@ -3,7 +3,8 @@
   python3 check_star.py --cache DIR [--catalog out/catalog.csv] [--out check_star.json]
 1. Period search (box least squares, 0.5 to 30 d) on the TESS QLP light curve.
 2. Difference image per sector: where the flux is lost during the primary eclipse.
-3. Gaia DR3 sources within 45 arcsec.
+3. Gaia DR3 sources within 45 arcsec and bright ones (G<13) within 60 arcsec;
+   DR4 G and RUWE for the star and every DR3 source in the 45 arcsec list.
 Needs numpy and astropy. Run from the folder that holds sb1_eclipses.py.
 """
 
@@ -94,6 +95,9 @@ def main():
         "FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec), CIRCLE(%f,%f,0.0125)) ORDER BY sep"
     ) % (RA, DEC, RA, DEC)
     out["gaia_within_45arcsec"] = tap(q)
+    out["gaia_bright_within_60arcsec"] = tap(q.replace("0.0125))", "%f)) AND phot_g_mean_mag<13" % (60 / 3600)))
+    ids = ",".join(r["source_id"] for r in out["gaia_within_45arcsec"])
+    out["gaia_dr4_same_ids"] = tap(f"SELECT source_id, phot_g_mean_mag, ruwe FROM gaiadr4.gaia_source WHERE source_id IN ({ids})")
     text = json.dumps(out, indent=2, default=str)
     a.out.write_text(text + "\n")
     print(text)

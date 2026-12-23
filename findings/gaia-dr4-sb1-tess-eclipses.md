@@ -31,7 +31,7 @@ summary_rows:
   - label: TESS-only period
     value: "5.751175 d"
     dim: "DR4 spectroscopic period 5.751259 +/- 0.000095 d"
-  - label: Eclipse signal position
+  - label: Primary eclipse signal position
     value: "1.4 to 3.0 arcsec from the star"
     dim: "TESS difference images; pixels are 21 arcsec"
   - label: DR4 eclipsing-binary solution
@@ -42,7 +42,7 @@ reproduce:
   data_inputs:
     - "Gaia DR3 gaia_source; Gaia DR4 gaia_source, nss_two_body_orbit, vari_classifier_result, vari_eclipsing_binary (ESA TAP)"
     - "TESS QLP light curves (MAST HLSP), TESScut sector list and pixel cutouts"
-    - "Gaia DR3 gaia_source sources within 45 arcsec (ESA TAP)"
+    - "Gaia DR3 gaia_source within 45 arcsec (bright stars within 60 arcsec) and Gaia DR4 G and RUWE for those sources (ESA TAP)"
   files:
     - path: findings/code/gaia-dr4-sb1-tess-eclipses/sb1_eclipses.py
       label: Orbit query, light-curve fold, timing test, event count, width cut and random-phase control
@@ -59,7 +59,7 @@ reproduce:
     - path: findings/code/gaia-dr4-sb1-tess-eclipses/catalog.csv
       label: One row per input star with every measured value and the accepted flag
     - path: findings/code/gaia-dr4-sb1-tess-eclipses/prior_art.csv
-      label: Which earlier source lists each passing star
+      label: Which earlier source lists each passing star (compiled from catalogue searches, not written by the command)
     - path: findings/code/gaia-dr4-sb1-tess-eclipses/control.json
       label: Counts for the input stars
     - path: findings/code/gaia-dr4-sb1-tess-eclipses/check_star.py
