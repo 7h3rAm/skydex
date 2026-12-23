@@ -81,10 +81,11 @@ known_check:
     - "VizieR: Prsa et al. 2022 and IJspeert et al. 2021 and 2024 TESS EB catalogues, ASAS-SN, ATLAS, Kostov et al. 2025 tables 1-4, Gaia DR3 eclipsing binaries, Kruse et al. 2019 and Barros et al. 2016 K2, Kepler EBs, ZTF"
     - "Eclipses by Appointment (systems.csv), OEJV 2026-0284, Wallner 2026, ASTRA-EXO"
     - "Zenodo DR3 and DR4 eclipse-candidate records (including those of S. Dmitriev), file contents matched by TIC and Gaia id"
-    - "Skydex findings/ on main"
+    - "Skydex findings/ on main and all pull requests"
+    - "arXiv, OpenAlex, Zenodo and ExoFOP exact-identifier searches"
     - "Web search by TIC"
     - "VizieR journal tables (J/*), journal by journal, 10 arcsec; Schanche et al. 2019 SuperWASP false positives (J/MNRAS/488/4905)"
-  result: "None of these lists TIC 48755017 as eclipsing. The other 95 inputs that pass the same cuts are not claimed; each has a firm or tentative listing in at least one of these sources. Gaia DR4 labels this star ECL with a supervised classifier and publishes its SB1 orbit; Gaia DR3 already published an SB1 orbit for it (VizieR I/357, P 5.751 d). Prior work on this star includes the DR3 SB1 orbit, the DR4 SB1 orbit, the DR4 ECL label, two automated TESS variable candidates near the position with no class or period (J/A+A/704/A317) and a TESS compact-companion search with score 0 (J/MNRAS/522/29) and a Zenodo table of synchronized binaries (record 25397634) listing a TESS rotation period of 6.61 d against the 5.75 d orbit. This entry claims none of them."
+  result: "None of these lists TIC 48755017 as eclipsing. The other 95 inputs that pass the same cuts are not claimed; each has a firm or tentative listing in at least one of these sources. Gaia DR4 labels this star ECL with a supervised classifier and publishes its SB1 orbit; Gaia DR3 already published an SB1 orbit for it (VizieR I/357, P 5.751 d). Prior work on this star includes the DR3 SB1 orbit, the DR4 SB1 orbit, the DR4 ECL label, two automated TESS variable candidates near the position with no class or period (J/A+A/704/A317) and a TESS compact-companion search with score 0 (J/MNRAS/522/29) and a Zenodo table of synchronized binaries (record 25397634) listing a TESS rotation period of 6.61 d against the 5.75 d orbit. This entry claims none of them. SIMBAD was unreachable on 2026-12-23 (no response from the CfA mirror, HTTP 404 from Strasbourg), so it has not been checked for this star; the checks listed here stand in for it. ADS full text was not searched."
 reported_to: "not yet"
 ---
 
