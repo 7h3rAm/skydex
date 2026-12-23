@@ -103,6 +103,8 @@ def robustness(tg, g, tk, k, f0, fdot):
           mixed[lab == i] = groups[j]
       hit += fit(t, mixed, f0, fdot)[1] >= obs
     out[f"{name}_blocks"], out[f"{name}_block_shuffle_hits"] = len(groups), int(hit)
+    # a block whose size no other block shares never moves
+    out[f"{name}_epochs_unmovable"] = int(sum(len(groups[i[0]]) for i in by_size.values() if len(i) == 1))
   w = 2 * np.pi * phase(tg, f0, fdot)
   h = np.column_stack([np.ones_like(tg)] + [fn(n * w) for n in (1, 2, 3) for fn in (np.sin, np.cos)])
   rg = g - h @ np.linalg.lstsq(h, g, rcond=None)[0]
@@ -183,12 +185,19 @@ if __name__ == "__main__":
   args.cache.mkdir(parents=True, exist_ok=True)
   target, data = run(args.cache, TARGET)
   target.update(robustness(*data))
+  # unweighted score of the constant frequency that the VVV-only search prefers
+  target["ks_r2_vvv_own_constant"] = round(float(fit(data[2], data[3], 65.28650, 0.0)[1]), 4)
   target.update(residual_peak(data[0], data[1], data[4], data[5]))
   target["neighbours"] = {}
   for virac in (15406644002677, 15406644008414):  # VIRAC2 sources 1.7 and 1.9 arcsec away
     tn, m = vvv_series(args.cache, virac, TARGET[3], TARGET[4])
     amp, r2, _ = fit(tn, m, data[4], data[5])
     target["neighbours"][str(virac)] = {"n_ks": len(m), "semi_amp": round(amp, 4), "r2": round(r2, 4)}
+  target["gaia_neighbours"] = {}
+  for sid in (5934791277164092160, 5934791272816446720):  # 3.4 and 7.3 arcsec away
+    tn, m = gaia_series(args.cache, sid)
+    amp, r2, _ = fit(tn, m, data[4], data[5])
+    target["gaia_neighbours"][str(sid)] = {"n_g": len(m), "semi_amp": round(amp, 4), "r2": round(r2, 4)}
   control, cdata = run(args.cache, CONTROL)
   control.update(residual_peak(cdata[0], cdata[1], cdata[4], cdata[5]))
   args.out.write_text(json.dumps({"target": target, "control": control}, indent=1) + "\n")
