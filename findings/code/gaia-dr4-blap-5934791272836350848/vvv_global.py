@@ -52,7 +52,8 @@ for r, (fb, pb) in enumerate(best, 1):
   print(f"rank {r}: {fb:.4f} d^-1 power {pb:.4f}")
 rng = np.random.default_rng(7)
 fs = np.arange(1, 100, 5e-5)
-p0 = power(LombScargle(t, y, e), fs[abs(fs - F0) < 0.02]).max()
+# Same chunked pass as the shuffles: the fast method depends on the grid it is given.
+p0 = power(LombScargle(t, y, e), fs)[abs(fs - F0) < 0.02].max()
 print(f"peak power within 0.02 d^-1 of {F0} on the FAP grid {p0:.4f}")
 hit = 0
 for j in range(nsh):

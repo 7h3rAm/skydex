@@ -187,8 +187,11 @@ if __name__ == "__main__":
     d.mkdir(parents=True, exist_ok=True)
   target, data = run(args.cache, TARGET)
   target.update(robustness(*data))
-  # unweighted score of the constant frequency that the VVV-only search prefers
-  target["ks_r2_vvv_own_constant"] = round(float(fit(data[2], data[3], 65.28650, 0.0)[1]), 4)
+  # Best unweighted constant frequency near the Gaia value, the fair baseline for the drift fit.
+  grid = np.arange(65.237, 65.337, 2e-5)
+  r2 = [fit(data[2], data[3], f, 0.0)[1] for f in grid]
+  target["ks_best_constant_f"] = round(float(grid[int(np.argmax(r2))]), 5)
+  target["ks_r2_vvv_own_constant"] = round(float(max(r2)), 4)
   target.update(residual_peak(data[0], data[1], data[4], data[5]))
   target["neighbours"] = {}
   for virac in (15406644002677, 15406644008414):  # VIRAC2 sources 1.7 and 1.9 arcsec away
