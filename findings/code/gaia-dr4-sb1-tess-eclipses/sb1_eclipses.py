@@ -8,7 +8,7 @@ TESS QLP light curve, fold at the DR4 period, take the two deepest dips and requ
 their spacing and their absolute phases agree with the conjunctions of the DR4 orbit.
 Each dip is then counted event by event. The control shifts the orbit in phase and repeats
 the phase test: chance_phase is the fraction of all shifts that still pass, computed exactly,
-the probability that dips unrelated to the orbit's timing would be accepted.
+the fraction of random orbit phases that pass, given the observed dip spacing.
 
 A star is accepted when Gaia DR4 classes it ECL with no eclipsing-binary solution, both dips
 match the orbit and show in two or more events, chance_phase is below 0.5, both dips are

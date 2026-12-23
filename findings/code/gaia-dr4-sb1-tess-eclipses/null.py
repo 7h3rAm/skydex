@@ -2,7 +2,8 @@
 
 A random orbit phase keeps the dip spacing, so a star passes by accident only if it already
 passes every cut but timing (DR4 class, depth, spacing, events, width) and the shifted phases land in tolerance, which
-happens with probability chance_phase. Summed over every parent star.
+happens for a fraction chance_phase of random orbit phases, given the observed dip spacing.
+Summed over every parent star.
 """
 
 import csv
