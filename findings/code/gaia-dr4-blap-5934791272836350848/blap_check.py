@@ -2,7 +2,8 @@
 
 Usage: python blap_check.py --cache DIR --out results.json --figure fold.png
 Downloads Gaia DataLink EPOCH_PHOTOMETRY_CCD and VIRAC2 epochs (ESO TAP) into DIR.
-The control star (a catalogued BLAP, VSX) runs through the same steps as the target.
+The control star (a catalogued BLAP, VSX) gets the same ephemeris fit, scoring and value shuffles; the block
+shuffle, random-frequency and neighbour tests run on the target only.
 """
 
 import argparse
@@ -182,7 +183,8 @@ if __name__ == "__main__":
   ap.add_argument("--out", type=Path, required=True)
   ap.add_argument("--figure", type=Path, required=True)
   args = ap.parse_args()
-  args.cache.mkdir(parents=True, exist_ok=True)
+  for d in (args.cache, args.out.parent, args.figure.parent):
+    d.mkdir(parents=True, exist_ok=True)
   target, data = run(args.cache, TARGET)
   target.update(robustness(*data))
   # unweighted score of the constant frequency that the VVV-only search prefers

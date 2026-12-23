@@ -1,12 +1,12 @@
 """Fine-grid and look-elsewhere test of the VVV Ks period of a DR4 BLAP lead.
 
-Usage: python -I vvv_global.py DIR SOURCEID RA DEC [N_SHUFFLE]
+Usage: python vvv_global.py DIR SOURCEID RA DEC [N_SHUFFLE]
 Times are barycentric (TDB plus light-travel time from Paranal), as in blap_check.py.
-Same epochs and weights as vvv_fold.py (Ks, phot_flag 0, no ambiguous match).
+Uses Ks epochs with phot_flag 0 and no ambiguous match, weighted by 1/emag^2.
 Grid step 2e-5 d^-1 (about 15 points per peak width 1/T) for the ranking, and
 5e-5 d^-1 for the FAP, for the observed value and every shuffle alike; each
 shuffle moves a magnitude together with its error; the FAP is the share of shuffles whose global maximum
-over 1-100 d^-1 reaches the observed power at the Gaia frequency.
+over 1-100 d^-1 reaches the observed peak power within 0.02 d^-1 of F0.
 """
 import sys
 
@@ -53,7 +53,7 @@ for r, (fb, pb) in enumerate(best, 1):
 rng = np.random.default_rng(7)
 fs = np.arange(1, 100, 5e-5)
 p0 = power(LombScargle(t, y, e), fs[abs(fs - F0) < 0.02]).max()
-print(f"power at the Gaia frequency on the FAP grid {p0:.4f}")
+print(f"peak power within 0.02 d^-1 of {F0} on the FAP grid {p0:.4f}")
 hit = 0
 for j in range(nsh):
   i = rng.permutation(len(y))
