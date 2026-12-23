@@ -1,23 +1,33 @@
 """Fine-grid and look-elsewhere test of the VVV Ks period of a DR4 BLAP lead.
 
-Usage: python -I vvv_global.py DIR SOURCEID [N_SHUFFLE]
+Usage: python -I vvv_global.py DIR SOURCEID RA DEC [N_SHUFFLE]
+Times are barycentric (TDB plus light-travel time from Paranal), as in blap_check.py.
 Same epochs and weights as vvv_fold.py (Ks, phot_flag 0, no ambiguous match).
 Grid step 2e-5 d^-1 (about 15 points per peak width 1/T) for the ranking, and
-5e-5 d^-1 for each shuffle; the FAP is the share of shuffles whose global maximum
+5e-5 d^-1 for the FAP, for the observed value and every shuffle alike; each
+shuffle moves a magnitude together with its error; the FAP is the share of shuffles whose global maximum
 over 1-100 d^-1 reaches the observed power at the Gaia frequency.
 """
 import sys
 
 import numpy as np
 import pandas as pd
+from astropy import units as u
+from astropy.coordinates import EarthLocation, SkyCoord
+from astropy.time import Time
 from astropy.timeseries import LombScargle
+
+PARANAL = EarthLocation.from_geodetic(-70.4045 * u.deg, -24.6272 * u.deg, 2635 * u.m)
 
 F0 = 65.2870
 d, sid = sys.argv[1], sys.argv[2]
-nsh = int(sys.argv[3]) if len(sys.argv) > 3 else 200
+ra, dec = float(sys.argv[3]), float(sys.argv[4])
+nsh = int(sys.argv[5]) if len(sys.argv) > 5 else 200
 lc = pd.read_csv(f"{d}/lc_{sid}.csv")
 k = lc[(lc["filter"] == "Ks") & (lc.phot_flag == 0) & (lc.ambiguous_match == 0)]
-t, y, e = k.mjdobs.values, k.mag.values - np.median(k.mag.values), k.emag.values
+tm = Time(k.mjdobs.values, format="mjd", scale="utc", location=PARANAL)
+t = (tm.tdb + tm.light_travel_time(SkyCoord(ra * u.deg, dec * u.deg))).jd
+y, e = k.mag.values - np.median(k.mag.values), k.emag.values
 T = t.max() - t.min()
 
 
@@ -42,9 +52,12 @@ for r, (fb, pb) in enumerate(best, 1):
   print(f"rank {r}: {fb:.4f} d^-1 power {pb:.4f}")
 rng = np.random.default_rng(7)
 fs = np.arange(1, 100, 5e-5)
+p0 = power(LombScargle(t, y, e), fs[abs(fs - F0) < 0.02]).max()
+print(f"power at the Gaia frequency on the FAP grid {p0:.4f}")
 hit = 0
 for j in range(nsh):
-  if power(LombScargle(t, rng.permutation(y), e), fs).max() >= p0:
+  i = rng.permutation(len(y))
+  if power(LombScargle(t, y[i], e[i]), fs).max() >= p0:
     hit += 1
   if (j + 1) % 20 == 0:
     print(f"shuffle {j + 1}/{nsh}: {hit} hits", flush=True)

@@ -21,6 +21,7 @@ from astropy import units as u
 from astropy.coordinates import EarthLocation, SkyCoord
 from astropy.io.votable import parse
 from astropy.time import Time
+from astropy.timeseries import LombScargle
 
 GAIA = ("https://gea.esac.esa.int/data-server/data?ID=Gaia+DR4+{}"
         "&RETRIEVAL_TYPE=EPOCH_PHOTOMETRY_CCD&LINKING_PARAMETER=SOURCE_ID")
@@ -77,6 +78,58 @@ def fit(t, y, f0, fdot):
   return float(np.hypot(c[1], c[2])), r2, float(np.arctan2(c[2], c[1]) / (2 * np.pi))
 
 
+def robustness(tg, g, tk, k, f0, fdot):
+  """Tests of the Ks score that keep the clustering and correlated noise of the real data."""
+  rng = np.random.default_rng(11)
+  obs = fit(tk, k, f0, fdot)[1]
+  fr = rng.uniform(5, 100, 200000)
+  fr = fr[np.all([np.abs(fr - f0 - n * 1.0027) > 0.01 for n in range(-4, 5)], axis=0)]
+  r2 = np.array([fit(tk, k, x, fdot)[1] for x in fr])
+  out = {"random_frequencies": len(fr), "random_reaching_ks_r2": int((r2 >= obs).sum()),
+         "random_r2_max": round(float(r2.max()), 4)}
+  order = np.argsort(tk)
+  t, y = tk[order], k[order]
+  for gap, name in ((0.01, "visit"), (0.5, "night")):
+    lab = np.concatenate([[0], np.cumsum(np.diff(t) > gap)])
+    groups = [y[lab == i] for i in range(lab[-1] + 1)]
+    by_size = {}
+    for i, block in enumerate(groups):
+      by_size.setdefault(len(block), []).append(i)
+    hit = 0
+    for _ in range(20000):
+      mixed = np.empty_like(y)
+      for idx in by_size.values():
+        for i, j in zip(idx, rng.permutation(idx)):
+          mixed[lab == i] = groups[j]
+      hit += fit(t, mixed, f0, fdot)[1] >= obs
+    out[f"{name}_blocks"], out[f"{name}_block_shuffle_hits"] = len(groups), int(hit)
+  w = 2 * np.pi * phase(tg, f0, fdot)
+  h = np.column_stack([np.ones_like(tg)] + [fn(n * w) for n in (1, 2, 3) for fn in (np.sin, np.cos)])
+  rg = g - h @ np.linalg.lstsq(h, g, rcond=None)[0]
+  half = fit(tg, rg, f0 / 2, fdot / 2)[0]
+  near = np.array([fit(tg, rg, x, fdot / 2)[0] for x in rng.uniform(25, 40, 40000)])
+  out["gaia_half_freq_amp"] = round(half, 4)
+  out["gaia_random_amp_fraction_above_half_freq"] = round(float((near >= half).mean()), 3)
+  return out
+
+
+def residual_peak(tg, g, f0, fdot):
+  """Strongest Gaia peak within 3% of f0 after removing three harmonics of the ephemeris."""
+  w = 2 * np.pi * phase(tg, f0, fdot)
+  h = np.column_stack([np.ones_like(tg)] + [fn(n * w) for n in (1, 2, 3) for fn in (np.sin, np.cos)])
+  rg = g - h @ np.linalg.lstsq(h, g, rcond=None)[0]
+  ls = LombScargle(tg, rg)
+  f = np.arange(0.97 * f0, 1.03 * f0, 1e-5)
+  p = ls.power(f, method="cython")
+  top = []
+  for i in np.argsort(p)[::-1]:
+    if all(abs(f[i] - x["f"]) > 0.001 for x in top):
+      top.append({"f": round(float(f[i]), 5), "semi_amp": round(fit(tg, rg, f[i], 0.0)[0], 4),
+                  "fap_baluev": float(f"{ls.false_alarm_probability(p[i], minimum_frequency=f[0], maximum_frequency=f[-1]):.2g}")})
+    if len(top) == 2:
+      return {"residual_peaks": top}
+
+
 def run(cache, star):
   sid, virac, f_prior, ra, dec = star
   tg, g = gaia_series(cache, sid)
@@ -129,7 +182,15 @@ if __name__ == "__main__":
   args = ap.parse_args()
   args.cache.mkdir(parents=True, exist_ok=True)
   target, data = run(args.cache, TARGET)
-  control, _ = run(args.cache, CONTROL)
+  target.update(robustness(*data))
+  target.update(residual_peak(data[0], data[1], data[4], data[5]))
+  target["neighbours"] = {}
+  for virac in (15406644002677, 15406644008414):  # VIRAC2 sources 1.7 and 1.9 arcsec away
+    tn, m = vvv_series(args.cache, virac, TARGET[3], TARGET[4])
+    amp, r2, _ = fit(tn, m, data[4], data[5])
+    target["neighbours"][str(virac)] = {"n_ks": len(m), "semi_amp": round(amp, 4), "r2": round(r2, 4)}
+  control, cdata = run(args.cache, CONTROL)
+  control.update(residual_peak(cdata[0], cdata[1], cdata[4], cdata[5]))
   args.out.write_text(json.dumps({"target": target, "control": control}, indent=1) + "\n")
   print(args.out.read_text())
   figure(data, args.figure)

@@ -18,7 +18,40 @@
   "ks_shuffle_r2_max": 0.1484,
   "shuffles": 2000,
   "shuffles_reaching_ks_r2": 0,
-  "phase_ks_minus_g_cycles": 0.09
+  "phase_ks_minus_g_cycles": 0.09,
+  "random_frequencies": 199607,
+  "random_reaching_ks_r2": 0,
+  "random_r2_max": 0.2455,
+  "visit_blocks": 62,
+  "visit_block_shuffle_hits": 0,
+  "night_blocks": 47,
+  "night_block_shuffle_hits": 0,
+  "gaia_half_freq_amp": 0.0075,
+  "gaia_random_amp_fraction_above_half_freq": 0.103,
+  "residual_peaks": [
+   {
+    "f": 66.66129,
+    "semi_amp": 0.0141,
+    "fap_baluev": 1.4e-05
+   },
+   {
+    "f": 65.28611,
+    "semi_amp": 0.0145,
+    "fap_baluev": 1.4e-05
+   }
+  ],
+  "neighbours": {
+   "15406644002677": {
+    "n_ks": 49,
+    "semi_amp": 0.0354,
+    "r2": 0.0545
+   },
+   "15406644008414": {
+    "n_ks": 79,
+    "semi_amp": 0.0241,
+    "r2": 0.0235
+   }
+  }
  },
  "control": {
   "gaia_id": "5941644911073703552",
@@ -39,6 +72,18 @@
   "ks_shuffle_r2_max": 0.1283,
   "shuffles": 2000,
   "shuffles_reaching_ks_r2": 0,
-  "phase_ks_minus_g_cycles": 0.13
+  "phase_ks_minus_g_cycles": 0.13,
+  "residual_peaks": [
+   {
+    "f": 30.86777,
+    "semi_amp": 0.0111,
+    "fap_baluev": 3.2e-14
+   },
+   {
+    "f": 30.92897,
+    "semi_amp": 0.011,
+    "fap_baluev": 3e-13
+   }
+  ]
  }
 }
