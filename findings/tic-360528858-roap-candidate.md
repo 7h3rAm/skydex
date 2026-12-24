@@ -1,8 +1,8 @@
 ---
 id: tic-360528858-roap-candidate
 name: "HD 304690: a 13 minute pulsation and a roAp candidate"
-short_description: "A G=10.5 star listed as metallic-lined pulsates every 13 minutes, or faster, in TESS data"
-claim: "HD 304690 (TIC 360528858), listed as an Am star and classed CP (chemically peculiar) by the Gaia DR4 variability classifier, shows a TESS pulsation at 111.25 cycles per day (or its alias 320.75) and is a roAp star candidate; no spectrum confirms Ap peculiarity."
+short_description: "A G=10.5 star listed as possibly metallic-lined pulsates every 13 minutes, or faster, in TESS data"
+claim: "HD 304690 (TIC 360528858), listed as a doubtful Am star and classed CP (chemically peculiar) by the Gaia DR4 variability classifier, shows a TESS pulsation at 111.25 cycles per day (or its alias 320.75) and is a roAp star candidate; no spectrum confirms Ap peculiarity."
 claim_type: candidate
 kind: variable-star-candidate
 uat:
@@ -35,7 +35,7 @@ summary_rows:
     value: "+30.4 mmag"
     dim: "4.9 sigma of the control scatter; higher than all 40 control stars"
   - label: Prior listing
-    value: "Am (Renson III/260)"
+    value: "Am, doubtful (III/260)"
     dim: "no spectrum seen by us"
 reproduce:
   command: "cd findings/code/tic-360528858-roap-candidate && python3 check.py --cache cache --out results.json --figure ../../assets/tic-360528858-roap-candidate/fold.png"
@@ -66,7 +66,7 @@ known_check:
     - "arXiv and OpenAlex searches, including the HD number; Zenodo and ExoFOP exact-identifier searches"
     - "SIMBAD"
     - "Skydex findings and pull requests"
-  result: "No pulsation frequency or roAp listing found. III/260 lists the star as chemically peculiar (A with metallic lines) and SIMBAD gives spectral type Am. Gaia DR4 classes it CP (probability 0.97) without a period. SIMBAD links 7 references that we did not all read. ADS full text was not searched."
+  result: "No pulsation frequency or roAp listing found. III/260 lists the star as Am (metallic-lined) with its doubtful-nature flag, and SIMBAD gives spectral type Am. Gaia DR4 classes it CP (probability 0.97) without a period. SIMBAD links 7 references that we did not all read. ADS full text was not searched."
 reported_to: "not yet"
 ---
 
@@ -76,7 +76,7 @@ This star flickers every 13 minutes (or every 4.5 minutes; the data cannot tell 
 
 ## Introduction
 
-roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, so its peculiarity is known and its type is the open question. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
+roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, and the listing is flagged doubtful. A peculiarity is therefore already suspected; we claim only the pulsation and the candidacy. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
 
 ## Methods
 
