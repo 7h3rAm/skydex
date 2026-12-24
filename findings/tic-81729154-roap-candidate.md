@@ -76,7 +76,7 @@ This star flickers every 18.8 minutes. One colour measurement hints at unusual s
 
 ## Introduction
 
-roAp stars are magnetic, chemically peculiar A stars with pulsation periods of minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. That is not a chemical measurement. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). It is one of several leads from our fast-pulsation search of Gaia DR4 CP and ACV stars, taken up first partly for its delta-a, so that value is optimistic.
+roAp stars are magnetic, chemically peculiar A stars with pulsation periods of minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. That is not a chemical measurement. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). It is one lead from our fast-pulsation search of Gaia DR4 CP and ACV stars, written up because its delta-a is high, so treat that value as optimistic.
 
 ## Methods
 
