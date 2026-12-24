@@ -64,6 +64,32 @@
    "k=3-": 19.611239517039053
   }
  },
+ "early_600s_sectors": {
+  "43": {
+   "predicted_reflection_cd": 67.21842739227314,
+   "strongest_peak_cd": 67.22523752736868,
+   "frequency_err": 0.0030627285754050966,
+   "semi_amplitude_ppt": 0.12767307127400557,
+   "amplitude_snr": 7.565452406095528,
+   "peak_over_median": 6.541329380433594
+  },
+  "44": {
+   "predicted_reflection_cd": 67.22021268399031,
+   "strongest_peak_cd": 67.23457705448149,
+   "frequency_err": 0.004316223112946999,
+   "semi_amplitude_ppt": 0.09130566965349614,
+   "amplitude_snr": 5.428613062269009,
+   "peak_over_median": 4.636304388130042
+  },
+  "45": {
+   "predicted_reflection_cd": 67.22448954138814,
+   "strongest_peak_cd": 67.23360255808772,
+   "frequency_err": 0.004224416873519254,
+   "semi_amplitude_ppt": 0.08773840391643609,
+   "amplitude_snr": 5.311589029547116,
+   "peak_over_median": 4.466576829344767
+  }
+ },
  "pixels": {
   "71": {
    "offset_from_light_centroid_arcsec": 1.795773043143153,

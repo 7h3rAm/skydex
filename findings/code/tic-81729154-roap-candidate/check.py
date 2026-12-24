@@ -31,6 +31,7 @@ GAIA = 3436264279671339392
 RA, DEC = 92.66915544, 27.48604829
 F0 = 76.767
 SECTORS = (71, 72)
+EARLY = (43, 44, 45)  # 600 s cadence: the signal lies above the 72 c/d Nyquist frequency
 GAIA_TAP = "https://gea.esac.esa.int/tap-server/tap/sync"
 DATALINK = "https://gea.esac.esa.int/data-server/data"
 WL = np.arange(336.0, 1021.0, 2.0)
@@ -63,7 +64,10 @@ def qlp(sector, cache):
     uri = f"mast:HLSP/qlp/s{sector:04d}/" + "/".join(t16[i:i + 4] for i in range(0, 16, 4)) + f"/{name}"
     get("https://mast.stsci.edu/api/v0.1/Download/file?uri=" + urllib.parse.quote(uri, safe=""), cache, name)
     with fits.open(cache / name) as h:
-        return {c: np.array(h[1].data[c]) for c in ("TIME", "CADENCENO", "SAP_FLUX", "DET_FLUX", "QUALITY")}
+        flux = "DET_FLUX" if "DET_FLUX" in h[1].columns.names else "KSPSAP_FLUX"
+        out = {c: np.array(h[1].data[c]) for c in ("TIME", "CADENCENO", "SAP_FLUX", "QUALITY")}
+        out["DET_FLUX"] = np.array(h[1].data[flux])
+        return out
 
 
 def series(d, column):
@@ -119,6 +123,21 @@ def sector_results(cache):
         out[s] = res
         data[s] = (t, f, fr, a)
     return out, data
+
+
+def early_sectors(cache, freq):
+    """Strongest peak from 20 to 72 c/d in 600 s data, against the predicted reflection of freq."""
+    out = {}
+    for s in EARLY:
+        t, f, cad = series(qlp(s, cache), "DET_FLUX")
+        fs = 1 / np.polyfit(cad, t, 1)[0]
+        fr = np.arange(20, fs / 2, 0.1 / np.ptp(t))
+        a = spectrum(t, f, fr)
+        best, err, amp, snr = fit(t, f, fr[a.argmax()])
+        out[s] = {"predicted_reflection_cd": float(fs - freq), "strongest_peak_cd": float(best), "frequency_err": float(err),
+                  "semi_amplitude_ppt": float(1e3 * amp), "amplitude_snr": float(snr),
+                  "peak_over_median": float(a.max() / np.median(a))}
+    return out
 
 
 def alias_test(sectors):
@@ -290,6 +309,7 @@ def main():
     a.cache.mkdir(parents=True, exist_ok=True)
     sectors, data = sector_results(a.cache)
     out = {"tic": TIC, "gaia_dr3": str(GAIA), "sectors": sectors, "alias_test": alias_test(sectors),
+           "early_600s_sectors": early_sectors(a.cache, sectors[71]["DET_FLUX"]["frequency_cd"]),
            "pixels": {s: pixels(s, a.cache, sectors[s]["DET_FLUX"]["frequency_cd"]) for s in SECTORS},
            "gaia_dr4_class": gaia_class(a.cache), "lamost_dr7": lamost(a.cache),
            "neighbours": neighbours(a.cache, sectors[71]["DET_FLUX"]["semi_amplitude_ppt"]), "delta_a": delta_a(a.cache)}
