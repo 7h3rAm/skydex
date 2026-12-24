@@ -67,12 +67,12 @@
  "pixels": {
   "71": {
    "offset_from_light_centroid_arcsec": 1.795773043143153,
-   "noise_scatter_arcsec": 0.1596284595019564,
+   "noise_scatter_arcsec": 0.39333957174663714,
    "offset_from_catalogue_position_arcsec": 1.924276284832494
   },
   "72": {
    "offset_from_light_centroid_arcsec": 3.257202105670308,
-   "noise_scatter_arcsec": 1.674244198002763,
+   "noise_scatter_arcsec": 2.630436911377785,
    "offset_from_catalogue_position_arcsec": 1.0284053243514049
   }
  },

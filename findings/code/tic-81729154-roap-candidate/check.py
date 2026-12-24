@@ -151,20 +151,21 @@ def pixels(sector, cache, freq):
     ap = np.hypot(xx - tx, yy - ty) < 1.6
     box = np.hypot(xx - tx, yy - ty) < 3.2
 
-    def image(f):
+    def image(f, phase=None):
         X = np.column_stack([np.sin(2 * np.pi * f * t), np.cos(2 * np.pi * f * t)])
         c = np.linalg.lstsq(X, hp.reshape(len(t), -1), rcond=None)[0]
         s, co = c[0].reshape(ny, nx), c[1].reshape(ny, nx)
-        ph = np.arctan2((co * ap).sum(), (s * ap).sum())
-        return s * np.cos(ph) + co * np.sin(ph)
+        if phase is None:
+            phase = np.arctan2((co * ap).sum(), (s * ap).sum())
+        return s * np.cos(phase) + co * np.sin(phase), phase
 
     def centre(img):
         m = np.where(box, img.clip(0), 0)
         return np.array([(xx * m).sum() / m.sum(), (yy * m).sum() / m.sum()])
 
-    amp = image(freq)
+    amp, phase = image(freq)
     cp, cl = centre(amp), centre(mean)
-    noise = [image(freq + df) for df in np.r_[np.linspace(-9, -2, 12), np.linspace(2, 9, 12)]]
+    noise = [image(freq + df, phase)[0] for df in np.r_[np.linspace(-9, -2, 12), np.linspace(2, 9, 12)]]
     scatter = np.median([np.hypot(*(centre(amp + n) - cp)) for n in noise])
     return {"offset_from_light_centroid_arcsec": float(21 * np.hypot(*(cp - cl))),
             "noise_scatter_arcsec": float(21 * scatter),
