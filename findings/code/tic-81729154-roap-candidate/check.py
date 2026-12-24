@@ -167,7 +167,8 @@ def pixels(sector, cache, freq):
     noise = [image(freq + df) for df in np.r_[np.linspace(-9, -2, 12), np.linspace(2, 9, 12)]]
     scatter = np.median([np.hypot(*(centre(amp + n) - cp)) for n in noise])
     return {"offset_from_light_centroid_arcsec": float(21 * np.hypot(*(cp - cl))),
-            "noise_scatter_arcsec": float(21 * scatter)}
+            "noise_scatter_arcsec": float(21 * scatter),
+            "offset_from_catalogue_position_arcsec": float(21 * np.hypot(cp[0] - tx, cp[1] - ty))}
 
 
 def delta_a(cache):
@@ -221,6 +222,37 @@ def delta_a(cache):
             "ruwe": float(target["ruwe"]), "published_roap": {str(t): score(r) for t, r in known.items()}}
 
 
+def neighbours(cache, amp_ppt):
+    """Gaia stars within 63 arcsec (3 pixels) and the amplitude each would need to fake the signal."""
+    rows = tap("SELECT source_id,phot_g_mean_mag,phot_g_n_obs,phot_g_mean_flux_over_error AS snr,bp_rp,"
+               f"DISTANCE(POINT(ra,dec),POINT({RA},{DEC}))*3600 AS sep FROM gaiadr3.gaia_source "
+               f"WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE({RA},{DEC},0.0175)) ORDER BY phot_g_mean_mag", cache, "cone2.csv")
+    g = next(float(r["phot_g_mean_mag"]) for r in rows if r["source_id"] == str(GAIA))
+    out = [{"source_id": r["source_id"], "sep_arcsec": round(float(r["sep"]), 1),
+            "g": round(float(r["phot_g_mean_mag"]), 2),
+            "needed_semi_amplitude_percent": float(0.1 * amp_ppt * 10 ** (0.4 * (float(r["phot_g_mean_mag"]) - g))),
+            "bp_rp": round(float(r["bp_rp"]), 2) if r["bp_rp"] else None,
+            "gaia_observation_scatter_percent": float(100 * np.sqrt(int(r["phot_g_n_obs"])) / float(r["snr"])),
+            "g_observations": int(r["phot_g_n_obs"])}
+           for r in rows if r["source_id"] != str(GAIA) and r["phot_g_mean_mag"]]
+    for r in out:
+        # A sinusoid of semi-amplitude A adds an rms of A / sqrt(2) to the scatter between observations.
+        r["excluded_by_scatter"] = bool(r["gaia_observation_scatter_percent"] < r["needed_semi_amplitude_percent"] / np.sqrt(2))
+    return {"target_g": round(g, 2), "count": len(out), "not_excluded_by_scatter": [r for r in out if not r["excluded_by_scatter"]],
+            "below_5_percent": [r for r in out if r["needed_semi_amplitude_percent"] < 5], "all": out}
+
+
+def lamost(cache):
+    """LAMOST low-resolution DR7 record at the position (VizieR V/156, CfA mirror)."""
+    url = (f"https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/156&-c={RA}%20%2B{DEC}&-c.rs=8"
+           "&-out=ObsID,Obs.Date,subClass,snrg,snrr,offsetsv,GaiaDR2")
+    text = get(url, cache, "lamost.tsv").decode()
+    lines = [x.split("\t") for x in text.splitlines() if x and not x.startswith("#")]
+    head = lines[0]
+    rows = {tuple(v.strip() for v in x) for x in lines[1:] if str(GAIA) in [v.strip() for v in x]}
+    return [dict(zip(head, r)) for r in sorted(rows)]
+
+
 def gaia_class(cache):
     rows = tap("SELECT classifier_best_class_name,classifier_best_class_prob FROM gaiadr4.vari_classifier_result "
                f"WHERE source_id={GAIA}", cache, "dr4_class.csv")
@@ -258,7 +290,8 @@ def main():
     sectors, data = sector_results(a.cache)
     out = {"tic": TIC, "gaia_dr3": str(GAIA), "sectors": sectors, "alias_test": alias_test(sectors),
            "pixels": {s: pixels(s, a.cache, sectors[s]["DET_FLUX"]["frequency_cd"]) for s in SECTORS},
-           "gaia_dr4_class": gaia_class(a.cache), "delta_a": delta_a(a.cache)}
+           "gaia_dr4_class": gaia_class(a.cache), "lamost_dr7": lamost(a.cache),
+           "neighbours": neighbours(a.cache, sectors[71]["DET_FLUX"]["semi_amplitude_ppt"]), "delta_a": delta_a(a.cache)}
     figure(data, sectors, a.figure)
     a.out.write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps(out, indent=1))

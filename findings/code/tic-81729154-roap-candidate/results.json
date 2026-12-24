@@ -67,11 +67,13 @@
  "pixels": {
   "71": {
    "offset_from_light_centroid_arcsec": 1.795773043143153,
-   "noise_scatter_arcsec": 0.1596284595019564
+   "noise_scatter_arcsec": 0.1596284595019564,
+   "offset_from_catalogue_position_arcsec": 1.924276284832494
   },
   "72": {
    "offset_from_light_centroid_arcsec": 3.257202105670308,
-   "noise_scatter_arcsec": 1.674244198002763
+   "noise_scatter_arcsec": 1.674244198002763,
+   "offset_from_catalogue_position_arcsec": 1.0284053243514049
   }
  },
  "gaia_dr4_class": [
@@ -80,6 +82,456 @@
    0.954
   ]
  ],
+ "lamost_dr7": [
+  {
+   "ObsID": "648616246",
+   "Obs.Date": "2018-02-19",
+   "subClass": "A7V",
+   "snrg": "4.12",
+   "snrr": "6.30",
+   "offsetsv": "4.150",
+   "GaiaDR2": "3436264279671339392"
+  }
+ ],
+ "neighbours": {
+  "target_g": 10.48,
+  "count": 42,
+  "not_excluded_by_scatter": [],
+  "below_5_percent": [
+   {
+    "source_id": "3436264283967666560",
+    "sep_arcsec": 15.1,
+    "g": 15.96,
+    "needed_semi_amplitude_percent": 4.1856572305826525,
+    "bp_rp": 1.41,
+    "gaia_observation_scatter_percent": 0.8093172661234053,
+    "g_observations": 184,
+    "excluded_by_scatter": true
+   }
+  ],
+  "all": [
+   {
+    "source_id": "3436264283967666560",
+    "sep_arcsec": 15.1,
+    "g": 15.96,
+    "needed_semi_amplitude_percent": 4.1856572305826525,
+    "bp_rp": 1.41,
+    "gaia_observation_scatter_percent": 0.8093172661234053,
+    "g_observations": 184,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252906597497728",
+    "sep_arcsec": 61.4,
+    "g": 16.39,
+    "needed_semi_amplitude_percent": 6.238527020677848,
+    "bp_rp": 1.2,
+    "gaia_observation_scatter_percent": 0.9707889798954494,
+    "g_observations": 215,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264348390385920",
+    "sep_arcsec": 33.9,
+    "g": 16.42,
+    "needed_semi_amplitude_percent": 6.395941170350416,
+    "bp_rp": 1.71,
+    "gaia_observation_scatter_percent": 1.0647385104227027,
+    "g_observations": 238,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264348390387584",
+    "sep_arcsec": 59.5,
+    "g": 16.44,
+    "needed_semi_amplitude_percent": 6.554398771737628,
+    "bp_rp": 1.32,
+    "gaia_observation_scatter_percent": 1.0484321085766923,
+    "g_observations": 238,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249607931904",
+    "sep_arcsec": 43.3,
+    "g": 16.54,
+    "needed_semi_amplitude_percent": 7.15585711970434,
+    "bp_rp": 2.25,
+    "gaia_observation_scatter_percent": 1.4200949883959642,
+    "g_observations": 191,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252910894261888",
+    "sep_arcsec": 50.6,
+    "g": 16.93,
+    "needed_semi_amplitude_percent": 10.299071198264995,
+    "bp_rp": 1.51,
+    "gaia_observation_scatter_percent": 1.2373552525277427,
+    "g_observations": 228,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264348390394496",
+    "sep_arcsec": 49.1,
+    "g": 17.15,
+    "needed_semi_amplitude_percent": 12.555570774565432,
+    "bp_rp": 1.28,
+    "gaia_observation_scatter_percent": 1.411024306479577,
+    "g_observations": 236,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264318327406720",
+    "sep_arcsec": 38.7,
+    "g": 17.15,
+    "needed_semi_amplitude_percent": 12.635384449031259,
+    "bp_rp": 1.52,
+    "gaia_observation_scatter_percent": 1.314088500480443,
+    "g_observations": 242,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264279670909312",
+    "sep_arcsec": 31.0,
+    "g": 17.5,
+    "needed_semi_amplitude_percent": 17.310820793772596,
+    "bp_rp": 1.67,
+    "gaia_observation_scatter_percent": 1.631192708551211,
+    "g_observations": 237,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264657628027264",
+    "sep_arcsec": 42.5,
+    "g": 17.56,
+    "needed_semi_amplitude_percent": 18.314575649286983,
+    "bp_rp": 1.54,
+    "gaia_observation_scatter_percent": 1.6342792512199555,
+    "g_observations": 237,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264283967667584",
+    "sep_arcsec": 14.9,
+    "g": 17.59,
+    "needed_semi_amplitude_percent": 18.861423238147307,
+    "bp_rp": 2.15,
+    "gaia_observation_scatter_percent": 1.9134357152399855,
+    "g_observations": 236,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249606600320",
+    "sep_arcsec": 45.2,
+    "g": 18.0,
+    "needed_semi_amplitude_percent": 27.62259401962253,
+    "bp_rp": 1.39,
+    "gaia_observation_scatter_percent": 3.117275371367717,
+    "g_observations": 207,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264245311151616",
+    "sep_arcsec": 33.0,
+    "g": 18.03,
+    "needed_semi_amplitude_percent": 28.21921058490368,
+    "bp_rp": 1.89,
+    "gaia_observation_scatter_percent": 2.51251282569189,
+    "g_observations": 226,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264279670904576",
+    "sep_arcsec": 19.7,
+    "g": 18.04,
+    "needed_semi_amplitude_percent": 28.541241508990964,
+    "bp_rp": 1.35,
+    "gaia_observation_scatter_percent": 2.1203807048409034,
+    "g_observations": 219,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264348390395776",
+    "sep_arcsec": 59.2,
+    "g": 18.07,
+    "needed_semi_amplitude_percent": 29.453767918564676,
+    "bp_rp": 1.43,
+    "gaia_observation_scatter_percent": 2.430843294625426,
+    "g_observations": 218,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252906598106752",
+    "sep_arcsec": 61.9,
+    "g": 18.55,
+    "needed_semi_amplitude_percent": 45.67402239130158,
+    "bp_rp": 1.8,
+    "gaia_observation_scatter_percent": 2.9784350158207595,
+    "g_observations": 201,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264245311156224",
+    "sep_arcsec": 52.8,
+    "g": 18.8,
+    "needed_semi_amplitude_percent": 57.42868348345117,
+    "bp_rp": 1.32,
+    "gaia_observation_scatter_percent": 3.6607186688924154,
+    "g_observations": 231,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264245311166336",
+    "sep_arcsec": 17.1,
+    "g": 18.8,
+    "needed_semi_amplitude_percent": 57.58715990900692,
+    "bp_rp": 1.43,
+    "gaia_observation_scatter_percent": 3.5657208574260935,
+    "g_observations": 203,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264657628040192",
+    "sep_arcsec": 51.0,
+    "g": 19.16,
+    "needed_semi_amplitude_percent": 79.784193709807,
+    "bp_rp": 1.74,
+    "gaia_observation_scatter_percent": 4.477452558027001,
+    "g_observations": 207,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264657628034304",
+    "sep_arcsec": 42.0,
+    "g": 19.3,
+    "needed_semi_amplitude_percent": 90.82304545640251,
+    "bp_rp": 1.71,
+    "gaia_observation_scatter_percent": 4.5681850841949725,
+    "g_observations": 214,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252528640366464",
+    "sep_arcsec": 48.1,
+    "g": 19.31,
+    "needed_semi_amplitude_percent": 91.57878144407404,
+    "bp_rp": 1.71,
+    "gaia_observation_scatter_percent": 5.247886727682488,
+    "g_observations": 173,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264657628036736",
+    "sep_arcsec": 57.7,
+    "g": 19.38,
+    "needed_semi_amplitude_percent": 98.38118752375776,
+    "bp_rp": 1.62,
+    "gaia_observation_scatter_percent": 5.193128879015925,
+    "g_observations": 202,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264245311150592",
+    "sep_arcsec": 39.9,
+    "g": 19.58,
+    "needed_semi_amplitude_percent": 118.11625274761037,
+    "bp_rp": 1.7,
+    "gaia_observation_scatter_percent": 6.582432773852262,
+    "g_observations": 199,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249606594560",
+    "sep_arcsec": 29.3,
+    "g": 19.63,
+    "needed_semi_amplitude_percent": 124.03905831048708,
+    "bp_rp": 1.69,
+    "gaia_observation_scatter_percent": 5.728614427893137,
+    "g_observations": 205,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264348393036288",
+    "sep_arcsec": 54.7,
+    "g": 19.68,
+    "needed_semi_amplitude_percent": 129.85936068933427,
+    "bp_rp": 1.71,
+    "gaia_observation_scatter_percent": 6.381877283490594,
+    "g_observations": 189,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264661923420544",
+    "sep_arcsec": 41.3,
+    "g": 19.91,
+    "needed_semi_amplitude_percent": 160.2618163115237,
+    "bp_rp": null,
+    "gaia_observation_scatter_percent": 8.120760232218318,
+    "g_observations": 180,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264245311150720",
+    "sep_arcsec": 59.0,
+    "g": 19.93,
+    "needed_semi_amplitude_percent": 163.1751649801318,
+    "bp_rp": 1.48,
+    "gaia_observation_scatter_percent": 7.804716009181419,
+    "g_observations": 187,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252532935782912",
+    "sep_arcsec": 49.0,
+    "g": 20.03,
+    "needed_semi_amplitude_percent": 178.02445318079694,
+    "bp_rp": 1.43,
+    "gaia_observation_scatter_percent": 9.031749373083695,
+    "g_observations": 196,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264283966312832",
+    "sep_arcsec": 11.7,
+    "g": 20.04,
+    "needed_semi_amplitude_percent": 180.0954996335193,
+    "bp_rp": 1.81,
+    "gaia_observation_scatter_percent": 7.682106956737547,
+    "g_observations": 159,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252532935783680",
+    "sep_arcsec": 57.7,
+    "g": 20.17,
+    "needed_semi_amplitude_percent": 203.502083724127,
+    "bp_rp": 2.14,
+    "gaia_observation_scatter_percent": 8.747041392812347,
+    "g_observations": 168,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264283966327296",
+    "sep_arcsec": 16.8,
+    "g": 20.29,
+    "needed_semi_amplitude_percent": 226.877412496559,
+    "bp_rp": 1.75,
+    "gaia_observation_scatter_percent": 9.587813249103633,
+    "g_observations": 197,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252532935802624",
+    "sep_arcsec": 36.7,
+    "g": 20.32,
+    "needed_semi_amplitude_percent": 234.0507625748344,
+    "bp_rp": 1.92,
+    "gaia_observation_scatter_percent": 10.418683058572935,
+    "g_observations": 209,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264661923418496",
+    "sep_arcsec": 44.3,
+    "g": 20.44,
+    "needed_semi_amplitude_percent": 260.5021190834614,
+    "bp_rp": 1.28,
+    "gaia_observation_scatter_percent": 11.229225035385864,
+    "g_observations": 163,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264352687237504",
+    "sep_arcsec": 55.4,
+    "g": 20.45,
+    "needed_semi_amplitude_percent": 263.00721375247855,
+    "bp_rp": 1.74,
+    "gaia_observation_scatter_percent": 10.414454808502963,
+    "g_observations": 189,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249606592640",
+    "sep_arcsec": 25.6,
+    "g": 20.51,
+    "needed_semi_amplitude_percent": 279.038970190639,
+    "bp_rp": 1.99,
+    "gaia_observation_scatter_percent": 11.859440135940167,
+    "g_observations": 131,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252532935797888",
+    "sep_arcsec": 47.3,
+    "g": 20.53,
+    "needed_semi_amplitude_percent": 282.71995332684367,
+    "bp_rp": null,
+    "gaia_observation_scatter_percent": 13.423391812542016,
+    "g_observations": 118,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264283966321152",
+    "sep_arcsec": 22.8,
+    "g": 20.53,
+    "needed_semi_amplitude_percent": 283.931816205767,
+    "bp_rp": 1.64,
+    "gaia_observation_scatter_percent": 11.529207659038367,
+    "g_observations": 126,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252498576084736",
+    "sep_arcsec": 61.6,
+    "g": 20.62,
+    "needed_semi_amplitude_percent": 307.55079958944225,
+    "bp_rp": 1.06,
+    "gaia_observation_scatter_percent": 12.183237617558238,
+    "g_observations": 103,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252498576071040",
+    "sep_arcsec": 44.0,
+    "g": 20.66,
+    "needed_semi_amplitude_percent": 318.44149963052223,
+    "bp_rp": 1.29,
+    "gaia_observation_scatter_percent": 11.661108352054997,
+    "g_observations": 122,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436252532935787008",
+    "sep_arcsec": 41.8,
+    "g": 20.84,
+    "needed_semi_amplitude_percent": 376.0202730644487,
+    "bp_rp": 1.7,
+    "gaia_observation_scatter_percent": 15.024133409600786,
+    "g_observations": 88,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249606605440",
+    "sep_arcsec": 55.0,
+    "g": 20.86,
+    "needed_semi_amplitude_percent": 382.0998440772058,
+    "bp_rp": 1.4,
+    "gaia_observation_scatter_percent": 16.677870101826414,
+    "g_observations": 76,
+    "excluded_by_scatter": true
+   },
+   {
+    "source_id": "3436264249606603520",
+    "sep_arcsec": 44.6,
+    "g": 20.92,
+    "needed_semi_amplitude_percent": 403.73022190073345,
+    "bp_rp": 1.09,
+    "gaia_observation_scatter_percent": 11.818662841205912,
+    "g_observations": 40,
+    "excluded_by_scatter": true
+   }
+  ]
+ },
  "delta_a": {
   "controls": 63,
   "control_scatter_mmag": 9.387673803667193,
