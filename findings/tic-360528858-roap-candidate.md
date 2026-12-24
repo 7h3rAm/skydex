@@ -86,7 +86,7 @@ We fit one sinusoid per sector to QLP detrended flux (200 s cadence), repeated o
 
 Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. Raw flux agrees. The differences exceed the formal errors. The reflected frequency, near 320.75 c/d, fits each sector equally well. The 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8); the 1800 s sectors do not (2.1 and 2.8). A weaker second peak near 113.33 c/d (0.09 to 0.13 ppt, 3.7 to 5 times the local median, not localised) recurs in all three sectors.
 
-The best PSF position is within 2 arcsec of the star and the 95 per cent region reaches 4.5 arcsec, for PSF widths of 0.6 to 0.9 pixels (21 arcsec pixels). All but three neighbours vary too little to produce the signal; those three lie 41 to 57 arcsec away, outside that region.
+The best PSF position is within 2 arcsec of the star and the 95 per cent region reaches 4.5 arcsec, for PSF widths of 0.6 to 0.9 pixels (21 arcsec pixels). Assuming steady pulsation and G-band scaling, all but three neighbours vary too little to produce the signal; those three lie 41 to 57 arcsec away, outside that region.
 
 Delta-a is +30.4 mmag, 4.9 times the control scatter.
 
