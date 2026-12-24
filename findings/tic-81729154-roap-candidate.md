@@ -76,7 +76,7 @@ This star flickers very slightly every 18.8 minutes. One colour measurement hint
 
 ## Introduction
 
-roAp stars are magnetic, chemically peculiar A stars with pulsation periods of minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. That is a variability class, not a chemical measurement. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). We found it in a fast-pulsation search of Gaia DR4 CP and ACV stars (2437 targets) and took it up first among several leads partly for its delta-a value.
+roAp stars are magnetic, chemically peculiar A stars with pulsation periods of minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. That is not a chemical measurement. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). We found it in a fast-pulsation search of Gaia DR4 CP and ACV stars (2437 targets) and took it up first among several leads partly for its delta-a value.
 
 ## Methods
 
@@ -92,4 +92,4 @@ Delta-a is +33.9 mmag, 3.6 times the control scatter. Four published roAp stars 
 
 ## Discussion
 
-Delta Scuti stars also reach 77 c/d, so frequency alone does not decide the class. A metal-rich or Am-type delta Scuti could raise delta-a. An unresolved companion could supply the pulsation; RUWE 0.97 does not exclude one. The delta-a value is synthetic and not on the classical system. The pixel test cannot exclude a source within a few arcsec. We did not inspect the LAMOST spectrum or test for rotation, and a 0.19 ppt peak at 1.04 c/d in sector 72, absent in sector 71, is unexplained. Sr, Cr or Eu enhancement in a good spectrum would settle the peculiarity.
+Delta Scuti stars also reach 77 c/d, so frequency alone is not decisive. A metal-rich or Am-type delta Scuti could raise delta-a. An unresolved companion could supply the pulsation; RUWE 0.97 does not exclude one. The delta-a value is synthetic and not on the classical system. The pixel test cannot exclude a source within a few arcsec. We did not inspect the LAMOST spectrum or test for rotation, and a 0.19 ppt peak at 1.04 c/d in sector 72, absent in sector 71, is unexplained. Sr, Cr or Eu enhancement in a good spectrum would settle the peculiarity.
