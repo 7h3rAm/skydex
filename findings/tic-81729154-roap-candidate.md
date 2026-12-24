@@ -76,7 +76,7 @@ This star flickers every 18.8 minutes. One colour measurement hints at unusual s
 
 ## Introduction
 
-roAp stars are magnetic, chemically peculiar A stars with pulsation periods of minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. That is not a chemical measurement. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). It is one lead from our fast-pulsation search of Gaia DR4 CP and ACV stars, written up because its delta-a is high, so treat that value as optimistic.
+roAp stars are magnetic, peculiar A stars pulsating in minutes. TIC 81729154 (G = 10.48, Gaia GSP-Phot Teff 7790 K) is classed CP and variable by Gaia DR4, without a frequency. LAMOST DR7 gives class A7V (g-band S/N 4, fibre offset 4 arcsec). It is one lead from our fast-pulsation search of Gaia DR4 CP and ACV stars, written up because its delta-a is high, so treat that value as optimistic.
 
 ## Methods
 
@@ -84,7 +84,7 @@ We fit one sinusoid per sector to QLP detrended flux (200 s cadence), repeated o
 
 ## Results
 
-Sectors 71 and 72 give 76.7675 and 76.7672 c/d, the strongest detrended-flux peak from 0.5 c/d to Nyquist. Raw flux agrees. For a stable frequency, a first-order Nyquist reflection misses the sector difference by at least 6 sigma (formal errors). At 600 s the signal lies above Nyquist: sectors 43 to 45 each have their strongest 20 to 72 c/d peak near its expected reflection (67.225 to 67.235 c/d), at 0.09 to 0.13 ppt. These sit 0.007 to 0.014 c/d above the prediction, 2 to 3 formal sigma each.
+Sectors 71 and 72 give 76.7675 and 76.7672 c/d, the strongest detrended-flux peak from 0.5 c/d to Nyquist. Raw flux agrees. For a stable frequency, a first-order Nyquist reflection misses the sector difference by at least 6 sigma (formal errors). At 600 s the signal lies above Nyquist: sectors 43 to 45 each have their strongest 20 to 72 c/d peak at 67.225 to 67.235 c/d, near its expected reflection, at 0.09 to 0.13 ppt. These sit 0.007 to 0.014 c/d above it (2 to 3 formal sigma).
 
 The pulsating light sits 1.7 and 1.0 arcsec from the star's position (21 arcsec pixels), measured in a window that biases it towards the star. Its offset from the total-light centroid is 3.2 arcsec (noise scatter 1.7) and 2.7 (scatter 2.8). The star's aperture reads 2.2 and 2.1 e/s; the largest of 70 apertures elsewhere reads 0.34 and 0.17. All 42 other Gaia stars within 63 arcsec vary too little to produce the signal, assuming steady pulsation and G-band scaling.
 
@@ -92,4 +92,4 @@ Delta-a is +33.9 mmag, 3.6 times the control scatter. Gaia's model [M/H] is +0.6
 
 ## Discussion
 
-Delta Scuti stars also reach 77 c/d, so frequency alone is not decisive. A metal-rich or Am-type delta Scuti could raise delta-a. An unresolved companion could supply the pulsation; RUWE 0.97 does not exclude one. The 2021 frequency offset suggests a change or unresolved close modes; either would weaken the Nyquist test. The delta-a value is synthetic and not on the classical system. The pixel test cannot exclude a source within a few arcsec. We did not inspect the LAMOST spectrum or test for rotation, and a 0.19 ppt peak at 1.04 c/d in sector 72, absent in sector 71, is unexplained. Sr, Cr or Eu enhancement in a spectrum would settle the peculiarity.
+Delta Scuti stars also reach 77 c/d, so frequency alone is not decisive. A metal-rich or Am-type delta Scuti could raise delta-a. RUWE 0.97 does not exclude an unresolved pulsating companion. The 2021 offset suggests a frequency change or unresolved modes, which would weaken the Nyquist test. The delta-a value is synthetic and not on the classical system. Pixels cannot exclude a source within a few arcsec. We did not inspect the LAMOST spectrum or test for rotation, and sector 72's 1.04 c/d peak is unexplained. Sr, Cr or Eu enhancement in a spectrum would settle the peculiarity.
