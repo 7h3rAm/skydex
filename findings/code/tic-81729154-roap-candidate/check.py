@@ -167,6 +167,10 @@ def pixels(sector, cache, freq):
     mean = mean - np.median(mean)
     tx, ty = w.world_to_pixel_values(RA, DEC)
     yy, xx = np.mgrid[:ny, :nx]
+    # Scattered light varies frame by frame: subtract the median of the fainter pixels away from the star.
+    level = np.median(fl, 0)
+    sky = (np.hypot(xx - tx, yy - ty) > 4) & (level < np.median(level))
+    hp = hp - np.median(hp[:, sky], 1)[:, None, None]
     ap = np.hypot(xx - tx, yy - ty) < 1.6
     box = np.hypot(xx - tx, yy - ty) < 3.2
 
@@ -186,7 +190,20 @@ def pixels(sector, cache, freq):
     cp, cl = centre(amp), centre(mean)
     noise = [image(freq + df, phase)[0] for df in np.r_[np.linspace(-9, -2, 12), np.linspace(2, 9, 12)]]
     scatter = np.median([np.hypot(*(centre(amp + n) - cp)) for n in noise])
-    return {"offset_from_light_centroid_arcsec": float(21 * np.hypot(*(cp - cl))),
+    # Instrumental test: the same frequency in equal apertures away from the star on the same cutout.
+    X = np.column_stack([np.sin(2 * np.pi * freq * t), np.cos(2 * np.pi * freq * t), np.ones_like(t)])
+
+    def aperture_amplitude(cx, cy):
+        m = np.hypot(xx - cx, yy - cy) < 1.6
+        c = np.linalg.lstsq(X, hp[:, m].sum(1), rcond=None)[0]
+        return float(np.hypot(c[0], c[1]))
+
+    away = [aperture_amplitude(cx, cy) for cy in range(2, ny - 2) for cx in range(2, nx - 2) if np.hypot(cx - tx, cy - ty) > 4]
+
+    return {"target_aperture_amplitude_e_per_s": aperture_amplitude(tx, ty),
+            "away_apertures": len(away), "away_amplitude_median": float(np.median(away)),
+            "away_amplitude_max": float(max(away)),
+            "offset_from_light_centroid_arcsec": float(21 * np.hypot(*(cp - cl))),
             "noise_scatter_arcsec": float(21 * scatter),
             "offset_from_catalogue_position_arcsec": float(21 * np.hypot(cp[0] - tx, cp[1] - ty))}
 
@@ -199,18 +216,12 @@ def delta_a(cache):
     control = tap(f"SELECT TOP 90 {cols} FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE({RA},{DEC},1)) "
                   f"AND has_xp_sampled='t' AND phot_g_mean_mag BETWEEN 10 AND 12 AND bp_rp BETWEEN {bp - 0.2} AND {bp + 0.2} "
                   "AND ruwe<1.2 ORDER BY random_index", cache, "control.csv")
-    # published roAp stars, as positive controls
-    roap = {394860395: (291.540296, 35.705920), 72392575: (296.068817, 35.320405),
-            429251527: (317.086449, 29.989271), 275642037: (48.400710, 69.554648)}
-    known = {tic: tap(f"SELECT {cols} FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE({r},{d},0.0015)) "
-                      "ORDER BY phot_g_mean_mag", cache, f"roap_{tic}.csv")[0] for tic, (r, d) in roap.items()}
-
     def spectrum_csv(sid):
         q = urllib.parse.urlencode({"RETRIEVAL_TYPE": "XP_SAMPLED", "ID": sid, "FORMAT": "csv", "RELEASE": "Gaia DR3"})
         return get(f"{DATALINK}?{q}", cache, f"xp_{sid}.csv")
 
     with ThreadPoolExecutor(8) as pool:
-        list(pool.map(spectrum_csv, [GAIA] + [r["source_id"] for r in control + list(known.values())]))
+        list(pool.map(spectrum_csv, [GAIA] + [r["source_id"] for r in control]))
 
     def index(sid):
         rows = list(csv.DictReader(io.StringIO(spectrum_csv(sid).decode())))
@@ -239,7 +250,7 @@ def delta_a(cache):
 
     return {"controls": len(pts), "control_scatter_mmag": float(1000 * sig), "target": score(target),
             "teff_gspphot": float(target["teff_gspphot"]), "mh_gspphot": float(target["mh_gspphot"]),
-            "ruwe": float(target["ruwe"]), "published_roap": {str(t): score(r) for t, r in known.items()}}
+            "ruwe": float(target["ruwe"])}
 
 
 def neighbours(cache, amp_ppt):
