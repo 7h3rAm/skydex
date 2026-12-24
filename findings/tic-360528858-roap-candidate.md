@@ -76,7 +76,7 @@ This star flickers every 13 minutes (or every 4.5 minutes; the data cannot tell 
 
 ## Introduction
 
-roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, and the listing is flagged doubtful. A peculiarity is therefore already suspected; we claim only the pulsation and the candidacy. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
+roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, and the listing is flagged doubtful and rests on Strömgren photometry (catalogue note), not a spectrum. A peculiarity is therefore already suspected; we claim only the pulsation and the candidacy. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
 
 ## Methods
 

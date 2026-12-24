@@ -284,7 +284,7 @@ def neighbours(cache, amp_ppt):
 def renson(cache):
     """Record in the Renson et al. (2009) Ap and Am catalogue at the position (VizieR III/260, CfA mirror)."""
     url = ("https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III/260&"
-           f"-c={RA}%20{DEC}&-c.rs=5&-out=Seq,SpType,TYC,Vmag,b-y,m1,c1,Hbeta")
+           f"-c={RA}%20{DEC}&-c.rs=5&-out=n_Seq,Seq,SpType,TYC,Vmag,b-y,m1,c1,Hbeta")
     text = get(url, cache, "renson.tsv").decode()
     lines = [x.split("\t") for x in text.splitlines() if x.strip() and not x.startswith("#")]
     return [{k: v.strip() for k, v in zip(lines[0], row)} for row in lines[3:]]
