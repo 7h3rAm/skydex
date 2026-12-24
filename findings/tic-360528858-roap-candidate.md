@@ -1,8 +1,8 @@
 ---
 id: tic-360528858-roap-candidate
-name: "HD 304690: a 13 minute pulsation and a roAp candidate"
-short_description: "A G=10.5 star listed as possibly metallic-lined pulsates every 13 minutes, or faster, in TESS data"
-claim: "HD 304690 (TIC 360528858), listed as a doubtful Am star and classed CP (chemically peculiar) by the Gaia DR4 variability classifier, shows a TESS pulsation at 111.25 cycles per day (or its alias 320.75) and is a roAp star candidate; no spectrum confirms Ap peculiarity."
+name: "HD 304690: a 13 or 4.5 minute pulsation and a roAp candidate"
+short_description: "A G=10.5 star listed as possibly metallic-lined pulsates every 13 or 4.5 minutes in TESS data"
+claim: "HD 304690 (TIC 360528858), listed as a doubtful Am star and classed CP (chemically peculiar) by the Gaia DR4 variability classifier, shows a TESS pulsation at 111.25 cycles per day (or its alias 320.75) and is a roAp star candidate; we know of no spectrum confirming Ap peculiarity."
 claim_type: candidate
 kind: variable-star-candidate
 uat:
@@ -30,7 +30,7 @@ summary_rows:
     dim: "period 12.9 or 4.5 min; TESS sectors 64, 89 and 90"
   - label: Semi-amplitude
     value: "0.15 to 0.23 ppt"
-    dim: "formal amplitude S/N 7.0, 11.4 and 7.6"
+    dim: "as observed, not corrected for exposure smearing; formal amplitude S/N 7.0, 11.4 and 7.6"
   - label: Gaia XP delta-a
     value: "+30.4 mmag"
     dim: "4.9 sigma of the control scatter; higher than all 40 control stars"
@@ -76,7 +76,7 @@ This star flickers every 13 minutes (or every 4.5 minutes; the data cannot tell 
 
 ## Introduction
 
-roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, and the listing is flagged doubtful and rests on Strömgren photometry (catalogue note), not a spectrum. A peculiarity is therefore already suspected; we claim only the pulsation and the candidacy. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
+roAp stars are magnetic, peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is listed as Am, a different, usually non-magnetic kind of peculiar star, and the listing is flagged doubtful and rests on Strömgren photometry (catalogue note 'C: Str.'). A peculiarity is therefore already suspected; we claim only the pulsation and the candidacy. It is a lead from our fast-pulsation search of Gaia DR4 CP and ACV stars.
 
 ## Methods
 
@@ -84,7 +84,7 @@ We fit one sinusoid per sector to QLP detrended flux (200 s cadence), repeated o
 
 ## Results
 
-Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. Raw flux agrees. The differences exceed the formal errors. The reflected frequency, near 320.75 c/d, fits each sector equally well. The 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8); the 1800 s sectors do not (2.1 and 2.8). A second peak near 113.33 c/d recurs in all three sectors at 0.09 to 0.13 ppt.
+Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. Raw flux agrees. The differences exceed the formal errors. The reflected frequency, near 320.75 c/d, fits each sector equally well. The 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8); the 1800 s sectors do not (2.1 and 2.8). A weaker second peak near 113.33 c/d (0.09 to 0.13 ppt, 3.7 to 5 times the local median, not localised) recurs in all three sectors.
 
 The best PSF position is within 2 arcsec of the star and the 95 per cent region reaches 4.5 arcsec, for PSF widths of 0.6 to 0.9 pixels (21 arcsec pixels). All but three neighbours vary too little to produce the signal; those three lie 41 to 57 arcsec away, outside that region.
 
@@ -92,4 +92,4 @@ Delta-a is +30.4 mmag, 4.9 times the control scatter.
 
 ## Discussion
 
-Delta Scuti pulsation, which Am stars can show, rarely reaches 111 c/d, but frequency alone does not establish roAp. RUWE 0.85 does not exclude an unresolved pulsating companion, and pixels cannot exclude a source within a few arcsec. The delta-a value is synthetic and not on the classical system; a high value is unexpected for an ordinary Am star. We saw no spectrum and did not test for rotation; peaks near 1.29 c/d in two sectors are unexplained. A spectrum separating Am from Ap, and faster-cadence photometry to pick the frequency, would settle both questions.
+Delta Scuti pulsation, which Am stars can show, rarely reaches 111 c/d, but frequency alone does not establish roAp. RUWE 0.85 does not exclude an unresolved pulsating companion, and pixels cannot exclude a source within a few arcsec. The delta-a value is synthetic and not on the classical system; we did not test this index on known Am or Ap stars. We computed it for three scan leads with XP spectra and wrote up the two high values, so treat it as optimistic. We saw no spectrum and did not test for rotation; peaks near 1.29 c/d in two sectors are unexplained. A spectrum separating Am from Ap, and faster-cadence photometry to pick the frequency, would settle both questions.

@@ -287,7 +287,11 @@ def renson(cache):
            f"-c={RA}%20{DEC}&-c.rs=5&-out=n_Seq,Seq,SpType,TYC,Vmag,b-y,m1,c1,Hbeta")
     text = get(url, cache, "renson.tsv").decode()
     lines = [x.split("\t") for x in text.splitlines() if x.strip() and not x.startswith("#")]
-    return [{k: v.strip() for k, v in zip(lines[0], row)} for row in lines[3:]]
+    rows = [{k: v.strip() for k, v in zip(lines[0], row)} for row in lines[3:]]
+    notes = get("https://vizier.cfa.harvard.edu/ftp/cats/III/260/notes.dat", cache, "renson_notes.dat").decode("latin-1")
+    for r in rows:
+        r["notes"] = [" ".join(x.split()[1:]) for x in notes.splitlines() if x.split()[:1] == [r["Seq"]]]
+    return rows
 
 
 def gaia_class(cache):
