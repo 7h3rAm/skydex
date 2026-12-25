@@ -72,19 +72,19 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-This star flickers every 13 minutes, or every 4.5 minutes or less; we cannot tell which. That is rare for ordinary A stars.
+Light measured at this star flickers every 13 minutes, or every 4.5 minutes or less; we cannot tell which. That is rare in ordinary A stars.
 
 ## Introduction
 
-roAp stars are magnetic peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is in the III/260 catalogue with spectral type 'A -' (the dash marks an Am star, a different, usually non-magnetic kind of peculiar star), flagged '?' as doubtful and detected by Strömgren photometry, not classical spectroscopy (note 'C: Str.'). SIMBAD gives Am. We found it searching about 2400 Gaia DR4 CP and ACV stars; S/N values are not trial-corrected.
+roAp stars are magnetic peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is in the III/260 catalogue with spectral type 'A -' (the dash marks an Am star, a different, usually non-magnetic kind of peculiar star), flagged '?' as doubtful and detected by Strömgren photometry, not classical spectroscopy (note 'C: Str.'). SIMBAD gives Am. We found it searching about 2400 Gaia DR4 CP and ACV stars; leads needed S/N 7 above 72 c/d, not trial-corrected.
 
 ## Methods
 
-We fit one sinusoid per sector to QLP flux (detrended, and raw with a 1 day median filter), including 600 s and 1800 s sectors. A Gaussian PSF is fitted to the signal in TESSCut images. We compare the Gaia scatter of each star within 63 arcsec with what would produce the signal. From Gaia XP spectra we compute a synthetic delta-a (5200 A depression) against a clipped line through 40 stars within 1 degree (G 10 to 12, similar colour, RUWE below 1.2); scatter is MAD-based.
+We fit one sinusoid per sector to QLP flux (detrended, and raw with a 1 day median filter), including 600 s and 1800 s sectors. A Gaussian PSF is fitted to the signal in TESSCut images. We test whether any Gaia star within 63 arcsec varies enough to produce it. From Gaia XP spectra we compute a synthetic delta-a (5200 A depression) against a clipped line through 40 stars within 1 degree (G 10 to 12, similar colour, RUWE below 1.2); scatter is MAD-based.
 
 ## Results
 
-Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. One sector cannot separate reflections (320.75, 543.25 c/d and up), but the sampling rate differs between sectors, so only the right choice stays constant: chi2 (2 dof) is 13.6 for 111.25, 40.7 for 320.75, 26.4 for 543.25 and 79 or more for the next two (raw flux 8.4, 28.5, 14.5 and 47 or more). That favours 111.25 only because of Sector 64: Sectors 89 and 90 alone favour 320.74 (0.1 against 2.6 sigma). No choice fits all three, and least squares within each sector does not discriminate, so we do not decide. Near the known frequency, the 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8, not independent detections); the 1800 s sectors do not (2.1 and 2.8). A weaker, unlocalised peak near 113.33 c/d recurs.
+Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. One sector cannot separate reflections (320.75, 543.25 c/d and up), but the sampling rate differs between sectors, so the right choice should stay constant: chi2 (2 dof) is 13.6 for 111.25, 40.7 for 320.75, 26.4 for 543.25 and 79 or more for the next two (raw flux 8.4, 28.5, 14.5 and 47 or more). That favours 111.25 only because of Sector 64: Sectors 89 and 90 alone favour 320.74 (0.1 against 2.6 sigma). No choice fits all three, and least squares within each sector does not discriminate, so we do not decide. The 600 s and 1800 s sectors keep only 0.27 and 0.12 of a 111.25 c/d amplitude; their window maxima (S/N 2.1 to 3.8) are inconclusive. A weaker, unlocalised peak near 113.33 c/d recurs.
 
 The best PSF position is within 2 arcsec of the star (95 per cent region to 4.5 arcsec; 21 arcsec pixels). Assuming G-band scaling, all but three neighbours vary too little to produce the signal; those lie 41 to 57 arcsec away.
 
@@ -92,4 +92,4 @@ Delta-a is +30.4 mmag, 4.9 times the control scatter.
 
 ## Discussion
 
-Delta Scuti pulsation rarely reaches 111 c/d, but frequency alone does not establish roAp. An unresolved pulsating companion within a few arcsec is not excluded (RUWE 0.85). Delta-a is synthetic, not on the classical system and untested on known Am or Ap stars. We computed it for three scan leads with XP spectra (+33.9, +30.4 and +11.3 mmag) and wrote up the two high values (optimistic). We saw no spectrum and did not test for rotation (peaks near 1.29 c/d in two sectors are unexplained). A spectrum and faster photometry would settle this.
+Delta Scuti pulsation rarely reaches 111 c/d, but frequency alone does not establish roAp. An unresolved pulsating companion within a few arcsec is not excluded (RUWE 0.85). Delta-a is synthetic, not on the classical system and untested on known Am or Ap stars. We computed it for three scan leads with XP spectra (+33.9, +30.4 and +11.3 mmag; two had none) and wrote up the two high values (optimistic). We saw no spectrum and did not test for rotation (peaks near 1.29 c/d in two sectors are unexplained). A spectrum and faster photometry would settle this.

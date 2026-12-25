@@ -180,6 +180,8 @@ def frequency_stability(sectors):
             m = np.average(p, weights=w)
             out[col][f"{m:.2f}"] = {"chi2": float(np.sum(w * (p - m) ** 2)),
                                     "exposure_attenuation": float(abs(np.sinc(m * 200 / 86400)))}
+            i, j = list(sectors).index(89), list(sectors).index(90)
+            out[col][f"{m:.2f}"]["sigma_89_90"] = float(abs(p[i] - p[j]) / np.sqrt(1 / w[i] + 1 / w[j]))
     return out
 
 def localise(cache, freqs):
