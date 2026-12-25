@@ -1,0 +1,16 @@
+{
+ "queried": "2026-12-24",
+ "query": "select * from gaiadr4.<table> where source_id=6601089375009046528",
+ "vari_classifier_result": {
+  "classifier_best_class_name": "CP",
+  "classifier_best_class_prob": 0.9353517
+ },
+ "vari_summary": {
+  "in_vari_classifier_result": true,
+  "in_vari_eclipsing_binary": false,
+  "in_vari_rotation_modulation": false,
+  "in_vari_short_timescale": false,
+  "range_mag_g_fov": 0.026
+ },
+ "nss_two_body_orbit_rows": 0
+}

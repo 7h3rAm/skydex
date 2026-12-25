@@ -1,0 +1,490 @@
+{
+ "sectors_used": [
+  1,
+  28,
+  68,
+  95,
+  96,
+  106
+ ],
+ "period_d": 1.1474692,
+ "period_err_d": 1.4e-07,
+ "t0_btjd": 3155.5546,
+ "t0_err_d": 9.9e-05,
+ "primary_depth_percent": 0.709,
+ "secondary_depth_percent": 0.267,
+ "half_width_h": 1.43,
+ "sectors": {
+  "1": {
+   "oc_min": -7.9,
+   "primary_percent": 0.691,
+   "secondary_percent": 0.237,
+   "oc_err_min": 0.75,
+   "strongest_wave_cd": 0.387,
+   "strongest_wave_amp_percent": 0.765
+  },
+  "28": {
+   "oc_min": -2.9,
+   "primary_percent": 0.703,
+   "secondary_percent": 0.26,
+   "oc_err_min": 0.33,
+   "strongest_wave_cd": 0.387,
+   "strongest_wave_amp_percent": 0.698
+  },
+  "68": {
+   "oc_min": 4.8,
+   "primary_percent": 0.725,
+   "secondary_percent": 0.273,
+   "oc_err_min": 0.3,
+   "strongest_wave_cd": 0.391,
+   "strongest_wave_amp_percent": 0.75
+  },
+  "95": {
+   "oc_min": -0.5,
+   "primary_percent": 0.709,
+   "secondary_percent": 0.271,
+   "oc_err_min": 0.24,
+   "strongest_wave_cd": 0.074,
+   "strongest_wave_amp_percent": 0.995
+  },
+  "96": {
+   "oc_min": -0.2,
+   "primary_percent": 0.71,
+   "secondary_percent": 0.261,
+   "oc_err_min": 0.2,
+   "strongest_wave_cd": 0.389,
+   "strongest_wave_amp_percent": 0.671
+  },
+  "106": {
+   "oc_min": -1.8,
+   "primary_percent": 0.704,
+   "secondary_percent": 0.269,
+   "oc_err_min": 0.21,
+   "strongest_wave_cd": 0.388,
+   "strongest_wave_amp_percent": 0.699
+  }
+ },
+ "timing": {
+  "1": {
+   "primary": {
+    "oc_min": -7.8,
+    "err_min": 0.82
+   },
+   "secondary": {
+    "oc_min": -7.6,
+    "err_min": 2.49
+   }
+  },
+  "28": {
+   "primary": {
+    "oc_min": -2.8,
+    "err_min": 0.37
+   },
+   "secondary": {
+    "oc_min": -3.6,
+    "err_min": 0.92
+   }
+  },
+  "68": {
+   "primary": {
+    "oc_min": 4.8,
+    "err_min": 0.34
+   },
+   "secondary": {
+    "oc_min": 4.8,
+    "err_min": 0.9
+   }
+  },
+  "95": {
+   "primary": {
+    "oc_min": -0.7,
+    "err_min": 0.29
+   },
+   "secondary": {
+    "oc_min": 0.8,
+    "err_min": 0.8
+   }
+  },
+  "96": {
+   "primary": {
+    "oc_min": -0.3,
+    "err_min": 0.23
+   },
+   "secondary": {
+    "oc_min": 1.5,
+    "err_min": 0.65
+   }
+  },
+  "106": {
+   "primary": {
+    "oc_min": -1.9,
+    "err_min": 0.24
+   },
+   "secondary": {
+    "oc_min": -0.7,
+    "err_min": 0.57
+   }
+  }
+ },
+ "linear_ephemeris": {
+  "period_d": 1.1474709,
+  "period_err_d": 1.1e-06,
+  "t0_btjd": 3155.5537,
+  "rms_min": 3.0,
+  "residual_min": {
+   "1": -2.7,
+   "28": 0.8,
+   "68": 6.1,
+   "95": -0.9,
+   "96": -0.5,
+   "106": -2.8
+  },
+  "secondary_minus_primary_min": {
+   "sectors_1_28_68": [
+    -0.35,
+    0.67
+   ],
+   "sectors_95_96_106": [
+    1.47,
+    0.4
+   ]
+  }
+ },
+ "odd_even_primary_depth_percent": [
+  [
+   0.7,
+   0.0053
+  ],
+  [
+   0.7121,
+   0.0044
+  ]
+ ],
+ "measured_depth_percent": {
+  "primary": 0.595,
+  "secondary": 0.202
+ },
+ "orbital_harmonics_percent": {
+  "1": {
+   "cos_1": [
+    -0.0731,
+    0.05
+   ],
+   "sin_1": [
+    0.0636,
+    0.0355
+   ],
+   "cos_2": [
+    -0.0075,
+    0.0543
+   ],
+   "sin_2": [
+    0.0675,
+    0.0367
+   ]
+  },
+  "28": {
+   "cos_1": [
+    -0.0308,
+    0.0027
+   ],
+   "sin_1": [
+    0.0054,
+    0.0019
+   ],
+   "cos_2": [
+    -0.0738,
+    0.0029
+   ],
+   "sin_2": [
+    0.0019,
+    0.0019
+   ]
+  },
+  "68": {
+   "cos_1": [
+    -0.0382,
+    0.004
+   ],
+   "sin_1": [
+    0.0152,
+    0.0028
+   ],
+   "cos_2": [
+    -0.0675,
+    0.0043
+   ],
+   "sin_2": [
+    -0.0081,
+    0.0029
+   ]
+  },
+  "95": {
+   "cos_1": [
+    -0.0406,
+    0.0041
+   ],
+   "sin_1": [
+    -0.0035,
+    0.0029
+   ],
+   "cos_2": [
+    -0.0695,
+    0.0045
+   ],
+   "sin_2": [
+    0.005,
+    0.003
+   ]
+  },
+  "96": {
+   "cos_1": [
+    -0.0335,
+    0.0025
+   ],
+   "sin_1": [
+    -0.0129,
+    0.0018
+   ],
+   "cos_2": [
+    -0.0588,
+    0.0028
+   ],
+   "sin_2": [
+    -0.002,
+    0.0019
+   ]
+  },
+  "106": {
+   "cos_1": [
+    -0.0301,
+    0.0018
+   ],
+   "sin_1": [
+    0.0082,
+    0.0014
+   ],
+   "cos_2": [
+    -0.0618,
+    0.002
+   ],
+   "sin_2": [
+    -0.0021,
+    0.0013
+   ]
+  }
+ },
+ "sector_1_by_orbit": {
+  "first": {
+   "cos_1": [
+    0.007,
+    0.0101
+   ],
+   "sin_1": [
+    -0.0132,
+    0.0066
+   ],
+   "cos_2": [
+    -0.0686,
+    0.0034
+   ],
+   "sin_2": [
+    0.0084,
+    0.0023
+   ]
+  },
+  "second": {
+   "cos_1": [
+    -0.0677,
+    0.0581
+   ],
+   "sin_1": [
+    0.0846,
+    0.0411
+   ],
+   "cos_2": [
+    0.0044,
+    0.0632
+   ],
+   "sin_2": [
+    0.0777,
+    0.0428
+   ]
+  }
+ },
+ "primary_star": {
+  "teff_k_tic": 10829.0,
+  "parallax_mas_tic": 2.7878,
+  "v_mag": 6.68,
+  "radius_rsun_from_v": 5.13,
+  "radius_rsun_tic": 5.27,
+  "mass_msun_assumed": 4.0,
+  "cases": {
+   "0.01": {
+    "a_rsun": 7.35,
+    "roche_lobe_rsun": 5.29,
+    "ellipsoidal_percent_if_r_2.7": 0.058,
+    "ellipsoidal_percent_if_r_5.13": 0.294
+   },
+   "0.1": {
+    "a_rsun": 7.56,
+    "roche_lobe_rsun": 4.37,
+    "ellipsoidal_percent_if_r_2.7": 0.516,
+    "ellipsoidal_percent_if_r_5.13": 2.572
+   },
+   "0.3": {
+    "a_rsun": 7.99,
+    "roche_lobe_rsun": 3.88,
+    "ellipsoidal_percent_if_r_2.7": 1.265,
+    "ellipsoidal_percent_if_r_5.13": 6.183
+   },
+   "0.6": {
+    "a_rsun": 8.56,
+    "roche_lobe_rsun": 3.63,
+    "ellipsoidal_percent_if_r_2.7": 1.978,
+    "ellipsoidal_percent_if_r_5.13": 9.553
+   }
+  }
+ },
+ "tess_band_neighbours": [
+  {
+   "tic": "253929997",
+   "separation_arcsec": 40.569,
+   "flux_percent_of_target": 1.57
+  },
+  {
+   "tic": "253929999",
+   "separation_arcsec": 18.78,
+   "flux_percent_of_target": 0.115
+  },
+  {
+   "tic": "253928418",
+   "separation_arcsec": 84.745,
+   "flux_percent_of_target": 0.047
+  },
+  {
+   "tic": "253928415",
+   "separation_arcsec": 46.543,
+   "flux_percent_of_target": 0.037
+  },
+  {
+   "tic": "253928414",
+   "separation_arcsec": 92.793,
+   "flux_percent_of_target": 0.035
+  }
+ ],
+ "pipeline": {
+  "68": {
+   "name": "TESS-SPOC",
+   "oc_min": 4.8,
+   "primary_percent": 0.729,
+   "secondary_percent": 0.274
+  }
+ },
+ "centroid_primary": {
+  "1": {
+   "eclipses": 19,
+   "offset_arcsec": 2.6,
+   "east_arcsec": 0.2,
+   "north_arcsec": 2.5
+  },
+  "28": {
+   "eclipses": 15,
+   "offset_arcsec": 5.4,
+   "east_arcsec": -5.3,
+   "north_arcsec": 1.0
+  },
+  "68": {
+   "eclipses": 19,
+   "offset_arcsec": 3.3,
+   "east_arcsec": -1.6,
+   "north_arcsec": 2.9
+  },
+  "95": {
+   "eclipses": 21,
+   "offset_arcsec": 1.6,
+   "east_arcsec": -1.4,
+   "north_arcsec": -0.6
+  },
+  "96": {
+   "eclipses": 18,
+   "offset_arcsec": 4.5,
+   "east_arcsec": -1.6,
+   "north_arcsec": 4.2
+  },
+  "106": {
+   "eclipses": 18,
+   "offset_arcsec": 5.4,
+   "east_arcsec": 4.0,
+   "north_arcsec": -3.6
+  }
+ },
+ "centroid_secondary": {
+  "1": {
+   "eclipses": 19,
+   "offset_arcsec": 26.5,
+   "east_arcsec": 17.0,
+   "north_arcsec": -20.4
+  },
+  "28": {
+   "eclipses": 14,
+   "offset_arcsec": 4.8,
+   "east_arcsec": -4.6,
+   "north_arcsec": 1.1
+  },
+  "68": {
+   "eclipses": 19,
+   "offset_arcsec": 3.9,
+   "east_arcsec": -1.2,
+   "north_arcsec": 3.7
+  },
+  "95": {
+   "eclipses": 18,
+   "offset_arcsec": 1.1,
+   "east_arcsec": -1.0,
+   "north_arcsec": -0.6
+  },
+  "96": {
+   "eclipses": 18,
+   "offset_arcsec": 4.2,
+   "east_arcsec": 0.5,
+   "north_arcsec": -4.2
+  },
+  "106": {
+   "eclipses": 19,
+   "offset_arcsec": 2.2,
+   "east_arcsec": -1.9,
+   "north_arcsec": -1.2
+  }
+ },
+ "neighbours_within_63_arcsec": {
+  "6601088928332439680": {
+   "flux_percent_of_target": 0.961,
+   "separation_arcsec": 40.2
+  },
+  "6601089001347052544": {
+   "flux_percent_of_target": 0.003,
+   "separation_arcsec": 58.8
+  },
+  "6601089306290616448": {
+   "flux_percent_of_target": 0.0,
+   "separation_arcsec": 26.9
+  },
+  "6601089344944434432": {
+   "flux_percent_of_target": 0.024,
+   "separation_arcsec": 46.3
+  },
+  "6601089379303913984": {
+   "flux_percent_of_target": 0.0,
+   "separation_arcsec": 55.6
+  },
+  "6601089379304173952": {
+   "flux_percent_of_target": 0.076,
+   "separation_arcsec": 18.7
+  },
+  "6601089409369774080": {
+   "flux_percent_of_target": 0.001,
+   "separation_arcsec": 57.6
+  }
+ }
+}
