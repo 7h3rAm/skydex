@@ -1,7 +1,7 @@
 ---
 id: tic-360528858-roap-candidate
-name: "HD 304690: a 13 minute pulsation (or a shorter alias) and a roAp candidate"
-short_description: "A G=10.5 star listed as possibly metallic-lined pulsates every 13 minutes, or faster, in TESS data"
+name: "HD 304690: a pulsation of 13 minutes or less and a roAp candidate"
+short_description: "A G=10.5 star listed as possibly metallic-lined pulsates every 13 minutes or less in TESS data"
 claim: "HD 304690 (TIC 360528858), listed as a doubtful Am star and classed CP (chemically peculiar) by the Gaia DR4 variability classifier, shows a TESS pulsation at 111.25 cycles per day (or a higher reflected frequency such as 320.75) and is a roAp star candidate; we know of no spectrum confirming Ap peculiarity."
 claim_type: candidate
 kind: variable-star-candidate
@@ -72,24 +72,24 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-This star flickers every 13 minutes, or possibly every 4.5 minutes or less; the data favour 13 but do not settle it. Ordinary pulsating A stars are rarely that fast.
+This star flickers every 13 minutes, or every 4.5 minutes or less; we cannot tell which. That is rare for ordinary A stars.
 
 ## Introduction
 
-roAp stars are magnetic peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is in the III/260 catalogue with spectral type 'A -' (the dash marks an Am star, a different, usually non-magnetic kind of peculiar star), flagged '?' as doubtful and detected by Strömgren photometry, not classical spectroscopy (note 'C: Str.'). SIMBAD gives Am. We claim only the pulsation and candidacy. We found it searching Gaia DR4 CP and ACV stars.
+roAp stars are magnetic peculiar A stars pulsating in minutes. HD 304690 (G = 10.5) is in the III/260 catalogue with spectral type 'A -' (the dash marks an Am star, a different, usually non-magnetic kind of peculiar star), flagged '?' as doubtful and detected by Strömgren photometry, not classical spectroscopy (note 'C: Str.'). SIMBAD gives Am. We found it searching about 2400 Gaia DR4 CP and ACV stars; S/N values are not trial-corrected.
 
 ## Methods
 
-We fit one sinusoid per sector to QLP flux (detrended, and raw with a 1 day median filter), including 600 s and 1800 s sectors. A pixel-integrated Gaussian PSF is fitted to the signal in TESSCut images of the three sectors. We compare the Gaia scatter of each star within 63 arcsec with what would produce the signal. From Gaia XP spectra we compute a synthetic delta-a index (5200 A depression) against 40 stars within 1 degree with G 10 to 12, similar colour and RUWE below 1.2.
+We fit one sinusoid per sector to QLP flux (detrended, and raw with a 1 day median filter), including 600 s and 1800 s sectors. A Gaussian PSF is fitted to the signal in TESSCut images. We compare the Gaia scatter of each star within 63 arcsec with what would produce the signal. From Gaia XP spectra we compute a synthetic delta-a (5200 A depression) against a clipped line through 40 stars within 1 degree (G 10 to 12, similar colour, RUWE below 1.2); scatter is MAD-based.
 
 ## Results
 
-Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. One sector cannot separate reflections (320.75, 543.25 c/d and up), but the sampling rate differs between sectors, so only the right choice stays constant: chi2 (2 dof) is 13.6 for 111.25, 40.7 for 320.75, 26.4 for 543.25 and 79 or more for the next two (raw flux 8.4, 28.5, 14.5 and 47 or more). This favours 111.25, but no choice fits within the formal errors. Near the known frequency, the 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8, not independent detections); the 1800 s sectors do not (2.1 and 2.8). A weaker peak near 113.33 c/d (not localised) recurs in all three.
+Sectors 64, 89 and 90 give 111.247, 111.253 and 111.261 c/d, each the strongest detrended-flux peak from 0.5 c/d to 216 c/d. One sector cannot separate reflections (320.75, 543.25 c/d and up), but the sampling rate differs between sectors, so only the right choice stays constant: chi2 (2 dof) is 13.6 for 111.25, 40.7 for 320.75, 26.4 for 543.25 and 79 or more for the next two (raw flux 8.4, 28.5, 14.5 and 47 or more). That favours 111.25 only because of Sector 64: Sectors 89 and 90 alone favour 320.74 (0.1 against 2.6 sigma). No choice fits all three, and least squares within each sector does not discriminate, so we do not decide. Near the known frequency, the 600 s sectors 36 and 37 show the signal weakly (formal S/N 3.6 and 3.8, not independent detections); the 1800 s sectors do not (2.1 and 2.8). A weaker, unlocalised peak near 113.33 c/d recurs.
 
-The best PSF position is within 2 arcsec of the star (95 per cent region to 4.5 arcsec; 21 arcsec pixels). Assuming steady pulsation and G-band scaling, all but three neighbours vary too little to produce the signal; those three lie 41 to 57 arcsec away, outside that region.
+The best PSF position is within 2 arcsec of the star (95 per cent region to 4.5 arcsec; 21 arcsec pixels). Assuming G-band scaling, all but three neighbours vary too little to produce the signal; those lie 41 to 57 arcsec away.
 
 Delta-a is +30.4 mmag, 4.9 times the control scatter.
 
 ## Discussion
 
-Delta Scuti pulsation, possible in Am stars, rarely reaches 111 c/d, but frequency alone does not establish roAp. An unresolved pulsating companion within a few arcsec is not excluded (RUWE 0.85). Delta-a is synthetic, not on the classical system and untested on known Am or Ap stars. We computed it for three scan leads with XP spectra (+33.9, +30.4 and +11.3 mmag) and wrote up the two high values, so treat it as optimistic. We saw no spectrum and did not test for rotation (peaks near 1.29 c/d in two sectors are unexplained). A spectrum and faster-cadence photometry would settle this.
+Delta Scuti pulsation rarely reaches 111 c/d, but frequency alone does not establish roAp. An unresolved pulsating companion within a few arcsec is not excluded (RUWE 0.85). Delta-a is synthetic, not on the classical system and untested on known Am or Ap stars. We computed it for three scan leads with XP spectra (+33.9, +30.4 and +11.3 mmag) and wrote up the two high values (optimistic). We saw no spectrum and did not test for rotation (peaks near 1.29 c/d in two sectors are unexplained). A spectrum and faster photometry would settle this.
