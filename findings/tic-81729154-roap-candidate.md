@@ -57,16 +57,16 @@ data:
   release: "TESS sectors 43 to 45, 71 and 72 (QLP); Gaia DR3 and DR4; LAMOST DR7"
   usage_rules: "Public archives; acknowledge TESS, QLP, ESA Gaia/DPAC and LAMOST"
 known_check:
-  date: "2026-12-23"
+  date: "2026-12-25"
   sources:
     - "VSX, ASAS-SN, ATLAS, ZTF, TESS periodic-variable and eclipsing-binary catalogues"
     - "VizieR position search, with 100 journal catalogues queried by name"
     - "Gaia DR3 and DR4 variability tables"
     - "Ap, Am and LAMOST chemically peculiar star catalogues (III/260, J/A+A/640/A40, J/ApJS/242/13, J/ApJS/259/63) and LAMOST DR7 (V/156)"
     - "arXiv, OpenAlex, Zenodo and ExoFOP exact-identifier searches"
-    - "SIMBAD"
+    - "SIMBAD record (TYC 1885-1327-1) and its reference list"
     - "Skydex findings and pull requests"
-  result: "No pulsation frequency or roAp listing found. Gaia DR4 classes the star CP (probability 0.95) without a period. LAMOST DR7 classes it A7V, and the four chemically peculiar star catalogues do not list it. The TESS OBAF catalogue (J/A+A/691/A242) lists it as a target. The VizieR reply to the all-catalogue search was cut short, so journal catalogues outside the 100 were not checked. ADS full text was not searched."
+  result: "No pulsation frequency or roAp listing found. Gaia DR4 classes the star CP (probability 0.95) without a period. LAMOST DR7 classes it A7V, and the four chemically peculiar star catalogues do not list it. The TESS OBAF catalogue (J/A+A/691/A242) lists it as a target. The VizieR reply to the all-catalogue search was cut short, so journal catalogues outside the 100 were not checked. SIMBAD lists it as TYC 1885-1327-1 with no spectral type and no linked references. ADS full text was not searched."
 reported_to: "not yet"
 ---
 
