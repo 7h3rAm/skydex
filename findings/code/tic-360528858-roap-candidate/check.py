@@ -165,6 +165,23 @@ def alias_test(cache):
     return out
 
 
+def frequency_stability(sectors):
+    """chi2 (2 dof) of one constant true frequency across SECTORS for each choice of reflection.
+    The barycentric correction makes the sampling rate differ by sector, so a wrong choice drifts."""
+    out = {}
+    for col in ("DET_FLUX", "SAP_FLUX"):
+        v = [sectors[s] for s in sectors]
+        fs = np.array([x["sampling_per_day"] for x in v])
+        f = np.array([x[col]["frequency_cd"] for x in v])
+        w = np.array([x[col]["frequency_err"] for x in v]) ** -2.0
+        out[col] = {}
+        for a, b in ((0, 1), (1, -1), (1, 1), (2, -1), (2, 1)):
+            p = a * fs + b * f
+            m = np.average(p, weights=w)
+            out[col][f"{m:.2f}"] = {"chi2": float(np.sum(w * (p - m) ** 2)),
+                                    "exposure_attenuation": float(abs(np.sinc(m * 200 / 86400)))}
+    return out
+
 def localise(cache, freqs):
     """Fit a pixel-integrated Gaussian PSF to the signal at trial sky positions, summed over sectors."""
     cos = np.cos(np.radians(DEC))
@@ -331,7 +348,7 @@ def main():
     sectors, data = sector_results(a.cache)
     freqs = {k: sectors[k]["DET_FLUX"]["frequency_cd"] for k in SECTORS}
     out = {"tic": TIC, "gaia_dr3": str(GAIA), "sectors": sectors, "early_sectors": early_sectors(a.cache),
-           "alias_test": alias_test(a.cache), "localisation": localise(a.cache, freqs), "gaia_dr4_class": gaia_class(a.cache),
+           "alias_test": alias_test(a.cache), "frequency_stability": frequency_stability(sectors), "localisation": localise(a.cache, freqs), "gaia_dr4_class": gaia_class(a.cache),
            "neighbours": neighbours(a.cache, min(sectors[k]["DET_FLUX"]["semi_amplitude_ppt"] for k in SECTORS)),
            "delta_a": delta_a(a.cache), "renson_iii260": renson(a.cache)}
     figure(data, sectors, a.figure)
