@@ -58,15 +58,15 @@ data:
   release: "TESS sectors 9, 10, 36, 37, 64, 89 and 90 (QLP); Gaia DR3 and DR4"
   usage_rules: "Public archives; acknowledge TESS, QLP and ESA Gaia/DPAC"
 known_check:
-  date: "2026-12-23"
+  date: "2026-12-25"
   sources:
     - "VSX, ASAS-SN, ATLAS, ZTF, TESS periodic-variable and eclipsing-binary catalogues"
     - "Gaia DR3 and DR4 variability tables"
     - "Ap and Am catalogue III/260"
     - "arXiv and OpenAlex searches, including the HD number; Zenodo and ExoFOP exact-identifier searches"
-    - "SIMBAD"
+    - "SIMBAD record of HD 304690 and the titles of its 7 references"
     - "Skydex findings and pull requests"
-  result: "No pulsation frequency or roAp listing found. III/260 lists the star as Am (metallic-lined) with its doubtful-nature flag, and SIMBAD gives spectral type Am. Gaia DR4 classes it CP (probability 0.97) without a period. SIMBAD links 7 references that we did not all read. ADS full text was not searched."
+  result: "No pulsation frequency or roAp listing found. III/260 lists the star as Am (metallic-lined) with its doubtful-nature flag, and SIMBAD gives spectral type Am. Gaia DR4 classes it CP (probability 0.97) without a period. By title, the 7 references SIMBAD links are catalogues of stellar diameters, open clusters, Am stars and positions and two Strömgren photometry surveys; none is a pulsation study. We did not read their full text or search ADS full text."
 reported_to: "not yet"
 ---
 
