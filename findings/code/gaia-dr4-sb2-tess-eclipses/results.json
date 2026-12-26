@@ -1,0 +1,1203 @@
+[
+ {
+  "tic": 54772170,
+  "name": "TYC 5610-349-1",
+  "gaia_dr4_source_id": "4396221944577423744",
+  "sectors": [
+   91
+  ],
+  "period_d": 4.9512098,
+  "period_err_d": 1.4e-05,
+  "t_first_btjd": 3792.05791,
+  "t_first_err_d": 3.3e-05,
+  "second_phase": 0.48172,
+  "second_phase_err": 9.3e-06,
+  "depths": [
+   0.1108,
+   0.1005
+  ],
+  "durations_h": [
+   5.52,
+   5.64
+  ],
+  "ingress_fractions": [
+   0.4,
+   0.397
+  ],
+  "coverage": [
+   {
+    "eclipses": 3,
+    "points": 298
+   },
+   {
+    "eclipses": 4,
+    "points": 366
+   }
+  ],
+  "residual_mad": 0.00054,
+  "period_minus_dr4_sigma": 1.89,
+  "dr4_second_phase": 0.4818,
+  "dr4_second_phase_err": 0.0017,
+  "m1_sin3i_msun": 1.466,
+  "m1_err_msun": 0.011,
+  "m2_sin3i_msun": 1.176,
+  "m2_err_msun": 0.011,
+  "a_sini_rsun": 16.9,
+  "tess_minus_dr4_time_d": [
+   0.0253,
+   0.0252
+  ],
+  "dr4_time_err_d": [
+   0.0158,
+   0.0162
+  ],
+  "dr4_cycles": 577,
+  "by_sector": {
+   "SAP_FLUX": [
+    {
+     "sector": 91,
+     "first_depth": 0.1107,
+     "first_shift_min": -0.0,
+     "second_depth": 0.1005,
+     "second_shift_min": -0.0
+    }
+   ],
+   "KSPSAP_FLUX_SML": [
+    {
+     "sector": 91,
+     "first_depth": 0.1069,
+     "first_shift_min": -0.0,
+     "second_depth": 0.0942,
+     "second_shift_min": -1.6
+    }
+   ],
+   "KSPSAP_FLUX_LAG": [
+    {
+     "sector": 91,
+     "first_depth": 0.1131,
+     "first_shift_min": -0.1,
+     "second_depth": 0.1009,
+     "second_shift_min": -1.1
+    }
+   ]
+  }
+ },
+ {
+  "tic": 467005980,
+  "name": "TYC 516-1883-1",
+  "gaia_dr4_source_id": "1734057522087144448",
+  "sectors": [
+   55,
+   81
+  ],
+  "period_d": 7.6205448,
+  "period_err_d": 1.8e-06,
+  "t_first_btjd": 3515.24512,
+  "t_first_err_d": 7.3e-05,
+  "second_phase": 0.49993,
+  "second_phase_err": 2.1e-05,
+  "depths": [
+   0.1418,
+   0.0766
+  ],
+  "durations_h": [
+   8.15,
+   8.18
+  ],
+  "ingress_fractions": [
+   0.39,
+   0.389
+  ],
+  "coverage": [
+   {
+    "eclipses": 5,
+    "points": 517
+   },
+   {
+    "eclipses": 4,
+    "points": 363
+   }
+  ],
+  "residual_mad": 0.00125,
+  "period_minus_dr4_sigma": -0.46,
+  "dr4_second_phase": 0.5041,
+  "dr4_second_phase_err": 0.0025,
+  "m1_sin3i_msun": 1.395,
+  "m1_err_msun": 0.024,
+  "m2_sin3i_msun": 1.244,
+  "m2_err_msun": 0.023,
+  "a_sini_rsun": 22.52,
+  "tess_minus_dr4_time_d": [
+   -0.0267,
+   -0.0585
+  ],
+  "dr4_time_err_d": [
+   0.0647,
+   0.0642
+  ],
+  "dr4_cycles": 338,
+  "by_sector": {
+   "SAP_FLUX": [
+    {
+     "sector": 55,
+     "first_depth": 0.1392,
+     "first_shift_min": 0.1,
+     "second_depth": 0.0719,
+     "second_shift_min": 0.2
+    },
+    {
+     "sector": 81,
+     "first_depth": 0.1423,
+     "first_shift_min": -0.0,
+     "second_depth": 0.0775,
+     "second_shift_min": 0.1
+    }
+   ],
+   "KSPSAP_FLUX_SML": [
+    {
+     "sector": 55,
+     "first_depth": 0.1324,
+     "first_shift_min": 0.0,
+     "second_depth": 0.0692,
+     "second_shift_min": 0.3
+    },
+    {
+     "sector": 81,
+     "first_depth": 0.136,
+     "first_shift_min": -0.1,
+     "second_depth": 0.074,
+     "second_shift_min": 0.0
+    }
+   ],
+   "KSPSAP_FLUX_LAG": [
+    {
+     "sector": 55,
+     "first_depth": 0.1412,
+     "first_shift_min": 0.0,
+     "second_depth": 0.0736,
+     "second_shift_min": 0.3
+    },
+    {
+     "sector": 81,
+     "first_depth": 0.1446,
+     "first_shift_min": -0.0,
+     "second_depth": 0.0783,
+     "second_shift_min": -0.0
+    }
+   ]
+  }
+ },
+ {
+  "tic": 156063724,
+  "name": "TYC 8466-729-1",
+  "gaia_dr4_source_id": "4921805957398695296",
+  "sectors": [
+   2,
+   28,
+   29
+  ],
+  "period_d": 7.5799283,
+  "period_err_d": 1.8e-06,
+  "t_first_btjd": 2077.87123,
+  "t_first_err_d": 8.7e-05,
+  "second_phase": 0.51448,
+  "second_phase_err": 1.7e-05,
+  "depths": [
+   0.0635,
+   0.0567
+  ],
+  "durations_h": [
+   4.23,
+   4.22
+  ],
+  "ingress_fractions": [
+   0.392,
+   0.391
+  ],
+  "coverage": [
+   {
+    "eclipses": 10,
+    "points": 178
+   },
+   {
+    "eclipses": 8,
+    "points": 150
+   }
+  ],
+  "residual_mad": 0.00083,
+  "period_minus_dr4_sigma": 8.85,
+  "dr4_second_phase": 0.4996,
+  "dr4_second_phase_err": 0.0007,
+  "m1_sin3i_msun": 1.098,
+  "m1_err_msun": 0.076,
+  "m2_sin3i_msun": 1.069,
+  "m2_err_msun": 0.079,
+  "a_sini_rsun": 21.01,
+  "tess_minus_dr4_time_d": [
+   0.3649,
+   0.4792
+  ],
+  "dr4_time_err_d": [
+   0.0848,
+   0.0874
+  ],
+  "dr4_cycles": 151,
+  "by_sector": {
+   "SAP_FLUX": [
+    {
+     "sector": 2,
+     "first_depth": 0.0622,
+     "first_shift_min": 0.1,
+     "second_depth": 0.0543,
+     "second_shift_min": 0.4
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.0634,
+     "first_shift_min": -0.0,
+     "second_depth": 0.0563,
+     "second_shift_min": -0.2
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.0648,
+     "first_shift_min": -0.1,
+     "second_depth": 0.0578,
+     "second_shift_min": 0.3
+    }
+   ],
+   "KSPSAP_FLUX_SML": [
+    {
+     "sector": 2,
+     "first_depth": 0.059,
+     "first_shift_min": 0.0,
+     "second_depth": 0.0515,
+     "second_shift_min": 0.4
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.0592,
+     "first_shift_min": 0.1,
+     "second_depth": 0.0525,
+     "second_shift_min": -0.1
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.0614,
+     "first_shift_min": -0.1,
+     "second_depth": 0.0547,
+     "second_shift_min": 0.2
+    }
+   ],
+   "KSPSAP_FLUX_LAG": [
+    {
+     "sector": 2,
+     "first_depth": 0.0639,
+     "first_shift_min": 0.1,
+     "second_depth": 0.056,
+     "second_shift_min": 0.4
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.0654,
+     "first_shift_min": -0.1,
+     "second_depth": 0.0578,
+     "second_shift_min": -0.4
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.0664,
+     "first_shift_min": -0.1,
+     "second_depth": 0.0592,
+     "second_shift_min": 0.3
+    }
+   ]
+  }
+ },
+ {
+  "tic": 348961777,
+  "name": "TYC 8908-1367-1",
+  "gaia_dr4_source_id": "5287089661748542208",
+  "sectors": [
+   1,
+   2,
+   4,
+   8,
+   9,
+   10,
+   12,
+   13,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   36,
+   37,
+   38,
+   39,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   87,
+   88,
+   89,
+   90,
+   94,
+   95,
+   97,
+   98
+  ],
+  "period_d": 20.4193796,
+  "period_err_d": 1.3e-06,
+  "t_first_btjd": 3138.83273,
+  "t_first_err_d": 4.3e-05,
+  "second_phase": 0.51397,
+  "second_phase_err": 4.8e-06,
+  "depths": [
+   0.1848,
+   0.0878
+  ],
+  "durations_h": [
+   12.43,
+   18.65
+  ],
+  "ingress_fractions": [
+   0.424,
+   0.394
+  ],
+  "coverage": [
+   {
+    "eclipses": 39,
+    "points": 4903
+   },
+   {
+    "eclipses": 44,
+    "points": 9493
+   }
+  ],
+  "residual_mad": 0.00164,
+  "period_minus_dr4_sigma": -0.91,
+  "dr4_second_phase": 0.5136,
+  "dr4_second_phase_err": 0.0031,
+  "m1_sin3i_msun": 1.624,
+  "m1_err_msun": 0.039,
+  "m2_sin3i_msun": 1.536,
+  "m2_err_msun": 0.043,
+  "a_sini_rsun": 46.14,
+  "tess_minus_dr4_time_d": [
+   -0.0867,
+   -0.0789
+  ],
+  "dr4_time_err_d": [
+   0.0962,
+   0.1239
+  ],
+  "dr4_cycles": 108,
+  "by_sector": {
+   "SAP_FLUX": [
+    {
+     "sector": 1,
+     "first_depth": 0.1776,
+     "first_shift_min": -7.7,
+     "second_depth": 0.0849,
+     "second_shift_min": 20.7
+    },
+    {
+     "sector": 2,
+     "first_depth": 0.18,
+     "first_shift_min": -5.7,
+     "second_depth": 0.091,
+     "second_shift_min": 21.6
+    },
+    {
+     "sector": 4,
+     "second_depth": 0.088,
+     "second_shift_min": 13.5
+    },
+    {
+     "sector": 8,
+     "first_depth": 0.1793,
+     "first_shift_min": -7.4
+    },
+    {
+     "sector": 9,
+     "first_depth": 0.1699,
+     "first_shift_min": -1.3
+    },
+    {
+     "sector": 10,
+     "first_depth": 0.1819,
+     "first_shift_min": -1.9,
+     "second_depth": 0.0868,
+     "second_shift_min": 19.2
+    },
+    {
+     "sector": 12,
+     "first_depth": 0.1727,
+     "first_shift_min": -7.5
+    },
+    {
+     "sector": 13,
+     "second_depth": 0.0883,
+     "second_shift_min": 16.4
+    },
+    {
+     "sector": 27,
+     "first_depth": 0.1889,
+     "first_shift_min": -0.3,
+     "second_depth": 0.0896,
+     "second_shift_min": 12.4
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.194,
+     "first_shift_min": -5.8,
+     "second_depth": 0.0867,
+     "second_shift_min": 14.3
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.1852,
+     "first_shift_min": -5.2,
+     "second_depth": 0.0948,
+     "second_shift_min": 12.6
+    },
+    {
+     "sector": 30,
+     "first_depth": 0.1905,
+     "first_shift_min": -0.7
+    },
+    {
+     "sector": 31,
+     "second_depth": 0.0888,
+     "second_shift_min": 11.3
+    },
+    {
+     "sector": 32,
+     "first_depth": 0.1753,
+     "first_shift_min": -3.9,
+     "second_depth": 0.0838,
+     "second_shift_min": 11.2
+    },
+    {
+     "sector": 33,
+     "first_depth": 0.1876,
+     "first_shift_min": 1.4,
+     "second_depth": 0.0921,
+     "second_shift_min": 10.0
+    },
+    {
+     "sector": 34,
+     "first_depth": 0.1882,
+     "first_shift_min": -3.8,
+     "second_depth": 0.0901,
+     "second_shift_min": 10.1
+    },
+    {
+     "sector": 36,
+     "first_depth": 0.1861,
+     "first_shift_min": -2.1
+    },
+    {
+     "sector": 37,
+     "second_depth": 0.0921,
+     "second_shift_min": 9.1
+    },
+    {
+     "sector": 38,
+     "first_depth": 0.1815,
+     "first_shift_min": -0.8,
+     "second_depth": 0.086,
+     "second_shift_min": 8.7
+    },
+    {
+     "sector": 39,
+     "first_depth": 0.1892,
+     "first_shift_min": -2.8,
+     "second_depth": 0.0905,
+     "second_shift_min": 8.2
+    },
+    {
+     "sector": 61,
+     "second_depth": 0.0907,
+     "second_shift_min": 2.9
+    },
+    {
+     "sector": 62,
+     "first_depth": 0.1943,
+     "first_shift_min": 2.3,
+     "second_depth": 0.0856,
+     "second_shift_min": 0.7
+    },
+    {
+     "sector": 63,
+     "first_depth": 0.1865,
+     "first_shift_min": -2.7,
+     "second_depth": 0.092,
+     "second_shift_min": 3.6
+    },
+    {
+     "sector": 64,
+     "first_depth": 0.1834,
+     "first_shift_min": -0.6,
+     "second_depth": 0.0918,
+     "second_shift_min": 0.3
+    },
+    {
+     "sector": 65,
+     "first_depth": 0.185,
+     "first_shift_min": 3.2,
+     "second_depth": 0.0848,
+     "second_shift_min": -0.2
+    },
+    {
+     "sector": 66,
+     "first_depth": 0.186,
+     "first_shift_min": 0.4,
+     "second_depth": 0.0935,
+     "second_shift_min": -2.3
+    },
+    {
+     "sector": 67,
+     "second_depth": 0.0939,
+     "second_shift_min": 0.9
+    },
+    {
+     "sector": 68,
+     "first_depth": 0.1897,
+     "first_shift_min": -0.1,
+     "second_depth": 0.0909,
+     "second_shift_min": -0.5
+    },
+    {
+     "sector": 69,
+     "first_depth": 0.1944,
+     "first_shift_min": 0.7,
+     "second_depth": 0.0914,
+     "second_shift_min": 1.4
+    },
+    {
+     "sector": 87,
+     "first_depth": 0.1868,
+     "first_shift_min": 1.1,
+     "second_depth": 0.0928,
+     "second_shift_min": -6.3
+    },
+    {
+     "sector": 88,
+     "first_depth": 0.1849,
+     "first_shift_min": 1.5,
+     "second_depth": 0.0847,
+     "second_shift_min": -5.9
+    },
+    {
+     "sector": 89,
+     "first_depth": 0.1885,
+     "first_shift_min": -0.6,
+     "second_depth": 0.0879,
+     "second_shift_min": -6.8
+    },
+    {
+     "sector": 90,
+     "first_depth": 0.1834,
+     "first_shift_min": 0.2,
+     "second_depth": 0.0894,
+     "second_shift_min": -6.1
+    },
+    {
+     "sector": 94,
+     "first_depth": 0.1625,
+     "first_shift_min": 1.7,
+     "second_depth": 0.0811,
+     "second_shift_min": -6.8
+    },
+    {
+     "sector": 95,
+     "second_depth": 0.0748,
+     "second_shift_min": -7.5
+    },
+    {
+     "sector": 97,
+     "first_depth": 0.1658,
+     "first_shift_min": 2.6,
+     "second_depth": 0.078,
+     "second_shift_min": -9.4
+    },
+    {
+     "sector": 98,
+     "first_depth": 0.1558,
+     "first_shift_min": 6.0,
+     "second_depth": 0.0784,
+     "second_shift_min": -11.8
+    }
+   ],
+   "KSPSAP_FLUX_SML": [
+    {
+     "sector": 1,
+     "first_depth": 0.1709,
+     "first_shift_min": -8.0,
+     "second_depth": 0.0005,
+     "second_shift_min": -16.4
+    },
+    {
+     "sector": 2,
+     "first_depth": 0.1715,
+     "first_shift_min": -5.8,
+     "second_depth": 0.0021,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 4,
+     "second_depth": 0.0821,
+     "second_shift_min": 16.8
+    },
+    {
+     "sector": 8,
+     "first_depth": 0.1752,
+     "first_shift_min": -7.3
+    },
+    {
+     "sector": 9,
+     "first_depth": 0.164,
+     "first_shift_min": -1.3
+    },
+    {
+     "sector": 10,
+     "first_depth": 0.1763,
+     "first_shift_min": -1.7,
+     "second_depth": 0.0833,
+     "second_shift_min": 18.1
+    },
+    {
+     "sector": 12,
+     "first_depth": 0.1669,
+     "first_shift_min": -7.5
+    },
+    {
+     "sector": 13,
+     "second_depth": 0.0006,
+     "second_shift_min": -24.4
+    },
+    {
+     "sector": 27,
+     "first_depth": 0.1828,
+     "first_shift_min": -0.2,
+     "second_depth": 0.0,
+     "second_shift_min": 142.3
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.0893,
+     "first_shift_min": 1.1,
+     "second_depth": 0.0024,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.1781,
+     "first_shift_min": -5.1,
+     "second_depth": 0.0027,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 30,
+     "first_depth": 0.1841,
+     "first_shift_min": -0.6
+    },
+    {
+     "sector": 31,
+     "second_depth": 0.002,
+     "second_shift_min": -9.9
+    },
+    {
+     "sector": 32,
+     "first_depth": 0.1696,
+     "first_shift_min": -3.9,
+     "second_depth": 0.0025,
+     "second_shift_min": -123.2
+    },
+    {
+     "sector": 33,
+     "first_depth": 0.1824,
+     "first_shift_min": 1.1,
+     "second_depth": 0.0866,
+     "second_shift_min": 11.5
+    },
+    {
+     "sector": 34,
+     "first_depth": 0.0164,
+     "first_shift_min": -53.7,
+     "second_depth": 0.0048,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 36,
+     "first_depth": 0.1811,
+     "first_shift_min": -2.1
+    },
+    {
+     "sector": 37,
+     "second_depth": 0.0014,
+     "second_shift_min": -136.0
+    },
+    {
+     "sector": 38,
+     "first_depth": 0.1772,
+     "first_shift_min": -0.8,
+     "second_depth": 0.0006,
+     "second_shift_min": -135.5
+    },
+    {
+     "sector": 39,
+     "first_depth": 0.1449,
+     "first_shift_min": -3.1,
+     "second_depth": 0.0,
+     "second_shift_min": -141.5
+    },
+    {
+     "sector": 61,
+     "second_depth": 0.0025,
+     "second_shift_min": -118.9
+    },
+    {
+     "sector": 62,
+     "first_depth": 0.1896,
+     "first_shift_min": 2.2,
+     "second_depth": 0.0013,
+     "second_shift_min": -92.3
+    },
+    {
+     "sector": 63,
+     "first_depth": 0.0281,
+     "first_shift_min": 37.4,
+     "second_depth": 0.0,
+     "second_shift_min": 32.2
+    },
+    {
+     "sector": 64,
+     "first_depth": 0.0325,
+     "first_shift_min": 32.0,
+     "second_depth": 0.0026,
+     "second_shift_min": -42.0
+    },
+    {
+     "sector": 65,
+     "first_depth": 0.0135,
+     "first_shift_min": -19.0,
+     "second_depth": 0.0016,
+     "second_shift_min": 93.7
+    },
+    {
+     "sector": 66,
+     "first_depth": 0.0366,
+     "first_shift_min": -40.6,
+     "second_depth": 0.0011,
+     "second_shift_min": -77.7
+    },
+    {
+     "sector": 67,
+     "second_depth": 0.0396,
+     "second_shift_min": 11.3
+    },
+    {
+     "sector": 68,
+     "first_depth": 0.1542,
+     "first_shift_min": 0.6,
+     "second_depth": 0.0,
+     "second_shift_min": -143.9
+    },
+    {
+     "sector": 69,
+     "first_depth": 0.1881,
+     "first_shift_min": 0.8,
+     "second_depth": 0.0879,
+     "second_shift_min": 1.2
+    },
+    {
+     "sector": 87,
+     "first_depth": 0.174,
+     "first_shift_min": -0.2,
+     "second_depth": 0.0012,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 88,
+     "first_depth": 0.1782,
+     "first_shift_min": 1.5,
+     "second_depth": 0.0002,
+     "second_shift_min": -140.1
+    },
+    {
+     "sector": 89,
+     "first_depth": 0.1814,
+     "first_shift_min": -0.6,
+     "second_depth": 0.0375,
+     "second_shift_min": -5.5
+    },
+    {
+     "sector": 90,
+     "first_depth": 0.1771,
+     "first_shift_min": 0.2,
+     "second_depth": 0.0792,
+     "second_shift_min": -6.2
+    },
+    {
+     "sector": 94,
+     "first_depth": 0.0112,
+     "first_shift_min": -28.5,
+     "second_depth": 0.0,
+     "second_shift_min": -50.8
+    },
+    {
+     "sector": 95,
+     "second_depth": 0.0,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 97,
+     "first_depth": 0.011,
+     "first_shift_min": -27.5,
+     "second_depth": 0.0,
+     "second_shift_min": -142.7
+    },
+    {
+     "sector": 98,
+     "first_depth": 0.0091,
+     "first_shift_min": -14.6,
+     "second_depth": 0.0005,
+     "second_shift_min": -144.0
+    }
+   ],
+   "KSPSAP_FLUX_LAG": [
+    {
+     "sector": 1,
+     "first_depth": 0.1833,
+     "first_shift_min": -7.7,
+     "second_depth": 0.0,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 2,
+     "first_depth": 0.1824,
+     "first_shift_min": -5.8,
+     "second_depth": 0.003,
+     "second_shift_min": -132.2
+    },
+    {
+     "sector": 4,
+     "second_depth": 0.0079,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 8,
+     "first_depth": 0.1837,
+     "first_shift_min": -7.4
+    },
+    {
+     "sector": 9,
+     "first_depth": 0.1717,
+     "first_shift_min": -1.2
+    },
+    {
+     "sector": 10,
+     "first_depth": 0.1859,
+     "first_shift_min": -1.3,
+     "second_depth": 0.088,
+     "second_shift_min": 18.3
+    },
+    {
+     "sector": 12,
+     "first_depth": 0.1755,
+     "first_shift_min": -7.6
+    },
+    {
+     "sector": 13,
+     "second_depth": 0.0885,
+     "second_shift_min": 17.0
+    },
+    {
+     "sector": 27,
+     "first_depth": 0.1932,
+     "first_shift_min": -0.2,
+     "second_depth": 0.0,
+     "second_shift_min": 142.8
+    },
+    {
+     "sector": 28,
+     "first_depth": 0.1979,
+     "first_shift_min": -5.7,
+     "second_depth": 0.0027,
+     "second_shift_min": 144.0
+    },
+    {
+     "sector": 29,
+     "first_depth": 0.1884,
+     "first_shift_min": -5.2,
+     "second_depth": 0.0038,
+     "second_shift_min": 143.0
+    },
+    {
+     "sector": 30,
+     "first_depth": 0.1943,
+     "first_shift_min": -0.6
+    },
+    {
+     "sector": 31,
+     "second_depth": 0.0031,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 32,
+     "first_depth": 0.1781,
+     "first_shift_min": -4.0,
+     "second_depth": 0.0022,
+     "second_shift_min": -120.9
+    },
+    {
+     "sector": 33,
+     "first_depth": 0.191,
+     "first_shift_min": 1.2,
+     "second_depth": 0.0912,
+     "second_shift_min": 11.3
+    },
+    {
+     "sector": 34,
+     "first_depth": 0.0161,
+     "first_shift_min": -53.7,
+     "second_depth": 0.0024,
+     "second_shift_min": -69.3
+    },
+    {
+     "sector": 36,
+     "first_depth": 0.1901,
+     "first_shift_min": -2.1
+    },
+    {
+     "sector": 37,
+     "second_depth": 0.0014,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 38,
+     "first_depth": 0.1862,
+     "first_shift_min": -0.9,
+     "second_depth": 0.0039,
+     "second_shift_min": -137.7
+    },
+    {
+     "sector": 39,
+     "first_depth": 0.1536,
+     "first_shift_min": -3.1,
+     "second_depth": 0.0,
+     "second_shift_min": 142.0
+    },
+    {
+     "sector": 61,
+     "second_depth": 0.0022,
+     "second_shift_min": -98.1
+    },
+    {
+     "sector": 62,
+     "first_depth": 0.198,
+     "first_shift_min": 2.2,
+     "second_depth": 0.0011,
+     "second_shift_min": -75.6
+    },
+    {
+     "sector": 63,
+     "first_depth": 0.03,
+     "first_shift_min": 37.0,
+     "second_depth": 0.0001,
+     "second_shift_min": 32.1
+    },
+    {
+     "sector": 64,
+     "first_depth": 0.0336,
+     "first_shift_min": 32.0,
+     "second_depth": 0.0033,
+     "second_shift_min": -40.4
+    },
+    {
+     "sector": 65,
+     "first_depth": 0.0134,
+     "first_shift_min": -18.0,
+     "second_depth": 0.0004,
+     "second_shift_min": 41.8
+    },
+    {
+     "sector": 66,
+     "first_depth": 0.0193,
+     "first_shift_min": -17.7,
+     "second_depth": 0.0002,
+     "second_shift_min": -46.9
+    },
+    {
+     "sector": 67,
+     "second_depth": 0.0398,
+     "second_shift_min": 11.3
+    },
+    {
+     "sector": 68,
+     "first_depth": 0.1645,
+     "first_shift_min": 0.6,
+     "second_depth": 0.0,
+     "second_shift_min": 142.8
+    },
+    {
+     "sector": 69,
+     "first_depth": 0.1982,
+     "first_shift_min": 0.8,
+     "second_depth": 0.0931,
+     "second_shift_min": 1.4
+    },
+    {
+     "sector": 87,
+     "first_depth": 0.1861,
+     "first_shift_min": -0.2,
+     "second_depth": 0.0006,
+     "second_shift_min": 132.8
+    },
+    {
+     "sector": 88,
+     "first_depth": 0.1892,
+     "first_shift_min": 1.5,
+     "second_depth": 0.0,
+     "second_shift_min": 30.5
+    },
+    {
+     "sector": 89,
+     "first_depth": 0.1925,
+     "first_shift_min": -0.6,
+     "second_depth": 0.0399,
+     "second_shift_min": -5.4
+    },
+    {
+     "sector": 90,
+     "first_depth": 0.1873,
+     "first_shift_min": 0.3,
+     "second_depth": 0.0847,
+     "second_shift_min": -6.2
+    },
+    {
+     "sector": 94,
+     "first_depth": 0.028,
+     "first_shift_min": -18.9,
+     "second_depth": 0.0,
+     "second_shift_min": -143.6
+    },
+    {
+     "sector": 95,
+     "second_depth": 0.001,
+     "second_shift_min": 8.1
+    },
+    {
+     "sector": 97,
+     "first_depth": 0.0362,
+     "first_shift_min": -27.5,
+     "second_depth": 0.0,
+     "second_shift_min": -144.0
+    },
+    {
+     "sector": 98,
+     "first_depth": 0.03,
+     "first_shift_min": 54.8,
+     "second_depth": 0.0027,
+     "second_shift_min": -144.0
+    }
+   ]
+  }
+ },
+ {
+  "tic": 432236734,
+  "name": "TYC 5592-33-1",
+  "gaia_dr4_source_id": "6309325035342916224",
+  "sectors": [
+   91
+  ],
+  "period_d": 4.7986713,
+  "period_err_d": 1.2e-05,
+  "t_first_btjd": 3792.62268,
+  "t_first_err_d": 3e-05,
+  "second_phase": 0.52457,
+  "second_phase_err": 8.5e-06,
+  "depths": [
+   0.3034,
+   0.2875
+  ],
+  "durations_h": [
+   4.41,
+   4.76
+  ],
+  "ingress_fractions": [
+   0.428,
+   0.425
+  ],
+  "coverage": [
+   {
+    "eclipses": 3,
+    "points": 237
+   },
+   {
+    "eclipses": 4,
+    "points": 344
+   }
+  ],
+  "residual_mad": 0.00114,
+  "period_minus_dr4_sigma": 8.63,
+  "dr4_second_phase": 0.5179,
+  "dr4_second_phase_err": 0.0019,
+  "m1_sin3i_msun": 1.048,
+  "m1_err_msun": 0.013,
+  "m2_sin3i_msun": 1.04,
+  "m2_err_msun": 0.013,
+  "a_sini_rsun": 15.3,
+  "tess_minus_dr4_time_d": [
+   0.0635,
+   0.0956
+  ],
+  "dr4_time_err_d": [
+   0.0126,
+   0.013
+  ],
+  "dr4_cycles": 595,
+  "by_sector": {
+   "SAP_FLUX": [
+    {
+     "sector": 91,
+     "first_depth": 0.303,
+     "first_shift_min": 0.0,
+     "second_depth": 0.2875,
+     "second_shift_min": -0.0
+    }
+   ],
+   "KSPSAP_FLUX_SML": [
+    {
+     "sector": 91,
+     "first_depth": 0.2786,
+     "first_shift_min": 0.0,
+     "second_depth": 0.2639,
+     "second_shift_min": -0.0
+    }
+   ],
+   "KSPSAP_FLUX_LAG": [
+    {
+     "sector": 91,
+     "first_depth": 0.3158,
+     "first_shift_min": 0.0,
+     "second_depth": 0.2996,
+     "second_shift_min": -0.0
+    }
+   ]
+  }
+ }
+]
