@@ -71,7 +71,7 @@ known_check:
     - "arXiv, OpenAlex, Zenodo and ExoFOP exact-identifier searches"
     - "By position on the CfA VizieR mirror, 10 arcsec: the Gaia DR3 cross-match of known variables used for training (J/A+A/674/A22), ASAS-3, SB9, GCVS and NSV"
     - "Web search for the TYC and TIC names"
-  result: "Only Gaia DR4 vari_summary lists the star (classifier label ECL; it also flags it in the DR4 rotation-modulation and short-timescale variability tables); no other source above lists it as eclipsing. The DR4 SB2 orbit and ECL label are prior work and this entry claims neither. The star was in the DR4 classifier's training set; the source of that training label was not found, including in the DR3 training cross-match, so an earlier classification may exist that these searches missed. SIMBAD was unreachable on 2026-12-26, so it has not been checked; the checks listed here only partly substitute. ADS full text was not searched."
+  result: "Gaia DR4 vari_summary lists the star (classifier label ECL; it also flags it in the DR4 rotation-modulation and short-timescale variability tables). The Skydex entry gaia-dr4-sb2-tess-eclipses, by the same author, names it only as held back for lack of usable light-curve points and claims no eclipses for it. No other source above lists it as eclipsing. The DR4 SB2 orbit and ECL label are prior work and this entry claims neither. The star was in the DR4 classifier's training set; the source of that training label was not found, including in the DR3 training cross-match, so an earlier classification may exist that these searches missed. SIMBAD was unreachable on 2026-12-26, so it has not been checked; the checks listed here only partly substitute. ADS full text was not searched."
 reported_to: "not yet"
 ---
 
