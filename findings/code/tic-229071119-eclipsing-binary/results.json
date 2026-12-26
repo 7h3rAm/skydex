@@ -1,0 +1,182 @@
+{
+ "tic": 229071119,
+ "gaia_dr4_source_id": "2325656762797819136",
+ "sectors": {
+  "2": [
+   1354.18,
+   1381.41,
+   1020
+  ],
+  "29": [
+   2088.48,
+   2111.52,
+   1979
+  ],
+  "69": [
+   3184.36,
+   3206.53,
+   8542
+  ],
+  "96": [
+   3909.91,
+   3933.05,
+   7538
+  ]
+ },
+ "eclipses": [
+  {
+   "sector": 2,
+   "mid_btjd": 1369.32075,
+   "mid_err_d": 0.00055,
+   "depth": 0.1488,
+   "baseline": 0.9997,
+   "slope_per_d": 0.0003,
+   "duration_h": 3.37,
+   "ingress_fraction": 0.38,
+   "points_in_eclipse": 5,
+   "residual_rms": 0.00189,
+   "cycle": 0,
+   "o_minus_c_d": 9e-05,
+   "aperture_depths": {
+    "SAP_FLUX": 0.1518,
+    "KSPSAP_FLUX_SML": 0.1462,
+    "KSPSAP_FLUX_LAG": 0.1548
+   },
+   "pixels": {
+    "frames_in_eclipse": 1,
+    "difference_centroid_offset_px": 0.17,
+    "depth_3x3": 0.1469
+   }
+  },
+  {
+   "sector": 69,
+   "mid_btjd": 3199.28027,
+   "mid_err_d": 8e-05,
+   "depth": 0.1554,
+   "baseline": 0.9995,
+   "slope_per_d": 0.0008,
+   "duration_h": 3.46,
+   "ingress_fraction": 0.4,
+   "points_in_eclipse": 62,
+   "residual_rms": 0.00141,
+   "cycle": 85,
+   "o_minus_c_d": -1e-05,
+   "aperture_depths": {
+    "SAP_FLUX": 0.1568,
+    "DET_FLUX_SML": 0.1506,
+    "DET_FLUX_LAG": 0.16
+   },
+   "pixels": {
+    "frames_in_eclipse": 10,
+    "difference_centroid_offset_px": 0.18,
+    "depth_3x3": 0.1504
+   }
+  },
+  {
+   "sector": 96,
+   "mid_btjd": 3931.26413,
+   "mid_err_d": 8e-05,
+   "depth": 0.1297,
+   "baseline": 0.9981,
+   "slope_per_d": -0.0021,
+   "duration_h": 3.45,
+   "ingress_fraction": 0.4,
+   "points_in_eclipse": 62,
+   "residual_rms": 0.00119,
+   "cycle": 119,
+   "o_minus_c_d": 0.0,
+   "aperture_depths": {
+    "SAP_FLUX": 0.131,
+    "DET_FLUX_SML": 0.0766,
+    "DET_FLUX_LAG": 0.1555
+   },
+   "pixels": {
+    "frames_in_eclipse": 10,
+    "difference_centroid_offset_px": 0.1,
+    "depth_3x3": 0.1495
+   }
+  }
+ ],
+ "ephemeris": {
+  "t0_btjd": 1369.32066,
+  "period_d": 21.528937,
+  "rms_o_minus_c_d": 4e-05,
+  "period_err_d": 2.8e-06
+ },
+ "dr4_orbit": {
+  "solution": "AstroSpectroSB2",
+  "period_d": 21.527797494736987,
+  "period_err_d": 0.0011990285,
+  "eccentricity": 0.4982264933626766,
+  "arg_periastron_deg": 268.96925233789193,
+  "k1_km_s": 55.952064483860035,
+  "k2_km_s": 58.50542741543616,
+  "m1_sin3i_msun": 1.114,
+  "m2_sin3i_msun": 1.066,
+  "m1_err_msun": 0.049,
+  "m2_err_msun": 0.047,
+  "a_sini_rsun": 42.23,
+  "gof": 4.77011,
+  "astrometric_n_obs_al": 692,
+  "astrometric_n_good_obs_al": 466,
+  "inclination": 92.70558170272675,
+  "inclination_error": 19.296661
+ },
+ "conjunctions": {
+  "omega_plus_nu_90": {
+   "separation_over_a": 1.498,
+   "offset_from_eclipse_cycles": 0.4925,
+   "time_btjd": 928.1391
+  },
+  "omega_plus_nu_270": {
+   "separation_over_a": 0.502,
+   "offset_from_eclipse_cycles": -0.0009,
+   "time_btjd": 938.7613
+  }
+ },
+ "other_conjunction": {
+  "predicted_btjd_mod_period": 1358.6985,
+  "search": {
+   "2": {
+    "bins": 17,
+    "lowest_bin": -0.00039
+   },
+   "29": {
+    "bins": 18,
+    "lowest_bin": -0.00025
+   },
+   "69": {
+    "bins": 16,
+    "lowest_bin": -0.00019
+   },
+   "96": {
+    "bins": 2,
+    "lowest_bin": 4e-05
+   }
+  }
+ },
+ "tic_radius_combined_rsun": 1.425,
+ "radius_sum_if_equal_stars_rsun": 2.02,
+ "dr3_orbit": {
+  "period_d": 3.1060736234224304,
+  "cycles_between_eclipses": [
+   589.16,
+   824.82
+  ]
+ },
+ "sector_29_gap": {
+  "predicted_btjd": 2101.305,
+  "rows_within_0.07_d": 20,
+  "rows_with_quality_0": 0
+ },
+ "inclination_min_deg": {
+  "2.02": {
+   "i": 84.56,
+   "mass_excess_percent": 1.37
+  },
+  "3.0": {
+   "i": 81.94,
+   "mass_excess_percent": 3.02
+  }
+ }
+}
