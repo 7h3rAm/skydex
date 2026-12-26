@@ -99,14 +99,14 @@ Time is the BTJD of the fitted reference eclipse (`t_first_btjd`, near the middl
 
 - Periods agree with DR4 within 1.3 sigma, and eclipse times within 0.08 d of the DR4 conjunctions.
 - TIC 141819874: 17 eclipses of each kind in sectors 16, 22, 23 and 49.
-- TIC 310162648: sectors 19, 59 and 73. Only eclipses with data on both sides are fitted (3 of one kind, 9 of the other); the rest fall in data gaps. Its six sector times agree with one period.
+- TIC 310162648: sectors 19, 59 and 73. Only eclipses with data on both sides are fitted (3 of one kind, 9 of the other); the rest lack good data on both sides. Its six sector times agree with one period within 2.5 sigma.
 - Difference images put all four eclipses within 0.25 pixel of the target.
 
 ## Discussion
 
-**TIC 141819874 is probably a triple.** DR4 also gives it an astrometric orbit of 249.4 d (significance 81). Its SB2 fit ignores that orbit and is poor (goodness of fit 24), so the masses 0.93 and 0.74 solar masses are unreliable. The equal eclipse depths suggest two similar stars, which does not fit that mass ratio.
+**TIC 141819874 is probably a triple.** DR4 also gives it an astrometric orbit of 249.4 d (significance 81). Its SB2 fit ignores that orbit and is poor (goodness of fit 24), so the minimum masses 0.93 and 0.74 solar masses are unreliable. The equal eclipse depths suggest two similar stars, which does not fit that mass ratio.
 
-Its eclipse times also move: between sectors they span 7 minutes, with errors of 0.1 to 0.2 minutes (`results.json`), so one constant period does not fit them. The period uncertainty above is set from that spread. A light-travel delay or a tug from the third body could cause it; neither is modelled.
+Its eclipse times also move: between sectors they span 7 minutes, with errors of 0.1 to 0.2 minutes (`results.json`), so one constant period does not fit them. The period uncertainty above is a rough figure, that spread divided by the roughly 200 cycles covered, and the reference time is uncertain by about 0.005 d. The formal errors in `results.json` are far too small for this star. The spacing between the two eclipses also changes, by up to 2.5 minutes, which a light-travel delay alone cannot do. A tug from the third body, starspots or underestimated errors could cause this; none is modelled.
 
 TIC 310162648 has equal minimum masses and equal depths. Its second eclipse sits at phase 0.498. DR4's velocities (e = 0.002 +/- 0.013) do not fix that phase better than about 0.008. Its shallow eclipses are probably grazing; no light-curve model fixes radii or inclination.
 
