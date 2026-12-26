@@ -1,0 +1,93 @@
+[
+ {
+  "tic": 352400180,
+  "name": "TYC 9307-01006-1",
+  "gaia_dr4_source_id": "6423915381276810752",
+  "sectors": [
+   13,
+   27,
+   67,
+   94,
+   101,
+   102,
+   103,
+   104
+  ],
+  "dr4": {
+   "solution_type": "SB2",
+   "period": 26.45677924412109,
+   "period_error": 0.0024968989,
+   "t_periastron": 1.8120036083191862,
+   "t_periastron_error": 0.04360016,
+   "eccentricity": 0.3480303686792768,
+   "eccentricity_error": 0.008833035,
+   "arg_periastron": 4.705095309902881,
+   "arg_periastron_error": 1.0117103,
+   "semi_amplitude_primary": 49.27620315304394,
+   "semi_amplitude_primary_error": 0.5101588,
+   "semi_amplitude_secondary": 49.49973042083032,
+   "semi_amplitude_secondary_error": 0.53599906,
+   "significance": 96.58993,
+   "gof": 4.3970394,
+   "rv_n_obs_primary": 26,
+   "rv_n_good_obs_primary": 26
+  },
+  "dr4_other_solutions": [],
+  "tic_contratio": 0.0477434061,
+  "pixel_sectors": [
+   27,
+   94
+  ],
+  "g_mag_dr3": 11.52
+ },
+ {
+  "tic": 33065877,
+  "name": "TYC 6499-01165-1",
+  "gaia_dr4_source_id": "2910877118083564416",
+  "sectors": [
+   6,
+   32,
+   33,
+   87
+  ],
+  "dr4": {
+   "solution_type": "AstroSpectroSB2",
+   "period": 30.088156611254398,
+   "period_error": 0.0018529724,
+   "t_periastron": 12.011462296584508,
+   "t_periastron_error": 0.033932425,
+   "eccentricity": 0.5451544823638743,
+   "eccentricity_error": 0.0040563005,
+   "arg_periastron": 101.81551985548829,
+   "arg_periastron_error": 0.50632423,
+   "semi_amplitude_primary": 49.559027013442844,
+   "semi_amplitude_primary_error": 0.36277333,
+   "semi_amplitude_secondary": 55.95313308383222,
+   "semi_amplitude_secondary_error": 0.328171,
+   "significance": 12.861246,
+   "gof": 7.7764626,
+   "rv_n_obs_primary": 33,
+   "rv_n_good_obs_primary": 23,
+   "inclination": 92.5457662230121,
+   "inclination_error": 3.4891696,
+   "parallax": 4.449671168436381,
+   "parallax_error": 0.011802761
+  },
+  "dr4_other_solutions": [],
+  "tic_contratio": 0.008658682,
+  "pixel_sectors": [
+   33,
+   87,
+   98
+  ],
+  "excluded_sectors": [
+   98
+  ],
+  "other_names": [
+   "CD-27 2586",
+   "CPD-27 1009",
+   "SAO 170995"
+  ],
+  "g_mag_dr3": 9.77
+ }
+]

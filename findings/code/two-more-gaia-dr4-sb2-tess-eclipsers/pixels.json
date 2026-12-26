@@ -1,0 +1,102 @@
+[
+ {
+  "tic": 352400180,
+  "sector": 27,
+  "eclipse": "first",
+  "net_flux_target": 223,
+  "net_flux_brightest_star": 223,
+  "depth_3x3_on_target": 0.0451,
+  "frames_in_eclipse": 24,
+  "offset_from_target_px": 0.1
+ },
+ {
+  "tic": 352400180,
+  "sector": 27,
+  "eclipse": "second",
+  "net_flux_target": 154,
+  "net_flux_brightest_star": 154,
+  "depth_3x3_on_target": 0.0317,
+  "frames_in_eclipse": 24,
+  "offset_from_target_px": 0.08
+ },
+ {
+  "tic": 352400180,
+  "sector": 94,
+  "eclipse": "first",
+  "net_flux_target": 233,
+  "net_flux_brightest_star": 233,
+  "depth_3x3_on_target": 0.0447,
+  "frames_in_eclipse": 71,
+  "offset_from_target_px": 0.12
+ },
+ {
+  "tic": 352400180,
+  "sector": 94,
+  "eclipse": "second",
+  "net_flux_target": 167,
+  "net_flux_brightest_star": 167,
+  "depth_3x3_on_target": 0.0318,
+  "frames_in_eclipse": 73,
+  "offset_from_target_px": 0.12
+ },
+ {
+  "tic": 33065877,
+  "sector": 33,
+  "eclipse": "first",
+  "net_flux_target": 6877,
+  "net_flux_brightest_star": 6877,
+  "depth_3x3_on_target": 0.3222,
+  "frames_in_eclipse": 17,
+  "offset_from_target_px": 0.17
+ },
+ {
+  "tic": 33065877,
+  "sector": 33,
+  "eclipse": "second",
+  "net_flux_target": 5961,
+  "net_flux_brightest_star": 5961,
+  "depth_3x3_on_target": 0.2801,
+  "frames_in_eclipse": 58,
+  "offset_from_target_px": 0.17
+ },
+ {
+  "tic": 33065877,
+  "sector": 87,
+  "eclipse": "first",
+  "net_flux_target": 6902,
+  "net_flux_brightest_star": 6902,
+  "depth_3x3_on_target": 0.3191,
+  "frames_in_eclipse": 52,
+  "offset_from_target_px": 0.12
+ },
+ {
+  "tic": 33065877,
+  "sector": 87,
+  "eclipse": "second",
+  "net_flux_target": 6056,
+  "net_flux_brightest_star": 6056,
+  "depth_3x3_on_target": 0.2797,
+  "frames_in_eclipse": 121,
+  "offset_from_target_px": 0.09
+ },
+ {
+  "tic": 33065877,
+  "sector": 98,
+  "eclipse": "first",
+  "net_flux_target": 6039,
+  "net_flux_brightest_star": 5975,
+  "depth_3x3_on_target": 0.3198,
+  "frames_in_eclipse": 52,
+  "offset_from_target_px": 0.26
+ },
+ {
+  "tic": 33065877,
+  "sector": 98,
+  "eclipse": "second",
+  "net_flux_target": 5110,
+  "net_flux_brightest_star": 5143,
+  "depth_3x3_on_target": 0.2742,
+  "frames_in_eclipse": 347,
+  "offset_from_target_px": 0.28
+ }
+]
