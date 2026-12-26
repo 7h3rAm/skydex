@@ -1,0 +1,55 @@
+{
+ "sectors": [
+  {
+   "column": "SAP_FLUX",
+   "sector": 41,
+   "freq_per_d": 4.1849,
+   "semi_amplitude": 0.0097
+  },
+  {
+   "column": "SAP_FLUX",
+   "sector": 54,
+   "freq_per_d": 4.182,
+   "semi_amplitude": 0.0133
+  },
+  {
+   "column": "SAP_FLUX",
+   "sector": 55,
+   "freq_per_d": 4.1825,
+   "semi_amplitude": 0.0117
+  },
+  {
+   "column": "KSPSAP_FLUX_SML",
+   "sector": 41,
+   "freq_per_d": 4.1849,
+   "semi_amplitude": 0.0064
+  },
+  {
+   "column": "KSPSAP_FLUX_SML",
+   "sector": 54,
+   "freq_per_d": 4.182,
+   "semi_amplitude": 0.0077
+  },
+  {
+   "column": "KSPSAP_FLUX_SML",
+   "sector": 55,
+   "freq_per_d": 4.1825,
+   "semi_amplitude": 0.0064
+  }
+ ],
+ "pixel_sector": 55,
+ "target_xy": [
+  5.27,
+  5.94
+ ],
+ "brightest_star_pixel": [
+  7,
+  8
+ ],
+ "max_amplitude_pixel": [
+  7,
+  8
+ ],
+ "amplitude_at_max": 68.8,
+ "amplitude_at_target": 1.9
+}
