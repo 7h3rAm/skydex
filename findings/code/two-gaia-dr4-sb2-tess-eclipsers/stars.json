@@ -34,7 +34,18 @@
   "tic_contratio": 0.0280331187,
   "pixel_sectors": [
    49
-  ]
+  ],
+  "g_mag": 10.65,
+  "dr4_class": "ECL",
+  "dr4_class_prob": 0.914,
+  "dr4_astrometric": {
+   "solution_type": "Orbital",
+   "period": 249.40577106907872,
+   "period_error": 0.19101262,
+   "eccentricity": 0.2895539332627094,
+   "significance": 80.841194,
+   "gof": 2.2938378
+  }
  },
  {
   "tic": 310162648,
@@ -68,6 +79,9 @@
   "tic_contratio": 0.095075205,
   "pixel_sectors": [
    73
-  ]
+  ],
+  "g_mag": 11.57,
+  "dr4_class": null,
+  "dr4_class_prob": null
  }
 ]

@@ -198,8 +198,17 @@ def compare(res: dict, o: dict, order: tuple) -> dict:
     best = gap if order[0] == 90.0 else 1 - gap
     # Sample e and omega from their errors (correlation ignored): a linear error fails as e -> 0.
     rng = np.random.default_rng(1)
-    es = np.clip(rng.normal(e, o["eccentricity_error"], 4000), 0, 0.99)
-    ws = rng.normal(w, o["arg_periastron_error"], 4000)
+    se = o["eccentricity_error"]
+    if e < 2 * se:
+        # Near-circular orbit: omega is unconstrained whatever its quoted error,
+        # so sample (e cos w, e sin w) with the eccentricity error in each.
+        k = rng.normal(e * np.cos(np.radians(w)), se, 4000)
+        h = rng.normal(e * np.sin(np.radians(w)), se, 4000)
+        es = np.clip(np.hypot(k, h), 0, 0.99)
+        ws = np.degrees(np.arctan2(h, k))
+    else:
+        es = np.clip(rng.normal(e, se, 4000), 0, 0.99)
+        ws = rng.normal(w, o["arg_periastron_error"], 4000)
     gaps = np.array([predicted_gap(x, y) for x, y in zip(es, ws, strict=True)])
     if order[0] != 90.0:
         gaps = 1 - gaps
@@ -299,6 +308,10 @@ def by_sector(star: dict, data: Path, res: dict, column: str) -> list[dict]:
             )
             row[f"{label}_depth"] = round(float(sol.x[0]), 4)
             row[f"{label}_shift_min"] = round(float(sol.x[1] * 1440), 1)
+            res_ = residual(sol.x)
+            mad = 1.4826 * np.median(np.abs(res_ - np.median(res_)))
+            cov = np.linalg.pinv(sol.jac.T @ sol.jac) * mad**2
+            row[f"{label}_shift_err_min"] = round(float(np.sqrt(abs(cov[1, 1])) * 1440), 1)
         rows.append(row)
     return rows
 
