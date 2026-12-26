@@ -86,11 +86,11 @@ Gaia DR4 gives both stars a double-lined orbit but no eclipsing-binary solution.
 
 ## Methods
 
-Both stars come from a box least squares search of QLP light curves near the DR4 SB2 period. `check.py` fits a trapezoid to each eclipse of the locally normalised QLP SAP_FLUX, then refits depth and time sector by sector. `pixels.py` makes difference images for the last sector of each star. DR3 uses the same source numbers.
+A box least squares search near the DR4 SB2 period found both. `check.py` fits a trapezoid to each eclipse of the locally normalised QLP SAP_FLUX, then refits depth and time sector by sector. `pixels.py` makes difference images for the last sector of each star. DR3 source numbers are the same.
 
 ## Results
 
-Time is the BTJD of the fitted reference eclipse (`t_first_btjd`, near the middle of the data). Phase is the position of the other eclipse.
+Time is the reference eclipse (BTJD); phase locates the other one.
 
 | TIC | G | P (d) | time | phase TESS / DR4 | depths (%) | duration (h) |
 |---|---|---|---|---|---|---|
@@ -106,8 +106,8 @@ Time is the BTJD of the fitted reference eclipse (`t_first_btjd`, near the middl
 
 **TIC 141819874 is probably a triple.** DR4 also gives it an astrometric orbit of 249.4 d (significance 81). Its SB2 fit ignores that orbit and is poor (goodness of fit 24), so the minimum masses 0.93 and 0.74 solar masses are unreliable. The equal eclipse depths suggest two similar stars, which does not fit that mass ratio.
 
-Its eclipse times also move: between sectors they span 7 minutes, with errors of 0.1 to 0.2 minutes (`results.json`), so one constant period does not fit them. The period uncertainty above is a rough figure, that spread divided by the roughly 200 cycles covered, and the reference time is uncertain by about 0.005 d. The formal errors in `results.json` are far too small for this star. The spacing between the two eclipses also changes, by up to 2.5 minutes, which a light-travel delay alone cannot do. A tug from the third body, starspots or underestimated errors could cause this; none is modelled.
+Its eclipse times span 7 minutes between sectors (errors 0.1 to 0.2 minutes), so one constant period does not fit. The period uncertainty is roughly that spread over 200 cycles; the reference time is uncertain by 0.005 d. Its formal errors in `results.json` are too small. The eclipse spacing also changes by 2.5 minutes, which light-travel delay alone cannot do. A third-body tug or starspots could; neither is modelled.
 
-TIC 310162648 has equal minimum masses and equal depths. Its second eclipse sits at phase 0.498. DR4's velocities (e = 0.002 +/- 0.013) do not fix that phase better than about 0.008. Its shallow eclipses are probably grazing; no light-curve model fixes radii or inclination.
+TIC 310162648 has equal minimum masses and depths. Its second eclipse sits at phase 0.498. DR4's velocities (e = 0.002 +/- 0.013) do not fix that phase better than about 0.008. Its shallow eclipses are probably grazing; no light-curve model fixes radii or inclination.
 
 Limits: QLP's large aperture gives depths a few per cent deeper than its small one, and the 3x3 difference-image depths are shallower than QLP's. Blends inside one TESS pixel are not excluded (TIC contamination ratios 0.03 and 0.10). Exposure smearing is not modelled.
