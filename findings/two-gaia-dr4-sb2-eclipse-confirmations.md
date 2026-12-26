@@ -2,7 +2,7 @@
 id: two-gaia-dr4-sb2-eclipse-confirmations
 name: "TESS eclipses of two Gaia DR4 binaries, set aside earlier on DR3 periods"
 short_description: "Two stars set aside on their Gaia DR3 periods eclipse at their Gaia DR4 double-lined periods"
-claim: "Confirmation: TESS shows TIC 298165601 and TIC 358108126 dimming twice per orbit at the period of their Gaia DR4 double-lined orbits; an earlier Skydex list set both aside because its period rule used the Gaia DR3 period."
+claim: "Confirmation of two eclipsing-binary candidates: TESS shows TIC 298165601 and TIC 358108126 dimming twice per orbit at the period of their Gaia DR4 double-lined orbits; an earlier Skydex list set both aside because its period rule used the Gaia DR3 period."
 claim_type: confirmation
 kind: eclipsing-binary
 batch_count: 2
