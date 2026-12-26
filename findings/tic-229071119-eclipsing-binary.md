@@ -2,7 +2,7 @@
 id: tic-229071119-eclipsing-binary
 name: "TYC 7515-662-1: eclipses in a Gaia DR4 double-lined binary"
 short_description: "One TESS eclipse per 21.53 d orbit limits the tilt correction to Gaia's masses to about 3 per cent, for assumed radii"
-claim: "Confirmation: TIC 229071119, classed ECL by Gaia DR4, eclipses every 21.52894 d in TESS, on the Gaia DR4 double-lined orbit; its stars have M sin^3 i of 1.11 and 1.07 solar masses (formal +/- 0.05)."
+claim: "Confirmation: TESS shows Gaia DR4 ECL candidate TIC 229071119 eclipsing every 21.52894 d on the Gaia DR4 double-lined orbit; its stars have M sin^3 i of 1.11 and 1.07 solar masses (formal +/- 0.05)."
 claim_type: confirmation
 kind: eclipsing-binary
 uat:
