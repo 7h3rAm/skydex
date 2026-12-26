@@ -1,0 +1,34 @@
+[
+ {
+  "tic": 181958251,
+  "sector": 51,
+  "eclipse": "first",
+  "eclipses": 3,
+  "frames_in_eclipse": 27,
+  "net_flux_target": 1137,
+  "depth_3x3_on_target": 0.0856,
+  "difference_peak_on_target_pixel": true,
+  "difference_minus_direct_centroid_px": 0.03,
+  "offset_each_eclipse_px": [
+   0.04,
+   0.02,
+   0.08
+  ]
+ },
+ {
+  "tic": 181958251,
+  "sector": 51,
+  "eclipse": "second",
+  "eclipses": 3,
+  "frames_in_eclipse": 26,
+  "net_flux_target": 985,
+  "depth_3x3_on_target": 0.0743,
+  "difference_peak_on_target_pixel": true,
+  "difference_minus_direct_centroid_px": 0.0,
+  "offset_each_eclipse_px": [
+   0.0,
+   0.01,
+   0.0
+  ]
+ }
+]

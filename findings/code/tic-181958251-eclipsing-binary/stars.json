@@ -1,0 +1,41 @@
+[
+ {
+  "tic": 181958251,
+  "name": "TYC 4984-292-1",
+  "gaia_dr4_source_id": "3652999431915754112",
+  "sectors": [
+   51
+  ],
+  "dr4": {
+   "period": 4.045881664623999,
+   "period_error": 0.00013369297,
+   "t_periastron": 1.3053455256099953,
+   "t_periastron_error": 0.011528974,
+   "eccentricity": 0.04013645886498804,
+   "eccentricity_error": 0.02251571,
+   "arg_periastron": 175.8894465885948,
+   "arg_periastron_error": 1.2389516,
+   "semi_amplitude_primary": 79.31275396153421,
+   "semi_amplitude_primary_error": 1.9859992,
+   "semi_amplitude_secondary": 86.27164642478914,
+   "semi_amplitude_secondary_error": 1.9749465,
+   "nss_solution_type": "SB2",
+   "goodness_of_fit": 33.09,
+   "significance": 39.94,
+   "flags": 0,
+   "rv_n_obs_primary": 32,
+   "rv_n_good_obs_primary": 31,
+   "rv_n_obs_secondary": 32,
+   "rv_n_good_obs_secondary": 31
+  },
+  "catalogue": {
+   "g_mag": 10.39,
+   "tic_radius_rsun": 1.337,
+   "tic_teff_k": 5976,
+   "tic_contamination": 0.0053,
+   "dr4_class": "ECL",
+   "dr4_class_probability": 0.981,
+   "dr4_used_in_training": true
+  }
+ }
+]

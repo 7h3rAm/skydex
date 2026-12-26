@@ -1,0 +1,210 @@
+[
+ {
+  "tic": 181958251,
+  "name": "TYC 4984-292-1",
+  "gaia_dr4_source_id": "3652999431915754112",
+  "sectors": [
+   51
+  ],
+  "period_d": 4.045826,
+  "period_err_d": 2.3e-05,
+  "t_first_btjd": 2705.24363,
+  "t_first_err_d": 6.8e-05,
+  "second_phase": 0.50006,
+  "second_phase_err": 2.6e-05,
+  "depths": [
+   0.0941,
+   0.0808
+  ],
+  "durations_h": [
+   2.97,
+   2.98
+  ],
+  "ingress_fractions": [
+   0.401,
+   0.398
+  ],
+  "coverage": [
+   {
+    "eclipses": 3,
+    "points": 53
+   },
+   {
+    "eclipses": 3,
+    "points": 54
+   }
+  ],
+  "residual_mad": 0.00078,
+  "period_minus_dr4_sigma": -0.41,
+  "dr4_second_phase": 0.4745,
+  "dr4_second_phase_err": 0.0141,
+  "m1_sin3i_msun": 0.989,
+  "m1_err_msun": 0.052,
+  "m2_sin3i_msun": 0.909,
+  "m2_err_msun": 0.05,
+  "a_sini_rsun": 13.23,
+  "tess_minus_dr4_time_d": [
+   -0.0732,
+   0.0301
+  ],
+  "dr4_time_err_d": [
+   0.0642,
+   0.0661
+  ],
+  "dr4_cycles": 437,
+  "omega_plus_nu_deg": [
+   90.0,
+   270.0
+  ],
+  "per_eclipse": [
+   {
+    "eclipse": "first",
+    "cycle": -3,
+    "btjd": 2693.106,
+    "points": 17,
+    "depth": 0.0948,
+    "shift_min": 0.3
+   },
+   {
+    "eclipse": "first",
+    "cycle": -1,
+    "btjd": 2701.198,
+    "points": 18,
+    "depth": 0.0944,
+    "shift_min": -0.1
+   },
+   {
+    "eclipse": "first",
+    "cycle": 3,
+    "btjd": 2717.381,
+    "points": 18,
+    "depth": 0.0932,
+    "shift_min": -0.1
+   },
+   {
+    "eclipse": "second",
+    "cycle": -2,
+    "btjd": 2699.175,
+    "points": 18,
+    "depth": 0.0806,
+    "shift_min": -0.4
+   },
+   {
+    "eclipse": "second",
+    "cycle": -1,
+    "btjd": 2703.221,
+    "points": 18,
+    "depth": 0.0812,
+    "shift_min": 0.1
+   },
+   {
+    "eclipse": "second",
+    "cycle": 2,
+    "btjd": 2715.358,
+    "points": 18,
+    "depth": 0.0804,
+    "shift_min": 0.3
+   }
+  ],
+  "frame_counts": [
+   {
+    "eclipse": "first",
+    "cycle": -3,
+    "frames": 17,
+    "unflagged": 17
+   },
+   {
+    "eclipse": "first",
+    "cycle": -2,
+    "frames": 18,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "first",
+    "cycle": -1,
+    "frames": 18,
+    "unflagged": 18
+   },
+   {
+    "eclipse": "first",
+    "cycle": 0,
+    "frames": 0,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "first",
+    "cycle": 1,
+    "frames": 18,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "first",
+    "cycle": 2,
+    "frames": 17,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "first",
+    "cycle": 3,
+    "frames": 18,
+    "unflagged": 18
+   },
+   {
+    "eclipse": "second",
+    "cycle": -3,
+    "frames": 18,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "second",
+    "cycle": -2,
+    "frames": 18,
+    "unflagged": 18
+   },
+   {
+    "eclipse": "second",
+    "cycle": -1,
+    "frames": 18,
+    "unflagged": 18
+   },
+   {
+    "eclipse": "second",
+    "cycle": 0,
+    "frames": 18,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "second",
+    "cycle": 1,
+    "frames": 18,
+    "unflagged": 0
+   },
+   {
+    "eclipse": "second",
+    "cycle": 2,
+    "frames": 18,
+    "unflagged": 18
+   }
+  ],
+  "by_sector": {
+   "3x3": [
+    {
+     "sector": 51,
+     "first_depth": 0.0941,
+     "first_shift_min": -0.0,
+     "second_depth": 0.0807,
+     "second_shift_min": -0.0
+    }
+   ],
+   "5x5": [
+    {
+     "sector": 51,
+     "first_depth": 0.0931,
+     "first_shift_min": -0.1,
+     "second_depth": 0.08,
+     "second_shift_min": 0.1
+    }
+   ]
+  }
+ }
+]
