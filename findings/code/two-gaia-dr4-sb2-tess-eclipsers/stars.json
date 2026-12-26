@@ -1,0 +1,73 @@
+[
+ {
+  "tic": 141819874,
+  "name": "TYC 3851-00254-1",
+  "gaia_dr4_source_id": "1561057441995578752",
+  "sectors": [
+   16,
+   22,
+   23,
+   49
+  ],
+  "dr4": {
+   "solution_type": "SB2",
+   "period": 4.426967840553168,
+   "period_error": 0.00016862848,
+   "t_periastron": 1.0653091755561253,
+   "t_periastron_error": 0.02088662,
+   "eccentricity": 0.01139208122185346,
+   "eccentricity_error": 0.022383144,
+   "arg_periastron": 141.50319505468295,
+   "arg_periastron_error": 1.7153486,
+   "semi_amplitude_primary": 68.11556881851078,
+   "semi_amplitude_primary_error": 2.1302762,
+   "semi_amplitude_secondary": 85.65573598894369,
+   "semi_amplitude_secondary_error": 1.5676271,
+   "significance": 31.974995,
+   "gof": 23.644732,
+   "rv_n_obs_primary": 28,
+   "rv_n_good_obs_primary": 28
+  },
+  "dr4_other_solutions": [
+   "Orbital"
+  ],
+  "tic_contratio": 0.0280331187,
+  "pixel_sectors": [
+   49
+  ]
+ },
+ {
+  "tic": 310162648,
+  "name": "TYC 3371-00253-1",
+  "gaia_dr4_source_id": "261951532852809856",
+  "sectors": [
+   19,
+   59,
+   73
+  ],
+  "dr4": {
+   "solution_type": "SB2",
+   "period": 7.667745313764615,
+   "period_error": 0.00023806651,
+   "t_periastron": 1.47174677048024,
+   "t_periastron_error": 0.017714614,
+   "eccentricity": 0.0021930143951896163,
+   "eccentricity_error": 0.013219481,
+   "arg_periastron": 267.13861032414087,
+   "arg_periastron_error": 0.94845384,
+   "semi_amplitude_primary": 73.77864581634378,
+   "semi_amplitude_primary_error": 0.7508106,
+   "semi_amplitude_secondary": 74.19040660160996,
+   "semi_amplitude_secondary_error": 0.7660219,
+   "significance": 98.26532,
+   "gof": 3.915456,
+   "rv_n_obs_primary": 20,
+   "rv_n_good_obs_primary": 20
+  },
+  "dr4_other_solutions": [],
+  "tic_contratio": 0.095075205,
+  "pixel_sectors": [
+   73
+  ]
+ }
+]
